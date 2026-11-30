@@ -1,0 +1,133 @@
+export const meta = {
+  title: "The tool bar",
+  description:
+    "Every tool in the Vibely editor's tool bar: the tools for the whole project, the tools that add layers, and the tools for a selected layer, video, song or group.",
+  order: 2,
+};
+
+The tool bar runs along the bottom of the editor. Its tools change with what you have selected: with nothing selected, it holds the tools for the whole project; select something on the timeline, and it shows that thing's tools instead. Swipe it sideways to see them all.
+
+## With nothing selected
+
+<Screenshot
+  src="/screenshots/handbook/editor.png"
+  alt="The start of the tool bar: Music, Video, Orientation, Camera, Effects and Text"
+  crop={{ x: 0, y: 0.87, w: 1, h: 0.11 }}
+/>
+
+<Screenshot
+  src="/screenshots/handbook/toolbar-end.png"
+  alt="The end of the tool bar: Text, Image, Visualizer, Objects, Stickers and Patterns"
+  crop={{ x: 0, y: 0.87, w: 1, h: 0.11 }}
+/>
+
+### Music
+
+Selects your song on the timeline, with its own tools (see [The song on the timeline](/handbook/music/the-song-on-the-timeline)). In a project with no song, it shows a **+** and lets you choose one from **Files**, **Extract From Video** or **Elsewhere**.
+
+### Video
+
+Opens your Photos to add a video. It goes on the timeline's video row, where videos play one after another.
+
+### Orientation
+
+The shape of your video. Swipe the tiles and tap one: each shows the shape at its real proportions.
+
+<Screenshot
+  src="/screenshots/handbook/orientation.png"
+  alt="The Orientation panel with 16:9 Landscape chosen"
+  outline={{ x: 0.06, y: 0.735, w: 0.88, h: 0.145 }}
+/>
+
+- **9:16 Portrait** for TikTok, Reels and Shorts
+- **4:5 Post** and **1:1 Square** for posts
+- **16:9 Landscape** for YouTube
+- **4:3 Standard**, **1.90:1 Cinematic** and **21:6 Ultrawide**
+- **1:2 Duo Portrait** and **2:1 Duo Landscape**
+
+### Camera
+
+The camera that looks at your layers, for a 3D view of the whole video.
+
+<Screenshot
+  src="/screenshots/handbook/camera.png"
+  alt="The Camera panel with Turn, Tilt, Distance and Field of view, and the camera's keyframe row on the timeline"
+  markers={[
+    { x: 0.77, y: 0.097 },
+    { x: 0.73, y: 0.654 },
+  ]}
+/>
+
+- **Turn** swings the camera left or right around your layers.
+- **Tilt** moves it up or down.
+- **Distance** moves it closer or further away.
+- **Field of view** zooms the lens in or out.
+
+The button at the top right (1) resets the camera. It's grey while nothing has changed. The camera has a row on the timeline (2) with its own keyframes, so it can move during the video.
+
+### Effects
+
+Effects on the whole video, drawn over everything, such as camera shake, glow or VHS.
+
+<Screenshot
+  src="/screenshots/handbook/global-effects.png"
+  alt="The Effects panel with Camera Shake and Add Effect"
+  outline={{ x: 0.06, y: 0.835, w: 0.88, h: 0.06 }}
+/>
+
+Tap **Add Effect** to pick one. Tap an effect's name to change its settings. The eye turns it off for a while without losing its settings, and **⋯** removes it.
+
+### Text and Image
+
+**Text** adds a text layer and **Image** adds a picture layer, right away. Type your words or choose your picture in the new layer's **Settings**.
+
+### Visualizer, Objects, Stickers and Patterns
+
+Each opens a sheet of layers to add, in sections:
+
+- **Visualizer:** what moves with the music. Spectrum, Waveform, Classic, Meters, Silk, Clouds and Particles.
+- **Objects:** Objects (shapes), Color, Cards and Progress.
+- **Stickers:** Badges, Controls (player buttons) and Vinyl Disks.
+- **Patterns:** bold moving patterns, such as a checkerboard, a tunnel or metaballs.
+
+<Screenshot
+  src="/screenshots/handbook/add-visualizer.png"
+  alt="The Visualizer sheet with the Spectrum section"
+/>
+
+Tap a tile to add that layer. It starts at the playhead, lasts 5 seconds, sits on a new track at the bottom of the timeline, and is selected so you can change it at once.
+
+<Tip>To make a new layer last the whole song, tap **To Song End** right after adding it.</Tip>
+
+## With a layer selected
+
+<Screenshot
+  src="/screenshots/handbook/editor-layer.png"
+  alt="A layer selected, with Back, Split, Duplicate, To Song End, Settings and Transform in the tool bar"
+  crop={{ x: 0, y: 0.87, w: 1, h: 0.11 }}
+/>
+
+**Back**, the arrow on the left, deselects the layer and brings back the project's tools. The layer's tools come in groups:
+
+1. **Split** cuts the layer in two at the playhead (grey until the playhead is inside it). **Duplicate** makes a copy right after it. **To Song End** makes it last until the song ends.
+2. **Settings:** everything that makes this layer what it is, such as its colors and shapes. Each kind of layer has its own.
+3. **Transform** (its size and rotation), **Center** (where it sits, from the middle of the frame) and **3D** (turning it out of the frame and toward the camera).
+4. **Effects** (effects on this layer alone) and **Blend** (its opacity and how it mixes with the layers under it).
+5. **Rename** (not for text and image layers, which show their words or picture instead) and **Delete**, which asks first.
+
+## With a video selected
+
+The same groups, with **Replace** in place of Settings to swap in another video from Photos. A video has no **To Song End** and no **Rename**: its length comes from its file.
+
+## With the song selected
+
+**Replace Music**, **Fade**, **Slouly** and **Delete**. See [The song on the timeline](/handbook/music/the-song-on-the-timeline).
+
+## With a group selected
+
+Tap a group's header row on the timeline to select the whole group:
+
+1. **Duplicate** makes a copy of the group.
+2. **Transform** and **Center** move, size and turn every track in it together.
+3. **Effects** and **Blend** apply to the group as one picture.
+4. **Rename**, **Ungroup** (its tracks stay, without the group) and **Delete**.

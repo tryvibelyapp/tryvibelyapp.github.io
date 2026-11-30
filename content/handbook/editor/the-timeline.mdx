@@ -1,0 +1,77 @@
+export const meta = {
+  title: "The timeline",
+  description:
+    "How the Vibely timeline works: tracks and clips, moving through the video, trimming, moving and splitting clips, snapping, hiding tracks, and groups.",
+  order: 3,
+};
+
+The timeline shows when everything happens in your video. Each row is a **track**, and each piece on a track is a **clip**: the song, a video or a layer.
+
+<Screenshot
+  src="/screenshots/handbook/timeline.png"
+  alt="The timeline: the playhead, the song, the video row, a group with one track, and layer tracks with their eye, group button and grip"
+  crop={{ x: 0, y: 0.6, w: 1, h: 0.28 }}
+  markers={[
+    { x: 0.5, y: 0.636 },
+    { x: 0.42, y: 0.654 },
+    { x: 0.42, y: 0.7 },
+    { x: 0.8, y: 0.745 },
+    { x: 0.2, y: 0.792 },
+    { x: 0.36, y: 0.815 },
+    { x: 0.44, y: 0.86 },
+  ]}
+/>
+
+1. **The playhead**, the yellow line. The preview shows the moment it's on.
+2. **The song**, always the top row.
+3. **The video row**, where your videos play one after another.
+4. **A group's header**, with the tracks of the group under it.
+5. **The eye**, which hides a track.
+6. **The group button**, which puts a track in a group or takes it out.
+7. **The grip**, which moves a whole track up or down.
+
+Below the song and the video row come the layer tracks. A lower track is drawn over the ones above it, so the last track is in front.
+
+## Move through the video
+
+- **Drag the timeline sideways** to move the playhead. The preview follows as you go.
+- **Pinch** to zoom in for a closer look, or out to see the whole song.
+- **Drag up or down** to see more tracks. The song stays at the top.
+
+The arrows beside **Play** step one frame back or forward, and the time above the timeline shows exactly where you are.
+
+## Select a clip
+
+Tap a clip to select it. It's outlined in yellow, with a handle on each end and its length at its right end, such as **5.0s**. The tool bar shows its tools (see [The tool bar](/handbook/editor/the-tool-bar)). Tap **Back** at the left of the tool bar to deselect it.
+
+## Trim, move and split
+
+- **Trim:** drag a selected clip's handles to change when it starts and ends.
+- **Move:** touch and hold a clip, then drag it sideways to change when it plays, or up or down to put it on another track. Drop it under the last track to give it a new track of its own.
+- **Split** cuts the selected clip in two at the playhead, so each half can have its own settings.
+- **Duplicate** puts a copy right after it.
+- **To Song End** makes a layer last until the song ends.
+
+While you drag, a clip's edges snap to the edges of other clips, to the start and end of the song, to the playhead and to the song's beats. A dashed line shows where it snapped, and your iPhone gives a light tap.
+
+<Tip>Snapping to the beats needs the song's tempo, which shows before its name on the song row (see [Choosing a song](/handbook/music/choosing-a-song)).</Tip>
+
+## Tracks
+
+- **The grip** (the three lines) at the start of a track moves the whole track, with all its clips, up or down. No need to hold first.
+- **The eye** hides a track from the preview and the export. Its clips fade on the timeline and you can still edit them. Tap it again to show the track.
+
+## Videos
+
+Videos on the video row play one after another from the start of the video, with no gaps. Touch and hold a selected video and drag it along the row to change the order; the others make room. Trimming a video can't go past the start or end of its file.
+
+## Groups
+
+A group holds tracks that move, size and turn together, such as a cover picture and the spectrum around it.
+
+1. Tap the **group button** on a track (the folder with a **+**). The track goes into a new group, with a header row named **Group 1** above it.
+2. To add another track, drag it by its grip under the group's header or one of its tracks. To take a track out, tap its group button again (now with a **-**).
+3. Tap the **arrow** on the header to fold the group away or open it. Drag the arrow to move the whole group, with all its tracks.
+4. Tap the header row itself to select the group, then use its **Transform**, **Center**, **Effects** and **Blend** for all its tracks at once. **Ungroup** keeps the tracks and removes the group.
+
+The eye on a group's header hides the whole group. Groups can't go inside other groups, and the song and the video row can't join one.
