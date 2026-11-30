@@ -1,0 +1,66 @@
+export const meta = {
+  title: "Keyframes and easing",
+  description:
+    "Make a layer, video, group, effect or the camera move, grow, turn or fade over time in Vibely with keyframes, and choose how it moves between them with easing.",
+  order: 4,
+};
+
+A **keyframe** holds a layer's values at one moment. Add two keyframes with different values, and Vibely moves the layer smoothly from one to the other: it can slide across the frame, grow, turn or fade in. **Easing** sets how it moves between them, steady or speeding up, slowing down or bouncing.
+
+## What can have keyframes
+
+- A layer's or video's **Transform** (Frame size, Rotate), **Center** (X, Y), **3D** (X Angle, Y Angle, Z Position) and **Opacity**
+- Each **effect** on a layer or video
+- A group's **Transform**, **Center** and effects
+- The **Camera** and each effect in the project's **Effects**
+
+A layer's **Settings**, such as its colors, don't take keyframes.
+
+## Add keyframes
+
+<Screenshot
+  src="/screenshots/handbook/keyframes.png"
+  alt="The Transform panel with Frame size at 400px, and the layer's keyframes on the timeline above it"
+  markers={[
+    { x: 0.37, y: 0.654 },
+    { x: 0.843, y: 0.705 },
+    { x: 0.94, y: 0.605 },
+  ]}
+/>
+
+1. Select a layer, move the playhead to where the move should start, and tap the **◇** button at the right end of the layer's row (2). A yellow diamond (1) marks the keyframe on the layer.
+2. Move the playhead to where the move should end.
+3. Change a value, such as **Frame size** in **Transform**, or drag or pinch the layer in the preview. Once a layer has a keyframe, every change like this adds a keyframe at the playhead, or updates the one that's there.
+4. Play it back: the layer moves between the two.
+
+Open **Transform**, **Center**, **3D**, **Blend** or an effect, and the timeline shows that panel's keyframes on the layer's row, so you can add them while the panel is open.
+
+## Change or remove a keyframe
+
+- **Tap a diamond** to put the playhead on it. That diamond turns white, the panel shows that keyframe's values, and a change you make goes into it.
+- With the playhead on a keyframe, the **◇** button shows a **-**: tap it to remove that keyframe.
+- Before the first keyframe and after the last, the layer holds still at that keyframe's values.
+
+Keyframes belong to the layer's own time: move the layer along the timeline, and its keyframes move with it.
+
+## Easing
+
+The curve button (3), right of **◇**, opens **Easing**. It needs at least two keyframes, and it sets how the layer moves between the two keyframes the playhead is between.
+
+<Screenshot
+  src="/screenshots/handbook/easing.png"
+  alt="The Easing panel: a graph of the curve, the list of curves, and Strength"
+  outline={{ x: 0.79, y: 0.695, w: 0.165, h: 0.305 }}
+/>
+
+The graph shows the move from one keyframe (bottom left) to the next (top right). Pick a curve from the list on the right:
+
+- **Linear**, the default: the same speed all the way.
+- **Ease In** starts slow, **Ease Out** ends slow, and **Ease In Out** does both.
+- **Back In** pulls back a little before it goes, and **Back Out** goes a little past and comes back.
+- **Elastic** springs past the end and settles, and **Bounce** bounces at the end.
+- **Hold** stays still, then jumps to the next keyframe.
+
+The eases, Backs and Elastic have a **Strength** under the graph. Close Easing with the button on the left, above the timeline, to go back to the panel.
+
+<Tip>To make a layer pop in on a beat, put two keyframes a few frames apart, with Frame size small at the first and full at the second, and pick **Back Out**.</Tip>
