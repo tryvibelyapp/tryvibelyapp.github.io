@@ -1,0 +1,56 @@
+export const meta = {
+  title: "The song on the timeline",
+  description:
+    "Trim, move, fade, replace or remove the song in a Vibely project, and open it in Slouly for a slowed and reverb version.",
+  order: 2,
+};
+
+Your song is the purple bar at the top of the timeline. Tap it, or tap **Music** in the tool bar, to select it. It's outlined in yellow, and the tool bar shows its tools.
+
+<Screenshot
+  src="/screenshots/handbook/editor-song.png"
+  alt="The song selected on the timeline, with Replace Music, Fade, Slouly and Delete in the tool bar"
+  markers={[
+    { x: 0.4, y: 0.654 },
+    { x: 0.31, y: 0.87 },
+    { x: 0.49, y: 0.87 },
+    { x: 0.65, y: 0.87 },
+    { x: 0.83, y: 0.87 },
+  ]}
+/>
+
+<MarkerHeading n={1}>Trim and move</MarkerHeading>
+
+- **Drag the handles** on either end to choose the part of the song that plays.
+- **Touch and hold** the song, then drag it sideways to make it start later in the video.
+
+Where there's no song, the video is silent and the layers that move with the music stay still.
+
+<MarkerHeading n={2}>Replace Music</MarkerHeading>
+
+Picks another song, from **Files**, **Extract From Video** or **Elsewhere** (see [Choosing a song](/handbook/music/choosing-a-song)). The new song takes the old one's place and plays from its beginning, with no trim and no fades. Your layers keep their look and move to the new song.
+
+<MarkerHeading n={3}>Fade</MarkerHeading>
+
+Opens the **Fade** panel:
+
+- **Fade In** brings the song up from silence at its start.
+- **Fade Out** takes it down to silence at its end.
+
+<Screenshot
+  src="/screenshots/handbook/song-fade.png"
+  alt="The Fade panel with Fade In and Fade Out"
+  outline={{ x: 0.06, y: 0.725, w: 0.88, h: 0.135 }}
+/>
+
+Drag a ruler to set the length, in tenths of a second, or tap its value to type one. Each fade can be up to 10 seconds, or half the song when it's shorter than 20 seconds. Close the panel with the down arrow on the left, above the timeline.
+
+<Tip>A fade only changes the sound. The layers still react to the song as if there were no fade.</Tip>
+
+<MarkerHeading n={4}>Slouly</MarkerHeading>
+
+Opens Slouly on the App Store, our app for making slowed and reverb, sped up and other versions of a song. Save your version as a file, then bring it back into Vibely with **Replace Music**.
+
+<MarkerHeading n={5}>Delete</MarkerHeading>
+
+Removes the song from the project, which then says **Choose Music** on its top row. **Undo** brings it back.

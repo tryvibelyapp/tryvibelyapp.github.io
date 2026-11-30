@@ -14,4 +14,4 @@ export const chapters = [
 ];
 
 // The app version the handbook describes. `/release` bumps it.
-export const appVersion = "4.0.2";
+export const appVersion = "4.0.4";

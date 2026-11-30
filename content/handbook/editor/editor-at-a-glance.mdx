@@ -1,29 +1,29 @@
 export const meta = {
   title: "The editor at a glance",
   description:
-    "A tour of the Vibely editor on iPhone: the preview, the timeline with the song, background and layer rows, and the buttons along the top and bottom.",
+    "A tour of the Vibely editor on iPhone: the preview, the playback buttons, the timeline with the song, video and layer tracks, and the tool bar along the bottom.",
   order: 1,
 };
 
-The editor is where a project comes together. It opens when you open a project, use a template or start a blank one. The video plays at the top, the timeline sits below it, and the buttons along the top and bottom change with what you have selected. Vibely saves your work as you go.
+The editor is where a project comes together. It opens when you open a project, use a template or start a blank one. The video plays at the top, the timeline sits below it, and the tool bar along the bottom changes with what you have selected. Vibely saves your work as you go.
 
 ## With nothing selected
 
 <Screenshot
   src="/screenshots/handbook/editor.png"
-  alt="The editor with nothing selected: Close and Export Settings at the top, the preview, the current time, the timeline, and Full-Screen Preview, Camera, Effects and Play at the bottom"
+  alt="The editor with nothing selected: Close and Export Settings at the top, the preview, the playback buttons, the timeline with the song, video and layer tracks, and the tool bar"
   markers={[
-    { x: 0.165, y: 0.075 },
+    { x: 0.17, y: 0.075 },
     { x: 0.77, y: 0.075 },
-    { x: 0.05, y: 0.26 },
-    { x: 0.65, y: 0.565 },
-    { x: 0.44, y: 0.654 },
-    { x: 0.44, y: 0.7 },
-    { x: 0.44, y: 0.792 },
-    { x: 0.21, y: 0.9 },
-    { x: 0.425, y: 0.9 },
-    { x: 0.57, y: 0.9 },
-    { x: 0.87, y: 0.9 },
+    { x: 0.05, y: 0.235 },
+    { x: 0.065, y: 0.515 },
+    { x: 0.5, y: 0.52 },
+    { x: 0.87, y: 0.52 },
+    { x: 0.235, y: 0.617 },
+    { x: 0.4, y: 0.654 },
+    { x: 0.4, y: 0.7 },
+    { x: 0.17, y: 0.745 },
+    { x: 0.5, y: 0.875 },
   ]}
 />
 
@@ -33,113 +33,143 @@ Takes you back to the Projects screen. Your project is already saved, so there i
 
 <MarkerHeading n={2}>Export Settings</MarkerHeading>
 
-Opens the export settings: the **Resolution** (from SD up to UHD, with its size in pixels), the **Frame rate** (30 or 60 FPS) and an **Estimated file size**. Tap **Export** there to make the video. Exporting needs Vibely Pro.
+Opens the export settings: the **Resolution** (from SD up to UHD, with its size in pixels), the **Frame rate** (30 or 60 FPS), the **Watermark** and an **Estimated file size**. Tap **Export** there to make the video.
+
+Without Vibely Pro, you can export a free 10-second preview at SD with a watermark. Vibely Pro exports the whole video at any resolution and frame rate, with or without the watermark.
 
 <MarkerHeading n={3}>Preview</MarkerHeading>
 
 Your video as it will look. Select a layer and you can drag it here to move it, or pinch to resize it.
 
-<MarkerHeading n={4}>Current time</MarkerHeading>
-
-Where you are in the video, over its whole length, in minutes, seconds and frames.
-
-<MarkerHeading n={5}>The song row</MarkerHeading>
-
-The first row of the timeline is your song, with its name and its waveform. Tap it to open the **Music** panel: **Replace Music** picks another song (from Files, from a video, or from elsewhere), **Trim** chooses the part of the song that plays, and **Audio Mix** fades the song in and out.
-
-<MarkerHeading n={6}>The background row</MarkerHeading>
-
-The background video, always the second row, showing the video's frames once you have chosen one. Tap it to select it, then use its **Settings** to choose a video from Photos, frame it (Fill, Fit or Stretch) and loop it.
-
-<MarkerHeading n={7}>Layers</MarkerHeading>
-
-Every visual in your video is a layer: spectrums, particles, text, your cover art and more. Each row is one layer, drawn over the ones above it.
-
-- **Tap** a row to select the layer.
-- **Drag the handles** on either end of a selected row to change when the layer starts and ends.
-- **Touch and hold** a row to move it in time, or drag it up or down to change which layer is in front.
-- **Pinch** the timeline to zoom in and out.
-
-**Add Layer** is the last row of the timeline. Scroll down to reach it.
-
-<MarkerHeading n={8}>Full-Screen Preview</MarkerHeading>
+<MarkerHeading n={4}>Full-Screen Preview</MarkerHeading>
 
 Plays your video over the whole screen, without the editor around it.
 
-<MarkerHeading n={9}>Camera</MarkerHeading>
+<MarkerHeading n={5}>Play</MarkerHeading>
 
-The shape of your video, under **Orientation**: 9:16 Portrait for TikTok, Reels and Shorts, 16:9 Landscape for YouTube, and 4:5, 1:1, 4:3 and 21:6. Below it, the camera that looks at your layers: **Turn**, **Tilt**, **Distance** and **Field of view**, with **Reset Camera** to start over.
+Plays and pauses the video with your song. The arrows on each side step one frame back or forward; hold one to keep stepping. These buttons stay in the same place whatever you have selected.
 
-<MarkerHeading n={10}>Effects</MarkerHeading>
+<MarkerHeading n={6}>Undo and Redo</MarkerHeading>
 
-Effects for the whole video, such as glow, blur, VHS or camera shake. Layers have effects of their own too.
+Step back and forward through your changes to the project since you opened it, up to the last hundred.
 
-<MarkerHeading n={11}>Play</MarkerHeading>
+<MarkerHeading n={7}>Current time</MarkerHeading>
 
-Plays and pauses the video with your song. It stays in the same place whatever you have selected.
+Where you are in the video, over its whole length, in minutes, seconds and frames.
+
+<MarkerHeading n={8}>The song</MarkerHeading>
+
+The top row of the timeline is your song, with its name and its waveform. Tap it to select it, as shown under **With the song selected** below. A blank project shows **Choose Music** here instead.
+
+<MarkerHeading n={9}>Videos</MarkerHeading>
+
+The second row holds your videos, played one after another from the start. Tap **Choose Video** to add one from Photos. Once you have one, a **+** at the right end of the row adds more. Tap a video to select it: it has most of a layer's tools (below), and **Replace** to swap in another video.
+
+<MarkerHeading n={10}>Layers</MarkerHeading>
+
+Every visual in your video is a layer: spectrums, particles, patterns, text, your cover art and more. Each layer sits on a row of its own, called a track, and a lower track is drawn over the ones above it.
+
+- **Tap** a layer to select it.
+- **Drag the handles** on either end of a selected layer to change when it starts and ends.
+- **Touch and hold** a layer, then drag it sideways to change when it plays, or up or down to move it to another track.
+- **Drag the grip** (the three lines) to move a whole track up or down.
+- **Pinch** the timeline to zoom in and out.
+
+The **eye** hides a track from the preview and the export, and keeps it on the timeline to edit. The **Group** button starts a group with that track. Drag other tracks into it to move, size and turn them together.
+
+<MarkerHeading n={11}>Tool bar</MarkerHeading>
+
+The tools for the whole project. Swipe it sideways to see them all:
+
+- **Music** selects your song, or lets you choose one.
+- **Video** adds a video from Photos.
+- **Orientation** sets the shape of your video: 9:16 Portrait for TikTok, Reels and Shorts, 16:9 Landscape for YouTube, and more shapes such as 4:5 Post, 1:1 Square and 21:6 Ultrawide.
+- **Camera** sets the camera that looks at your layers: **Turn**, **Tilt**, **Distance** and **Field of view**. The red arrow at the top right resets it.
+- **Effects** holds effects for the whole video, such as glow, blur, VHS or camera shake.
+- **Text** and **Image** add a text layer or a picture.
+- **Visualizer** adds a layer that moves with the music: spectrums, waveforms, classic visualizers, meters, particles and more.
+- **Objects** adds shapes, colors, cards and progress bars.
+- **Stickers** adds badges, player controls and vinyl disks.
+- **Patterns** adds a bold moving pattern, such as a checkerboard, a tunnel or metaballs.
 
 ## With a layer selected
 
 <Screenshot
   src="/screenshots/handbook/editor-layer.png"
-  alt="The editor with the Particle Ring layer selected: Delete, Undo and Redo, Rename and Duplicate at the top, the layer's box on the preview, and Back, Placement, Settings, Effects and Play at the bottom"
+  alt="The editor with the Circle Spectrum layer selected: the layer's box on the preview, the selected layer with its handles and keyframe buttons, and Back and the layer's tools in the tool bar"
   markers={[
-    { x: 0.165, y: 0.075 },
-    { x: 0.5, y: 0.058 },
-    { x: 0.76, y: 0.058 },
-    { x: 0.9, y: 0.058 },
-    { x: 0.39, y: 0.218 },
-    { x: 0.06, y: 0.792 },
-    { x: 0.125, y: 0.885 },
-    { x: 0.355, y: 0.9 },
-    { x: 0.497, y: 0.9 },
-    { x: 0.64, y: 0.9 },
-    { x: 0.87, y: 0.9 },
+    { x: 0.16, y: 0.2 },
+    { x: 0.38, y: 0.792 },
+    { x: 0.89, y: 0.748 },
+    { x: 0.08, y: 0.87 },
+    { x: 0.5, y: 0.87 },
   ]}
 />
 
-<MarkerHeading n={1}>Delete</MarkerHeading>
-
-Removes the layer, after you confirm.
-
-<MarkerHeading n={2}>Undo and Redo</MarkerHeading>
-
-Step back and forward through your changes to this layer, from when you selected it.
-
-<MarkerHeading n={3}>Rename</MarkerHeading>
-
-Gives the layer a name of its own, shown on its row. Text and image layers have no Rename: their rows show their words or their picture instead.
-
-<MarkerHeading n={4}>Duplicate</MarkerHeading>
-
-Makes a copy of the layer, with the same settings and effects.
-
-<MarkerHeading n={5}>The layer's box</MarkerHeading>
+<MarkerHeading n={1}>The layer's box</MarkerHeading>
 
 The dashed box shows where the layer sits. Drag inside the preview to move it, and pinch to make it bigger or smaller.
 
-<MarkerHeading n={6}>The selected row</MarkerHeading>
+<MarkerHeading n={2}>The selected layer</MarkerHeading>
 
 Outlined in yellow, with a handle on each end for trimming.
 
-<MarkerHeading n={7}>Back</MarkerHeading>
+<MarkerHeading n={3}>Keyframes</MarkerHeading>
 
-Deselects the layer and brings back the buttons for the whole video.
+The **◇** button adds a keyframe where the playhead is. Keyframes let a layer move, grow, turn or fade over time: change a value at one keyframe and Vibely moves smoothly to the next. The curve button beside it sets the **Easing**, how the layer moves between two keyframes.
 
-<MarkerHeading n={8}>Placement</MarkerHeading>
+<MarkerHeading n={4}>Back</MarkerHeading>
 
-Where the layer sits and how it moves: its size, rotation and angles, how much it pulses with the beat, and its opacity.
+Deselects the layer and brings back the tools for the whole project.
 
-<MarkerHeading n={9}>Settings</MarkerHeading>
+<MarkerHeading n={5}>The layer's tools</MarkerHeading>
 
-Everything that makes this layer what it is: colours, shapes, how it reacts to the music. Each kind of layer has its own.
+Swipe the tool bar sideways to see them all:
 
-<MarkerHeading n={10}>Effects</MarkerHeading>
+- **Split** cuts the layer in two at the playhead. It's greyed out until the playhead is inside the layer.
+- **Duplicate** makes a copy with the same settings and effects.
+- **To Song End** makes the layer last until the song ends.
+- **Settings**: everything that makes this layer what it is, such as its colors and shapes. Each kind of layer has its own.
+- **Transform**: its **Size** and rotation.
+- **Center**: where it sits, from the middle of the frame.
+- **3D**: turning it out of the frame and toward the camera.
+- **Effects**: effects on this layer alone, such as a glow around a spectrum.
+- **Blend**: its **Opacity** and how it mixes with the layers under it.
+- **Rename** gives it a name of its own, shown on the timeline. Text and image layers have no Rename: they show their words or their picture instead.
+- **Delete** removes it, after you confirm.
 
-Effects on this layer alone, such as a glow around a spectrum.
+<Tip>A setting with a circled waveform button beside it can react to the music, such as a layer's Size and Opacity. Tap the button to choose what it listens to (the bass, the kick, the hi-hats or the vocals) and how strongly it reacts.</Tip>
 
-<MarkerHeading n={11}>Play</MarkerHeading>
+## With the song selected
 
-The same Play button, in the same place.
+<Screenshot
+  src="/screenshots/handbook/editor-song.png"
+  alt="The editor with the song selected: the song outlined with its handles, and Back, Replace Music, Fade, Slouly and Delete in the tool bar"
+  markers={[
+    { x: 0.4, y: 0.654 },
+    { x: 0.31, y: 0.87 },
+    { x: 0.49, y: 0.87 },
+    { x: 0.65, y: 0.87 },
+    { x: 0.83, y: 0.87 },
+  ]}
+/>
 
-<Tip>Selecting the background row shows the same bottom buttons as a layer does. It has no Delete, Rename or Duplicate: the background is always there.</Tip>
+<MarkerHeading n={1}>The selected song</MarkerHeading>
+
+Drag its handles to choose the part of the song that plays, and touch and hold it to move it in time.
+
+<MarkerHeading n={2}>Replace Music</MarkerHeading>
+
+Picks another song: from **Files**, the sound of a video with **Extract From Video**, or **Elsewhere** to see how to bring one in from another app. The layers keep their look and move to the new song.
+
+<MarkerHeading n={3}>Fade</MarkerHeading>
+
+Fades the song in at its start and out at its end, with **Fade In** and **Fade Out**.
+
+<MarkerHeading n={4}>Slouly</MarkerHeading>
+
+Opens Slouly on the App Store, our app for making slowed and reverb, sped up and other versions of a song.
+
+<MarkerHeading n={5}>Delete</MarkerHeading>
+
+Removes the song from the project. Undo brings it back.
