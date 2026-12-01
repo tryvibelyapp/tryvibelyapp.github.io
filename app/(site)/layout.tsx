@@ -33,6 +33,8 @@ export default function SiteLayout({
             <span>·</span>
             <Link href="/articles">Articles</Link>
             <span>·</span>
+            <Link href="/templates">Templates</Link>
+            <span>·</span>
             <Link href="/support">Support</Link>
             <span>·</span>
             <Link href="/privacy">Privacy</Link>

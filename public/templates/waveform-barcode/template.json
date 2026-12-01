@@ -1,0 +1,491 @@
+{
+  "audioTrack": {
+    "clip": {
+      "filename": "bundle://Demo.mp3",
+      "volumeAutomation": []
+    }
+  },
+  "camera": {
+    "azimuth": 0,
+    "distance": 0.866,
+    "elevation": 0,
+    "fieldOfView": 60,
+    "orientation": "landscape"
+  },
+  "effects": [
+    {
+      "id": "barrel",
+      "radius": {
+        "normal": 85,
+        "peak": 100
+      }
+    }
+  ],
+  "effectsOff": [
+    "barrel"
+  ],
+  "format": 1,
+  "groups": [
+    {
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "effects": [
+        {
+          "combine": "screen",
+          "edges": "stretch",
+          "id": "transform",
+          "offsetX": {
+            "normal": 0,
+            "peak": 100,
+            "reactive": false
+          },
+          "offsetY": {
+            "normal": 59,
+            "peak": 100,
+            "reactive": false
+          },
+          "opacity": {
+            "normal": 100,
+            "peak": 100,
+            "reactive": false
+          },
+          "rotation": 0,
+          "scaleX": 100,
+          "scaleY": 100
+        },
+        {
+          "id": "mirror",
+          "mirrorHorizontal": false,
+          "mirrorVertical": true,
+          "offsetX": 0,
+          "offsetY": 0
+        },
+        {
+          "bottom": 40,
+          "id": "crop",
+          "isInner": false,
+          "left": 0,
+          "right": 0,
+          "top": 40
+        },
+        {
+          "centerX": 50,
+          "centerY": 50,
+          "decay": 85,
+          "id": "godRays",
+          "intensity": {
+            "normal": 16,
+            "peak": 100,
+            "reactive": false
+          },
+          "length": {
+            "normal": 88,
+            "peak": 100,
+            "reactive": false
+          },
+          "threshold": 62
+        },
+        {
+          "amount": {
+            "normal": 59,
+            "peak": 123,
+            "preset": "pulse"
+          },
+          "id": "blur"
+        }
+      ],
+      "id": "34EBD3B0-AD1D-4276-AEEF-8A0B7DEDD46E",
+      "name": "Barcode",
+      "scale": 0.9976654052734375
+    },
+    {
+      "anchor": [
+        0.5,
+        0.515
+      ],
+      "blendMode": "difference",
+      "id": "9343AE82-5545-4695-89AC-AD4FAFD4738D",
+      "keyframes": [
+        {
+          "easing": {
+            "curve": "easeOut",
+            "strength": 0.5
+          },
+          "time": 35.207077777777776,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "scale": 1.0755533762276173
+          }
+        },
+        {
+          "time": 40.01959183673469,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 0,
+            "rotation": 0,
+            "scale": 1.0755533762276173
+          }
+        }
+      ],
+      "opacity": 0,
+      "scale": 1.0755533762276173
+    }
+  ],
+  "id": "049",
+  "modifiedAt": 817392246.363467,
+  "thumbnailAsset": "thumbnail-template-049",
+  "title": "Waveform Barcode",
+  "tracks": [
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "depth": 1,
+          "direction": "inward",
+          "effects": [],
+          "id": "3191B7C4-52E7-4A22-B365-8C1C6531C77D",
+          "particleCount": 200,
+          "particleSize": 1.1,
+          "seed": 388.31949721908995,
+          "shape": "circle",
+          "speed": 0.1,
+          "speedBoost": 0.5,
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Dust",
+          "transforms": {
+            "center": [
+              0.5,
+              0.5
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "keyframes": [
+              {
+                "time": 35.207077777777776,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 40.01958888888889,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 0,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              }
+            ],
+            "opacity": 0,
+            "rotation": 0,
+            "size": 1,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "dust"
+        }
+      ],
+      "id": "DDE421C3-4FA9-45FE-B505-35313C8DDC8D"
+    },
+    {
+      "clips": [
+        {
+          "arcRadius": 360,
+          "color": "#ffffff",
+          "duration": 0.005,
+          "effects": [
+            {
+              "bottom": 67,
+              "id": "crop",
+              "isInner": false,
+              "left": 0,
+              "right": 0,
+              "top": 33
+            },
+            {
+              "combine": "replace",
+              "edges": "empty",
+              "id": "transform",
+              "offsetX": {
+                "normal": 0,
+                "peak": 100,
+                "reactive": false
+              },
+              "offsetY": {
+                "normal": -22,
+                "peak": 100,
+                "reactive": false
+              },
+              "opacity": {
+                "normal": 100,
+                "peak": 100,
+                "reactive": false
+              },
+              "rotation": 0,
+              "scaleX": 100,
+              "scaleY": 100
+            }
+          ],
+          "fold": 0,
+          "id": "wave",
+          "radius": 0.5,
+          "shape": "standard",
+          "startTimeInTimeline": 11.13,
+          "thickness": 0.00625,
+          "timeRange": [
+            11.131666666666666,
+            35.24
+          ],
+          "title": "Waveform",
+          "transforms": {
+            "center": [
+              0.5,
+              0.5
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 1,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "waveform",
+          "useColorMap": false,
+          "waveformHeight": 0.66
+        }
+      ],
+      "groupID": "34EBD3B0-AD1D-4276-AEEF-8A0B7DEDD46E",
+      "id": "66B041B7-9771-4262-8014-C743201267BB"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "Michroma-Regular",
+          "id": "artist",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 12.84,
+          "text": "Artist Name",
+          "textAlignment": "center",
+          "textCase": "uppercase",
+          "timeRange": [
+            12.84,
+            40.015
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.555
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 0.7,
+            "rotation": 0,
+            "size": 0.016,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "groupID": "9343AE82-5545-4695-89AC-AD4FAFD4738D",
+      "id": "402E54A6-F872-420F-9B16-451EDBF2E811"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "AvenirNext-Heavy",
+          "id": "title",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 12.84,
+          "text": "Track Title",
+          "textAlignment": "center",
+          "textCase": "uppercase",
+          "timeRange": [
+            12.84,
+            40.015
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.475
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.046,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "groupID": "9343AE82-5545-4695-89AC-AD4FAFD4738D",
+      "id": "ECD8430B-709E-4B22-A2DD-BEBE6D150991"
+    },
+    {
+      "clips": [
+        {
+          "contentMode": "fill",
+          "effects": [],
+          "filename": "bundle://Logo White.png",
+          "id": "30B324C9-E3C9-4675-8D4F-855D1985ED50",
+          "shape": "circled",
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            12.84
+          ],
+          "title": "Image",
+          "transforms": {
+            "center": [
+              0.5,
+              0.5
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "keyframes": [
+              {
+                "time": 0,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 0,
+                  "rotation": 0,
+                  "size": 0.12656882405281067,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 2.3443111111111112,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "size": 0.17779046297073364,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 11.131655555555556,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "size": 0.17779046297073364,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 12.807066666666667,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 0,
+                  "rotation": 0,
+                  "size": 0.17779046297073364,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              }
+            ],
+            "opacity": 0,
+            "rotation": 0,
+            "size": 0.17779046,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "image"
+        }
+      ],
+      "id": "2E491829-7B5F-4A11-BB93-0A27E3800BEC"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "Yellowtail-Regular",
+          "id": "E9420B55-7DF0-494B-B8A6-BFEF5B097846",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 6.441666666666666,
+          "text": "presents",
+          "textAlignment": "center",
+          "textCase": "origin",
+          "timeRange": [
+            -0.04833333333333333,
+            4.641666666666667
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.7434205600479186
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.0390625,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "id": "F3607C29-5C55-46F3-ABBA-04FE7032A8F4"
+    }
+  ],
+  "videoTrack": {
+    "clips": []
+  }
+}

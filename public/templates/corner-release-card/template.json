@@ -1,0 +1,401 @@
+{
+  "audioTrack": {
+    "clip": {
+      "filename": "bundle://Demo.mp3",
+      "volumeAutomation": []
+    }
+  },
+  "camera": {
+    "azimuth": 0,
+    "distance": 0.866,
+    "elevation": 0,
+    "fieldOfView": 60,
+    "orientation": "landscape"
+  },
+  "effects": [
+    {
+      "amount": {
+        "normal": 60,
+        "peak": 100,
+        "reactive": false
+      },
+      "id": "vignette",
+      "softness": 45
+    }
+  ],
+  "format": 1,
+  "groups": [
+    {
+      "anchor": [
+        0.1614358364218329,
+        0.8289611410601977
+      ],
+      "id": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "keyframes": [
+        {
+          "time": 0,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 0,
+            "rotation": 0,
+            "scale": 1
+          }
+        },
+        {
+          "time": 1.402623015,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "scale": 1
+          }
+        },
+        {
+          "time": 38.461585873,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "scale": 1
+          }
+        },
+        {
+          "time": 39.985,
+          "values": {
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 0,
+            "rotation": 0,
+            "scale": 1
+          }
+        }
+      ],
+      "opacity": 0
+    }
+  ],
+  "id": "050",
+  "modifiedAt": 817395001.907799,
+  "thumbnailAsset": "thumbnail-template-050",
+  "title": "Corner Release Card",
+  "tracks": [
+    {
+      "clips": [
+        {
+          "contentMode": "fill",
+          "effects": [
+            {
+              "holes": {
+                "normal": 0,
+                "peak": 100,
+                "reactive": false
+              },
+              "id": "melt",
+              "scale": 28,
+              "seed": 972.9636493585682,
+              "warp": 14
+            },
+            {
+              "blue": 0,
+              "brightness": {
+                "normal": 16,
+                "peak": 100
+              },
+              "contrast": 10,
+              "green": 0,
+              "highlights": 0,
+              "hue": 0,
+              "id": "adjust",
+              "red": 0,
+              "saturation": 16,
+              "shadows": 0,
+              "vibrance": 0
+            }
+          ],
+          "filename": "bundle://magenta-haze-background.jpg",
+          "id": "art",
+          "shape": "standard",
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Image",
+          "transforms": {
+            "center": [
+              0.5,
+              0.5
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "keyframes": [
+              {
+                "time": 0,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 0,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 1.4026222222222222,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 38.46157777777778,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              },
+              {
+                "time": 39.985,
+                "values": {
+                  "centerX": 0.5,
+                  "centerY": 0.5,
+                  "horizontalAngle": 0,
+                  "opacity": 0,
+                  "rotation": 0,
+                  "size": 1,
+                  "verticalAngle": 0,
+                  "zPosition": 0
+                }
+              }
+            ],
+            "opacity": 0,
+            "rotation": 0,
+            "size": 1,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "image"
+        }
+      ],
+      "id": "A365E76E-E5DD-4951-82AE-B44D11F126B9"
+    },
+    {
+      "clips": [
+        {
+          "arcRadius": 360,
+          "bands": 48,
+          "color": "#ffffff",
+          "effects": [],
+          "fill": "bar",
+          "frequencyRange": [
+            20,
+            15000
+          ],
+          "frequencyScale": "logarithmic",
+          "height": 1.5,
+          "id": "spectrum",
+          "lineCap": "square",
+          "mirrored": false,
+          "radius": 0.5,
+          "shape": "standard",
+          "side": "a",
+          "startTimeInTimeline": 0,
+          "thickness": 0.00390625,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Audio Spectrum",
+          "transforms": {
+            "center": [
+              0.1965,
+              0.758
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.307,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "audioSpectrum"
+        }
+      ],
+      "groupID": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "id": "02D41A14-602C-4ECE-86C8-64FC23240502"
+    },
+    {
+      "clips": [
+        {
+          "contentMode": "fill",
+          "effects": [],
+          "filename": "bundle://magenta-haze-background.jpg",
+          "id": "cover",
+          "shape": "standard",
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Image",
+          "transforms": {
+            "center": [
+              0.084,
+              0.85
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.078,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "image"
+        }
+      ],
+      "groupID": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "id": "DF9546B5-0427-4E68-9E4E-321692B7333B"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "AvenirNext-Heavy",
+          "id": "artist",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "Artist Name",
+          "textAlignment": "left",
+          "textCase": "uppercase",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.23887167284366578,
+              0.8125989817310572
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.03,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "groupID": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "id": "DB4FE5EE-55DB-4365-A447-C9440E72581F"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "AvenirNext-Bold",
+          "id": "song",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "Song Name",
+          "textAlignment": "left",
+          "textCase": "uppercase",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.2028300623315364,
+              0.8625709044624138
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.022,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "groupID": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "id": "559FB150-8C81-474D-9125-21DAA237ED5F"
+    },
+    {
+      "clips": [
+        {
+          "color": "#ffffff",
+          "effects": [],
+          "fontName": "AvenirNext-DemiBold",
+          "id": "genre",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "Genre / Record Label",
+          "textAlignment": "left",
+          "textCase": "uppercase",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.23475859164420487,
+              0.8999222821203954
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 0.85,
+            "rotation": 0,
+            "size": 0.0175,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "groupID": "C303084F-BC14-467C-9760-50B2D17A05EB",
+      "id": "5ECB22F3-1B2D-4A5E-8127-79A4ABA2C079"
+    }
+  ],
+  "videoTrack": {
+    "clips": []
+  }
+}

@@ -22,3 +22,34 @@ Modelled on Procreate's help site: a **handbook** at `/handbook` (the reference,
 8. **Not built yet:**
    - **Search** with Pagefind: it indexes the built HTML after `next build` and runs in the browser, so it works on GitHub Pages with no server; the deploy workflow gains a Pagefind step. It only works on a built site, not in `yarn dev`.
    - **SEO:** per page a title ("<Page> - Vibely Handbook"), description, canonical URL and preview image (the page's first screenshot, else the site banner); a sitemap and robots file; breadcrumb structured data. No HowTo markup (Google stopped showing it in 2023).
+
+## Template pages
+
+Each template has a page at `/templates/<slug>` with a looping preview, a Download template button for its JSON and three steps to import it, listed at `/templates` (linked from the footer). The home page shows the two newest under a "Templates" heading, with a "See all templates" link; both lists use the one card, `app/(site)/_components/TemplateCard.tsx`, and the intro under the heading is `templatesIntro` in `lib/templates.ts`. Built from the folders in `public/templates/` by `lib/templates.ts`, so adding a template is adding one folder: no code. Decided November 2026.
+
+1. **The naming rule.** Every template on the site has one self-explanatory name that says what it draws ("Folded Card Player", never "#051"). The same name is the page's heading, its URL (the folder, as a slug: `folded-card-player`) and the top-level `title` inside its `template.json`, so a project imported from the file is called by that name. The slug is the name in lowercase letters and digits, spaces to hyphens. The build reads the name from `template.json` and fails if the folder isn't its slug, so the three can't drift apart. The app's bundled templates keep their numbers; a template that is also bundled in the app is copied from `ios/VibelyKit/VibelyModel/Sources/Templates/JSON/0NN.json` with only the top-level `title` line changed. No "Spotify" in a name or URL.
+2. **A folder:**
+
+   ```
+   public/templates/<slug>/
+     info.json      {"line": "...", "date": "2026-12-01", "minVersion": "4.0.4"}
+     template.json  the file people download; its "title" is the template's name
+     preview.mp4    H.264, no sound
+     preview.webm   VP9, no sound
+     preview.png    the video's first frame: the poster, the list picture and the link preview
+   ```
+
+   `line` is the one sentence on the page saying what it draws (the list shows only the name). `date` orders the list, newest first (ties by name), and shows on the page as "Editorial on 1 Dec 2026". `minVersion` is optional and shows as "Works with Vibely v4.0.4 or later." (the page adds the "v"; `info.json` keeps "4.0.4").
+3. **Shape:** whatever the template exports (16:9, or 9:16 for a TikTok one). Nothing to declare: the page reads it from `preview.png`'s size, and the three files are cut from the same export, so they agree. The list shows every picture whole in a 16:9 frame (a tall one on a dark panel inside it).
+4. **Budget:** the long side 1280 pixels (1280 x 720 landscape, 720 x 1280 portrait), 5 to 6 seconds from the middle of a full export (Pro, no watermark), each video under about 4 MB, no audio track (the page plays muted). If a busy template goes over 4 MB, raise `-crf` a step at a time. The launch three came out between 0.3 and 0.75 MB each.
+5. **The first frame** is also the list picture and the link preview a DM shows, so start the cut on a frame that reads well on its own: the look fully on screen, no fade from black. A layer that comes and goes with the music (#049's barcode bars) needs the frames looked at, not the clock: grab a sheet (`ffmpeg -ss 16 -t 0.8 -i in.mp4 -map 0:v:0 -vf "scale=480:-2,tile=4x6" -frames:v 1 sheet.png` shows 24 frames in a row) and start on a strong one (frame n is at n / 30 seconds at 30 fps).
+6. **Encoding**, from an export (`in.mp4`), `-ss` the start and `-t` the length in seconds. Vibely's exports also hold the song and a cover picture stream, so map the video stream alone:
+
+   ```bash
+   ffmpeg -ss 17 -t 6 -i in.mp4 -map 0:v:0 -an -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)'" -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart preview.mp4
+   ffmpeg -i preview.mp4 -an -c:v libvpx-vp9 -crf 36 -b:v 0 -row-mt 1 preview.webm
+   ffmpeg -i preview.mp4 -frames:v 1 preview.png
+   ```
+
+7. **Checks the build makes:** a missing or broken file in a folder (one of the three previews, `info.json`, `template.json`, a `preview.png` that isn't a PNG) or a folder that isn't its title's slug stops `yarn build` with a message naming the folder, the file and what was expected. So does having no folders at all, since the static export can't build `/templates/[slug]` with none: keep at least one.
+8. **Links** are shared without a trailing slash (`tryvibely.app/templates/folded-card-player`); with one, GitHub Pages gives a 404.
