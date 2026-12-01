@@ -1,0 +1,378 @@
+{
+  "audioTrack": {
+    "clip": {
+      "filename": "bundle://Demo.mp3",
+      "volumeAutomation": []
+    }
+  },
+  "camera": {
+    "azimuth": 0,
+    "distance": 0.866,
+    "elevation": 0,
+    "fieldOfView": 60,
+    "orientation": "portrait"
+  },
+  "effects": [],
+  "format": 1,
+  "id": "pink-starburst-cover",
+  "modifiedAt": 817811403.112317,
+  "title": "Pink Starburst Cover",
+  "tracks": [
+    {
+      "clips": [
+        {
+          "angle": 0,
+          "animation": "none",
+          "colors": [
+            "#ec6aa6"
+          ],
+          "effects": [],
+          "fill": "solid",
+          "id": "field",
+          "seed": 554.8836105452596,
+          "speed": 0.5,
+          "speedBoost": 0.5,
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Color",
+          "transforms": {
+            "center": [
+              0.5,
+              0.5
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 1,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "color"
+        }
+      ],
+      "id": "D2DF0DC0-7DB4-4C4A-A377-D958EE5DFDF0"
+    },
+    {
+      "clips": [
+        {
+          "arcRadius": 360,
+          "bands": 22,
+          "color": "#111111",
+          "effects": [
+            {
+              "id": "rotation",
+              "speed": 0.25,
+              "time": 0
+            }
+          ],
+          "fill": "bar",
+          "frequencyRange": [
+            30,
+            130
+          ],
+          "height": 0.16,
+          "id": "spikes-black",
+          "lineCap": "round",
+          "mirrored": false,
+          "radius": 0.45,
+          "shape": "circle",
+          "side": "a",
+          "startTimeInTimeline": 0,
+          "thickness": 0.0234375,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Audio Spectrum",
+          "transforms": {
+            "center": [
+              0.5,
+              0.35403206928838976
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.8,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "audioSpectrum"
+        }
+      ],
+      "id": "103B134A-14CD-46E0-8724-2F3C10A94CAF"
+    },
+    {
+      "clips": [
+        {
+          "arcRadius": 360,
+          "bands": 16,
+          "color": "#fae64d",
+          "effects": [
+            {
+              "id": "rotation",
+              "speed": -0.25,
+              "time": 0
+            }
+          ],
+          "fill": "bar",
+          "frequencyRange": [
+            40,
+            140
+          ],
+          "height": 0.13,
+          "id": "spikes-yellow",
+          "lineCap": "square",
+          "mirrored": false,
+          "radius": 0.4,
+          "shape": "circle",
+          "side": "a",
+          "startTimeInTimeline": 0,
+          "thickness": 0.0390625,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Audio Spectrum",
+          "transforms": {
+            "center": [
+              0.5,
+              0.34841409176029964
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.8,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "audioSpectrum"
+        }
+      ],
+      "id": "C43AE280-3590-4A9B-9303-AAD766F59F1B"
+    },
+    {
+      "clips": [
+        {
+          "chasingColor": "#ffffff",
+          "chasingHue": 0,
+          "chasingLength": 25,
+          "chasingSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "chasingThickness": 4,
+          "color": "#e95832",
+          "cornerRadius": 0,
+          "effects": [],
+          "height": 100,
+          "id": "diamond",
+          "isChasing": false,
+          "seed": 321.61949163216383,
+          "startTimeInTimeline": 0,
+          "surface": "solid",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Panel",
+          "transforms": {
+            "center": [
+              0.5,
+              0.3596500468164794
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 45,
+            "size": 0.25,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "translucency": 100,
+          "type": "panel",
+          "width": 100
+        }
+      ],
+      "id": "30088E31-297D-4912-8AAC-2AFF1EB04AB0"
+    },
+    {
+      "clips": [
+        {
+          "contentMode": "fill",
+          "effects": [
+            {
+              "angle": 90,
+              "color": "#000000",
+              "distance": 8,
+              "id": "dropShadow",
+              "opacity": {
+                "normal": 35,
+                "peak": 100,
+                "reactive": false
+              },
+              "softness": 24,
+              "spread": 0
+            }
+          ],
+          "filename": "bundle://Logo White.png",
+          "id": "cover",
+          "shape": "standard",
+          "startTimeInTimeline": 0,
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Image",
+          "transforms": {
+            "center": [
+              0.5,
+              0.3577773876404495
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.2078125,
+            "sizeReaction": {
+              "normal": 1,
+              "peak": 115,
+              "preset": "pulse",
+              "rest": 100
+            },
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "image"
+        }
+      ],
+      "id": "B639719F-7AE1-4655-A271-AED4779F7B74"
+    },
+    {
+      "clips": [
+        {
+          "color": "#111111",
+          "effects": [],
+          "fontName": "Oswald-Medium",
+          "id": "label",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "MY TOP SONG",
+          "textAlignment": "center",
+          "textCase": "origin",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.6237476591760298
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.0203125,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "id": "243E95DB-9747-437E-AF9F-D55ACCEF9A64"
+    },
+    {
+      "clips": [
+        {
+          "boxWidth": 4.5,
+          "color": "#111111",
+          "effects": [],
+          "fit": "shrink",
+          "fontName": "Anton-Regular",
+          "id": "title",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "SONG TITLE",
+          "textAlignment": "center",
+          "textCase": "origin",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.6937265917602997
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.0875,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "id": "3C960330-B72C-4E49-A026-1DC0FB8E3F2E"
+    },
+    {
+      "clips": [
+        {
+          "color": "#111111",
+          "effects": [],
+          "fontName": "Oswald-Medium",
+          "id": "artist",
+          "isScrolling": false,
+          "scrollDirection": "left",
+          "scrollSpeed": {
+            "normal": 20,
+            "peak": 100,
+            "reactive": false
+          },
+          "startTimeInTimeline": 0,
+          "text": "Artist",
+          "textAlignment": "center",
+          "textCase": "origin",
+          "timeRange": [
+            0,
+            40.01833333333333
+          ],
+          "title": "Text",
+          "transforms": {
+            "center": [
+              0.5,
+              0.7621488764044941
+            ],
+            "horizontalPerspectiveAngle": 0,
+            "opacity": 1,
+            "rotation": 0,
+            "size": 0.0296875,
+            "verticalPerspectiveAngle": 0,
+            "zPosition": 0
+          },
+          "type": "text"
+        }
+      ],
+      "id": "B44686BC-514F-45E6-9DBE-8B148082FAE5"
+    }
+  ],
+  "videoTrack": {
+    "clips": []
+  }
+}
