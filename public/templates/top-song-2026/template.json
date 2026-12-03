@@ -140,7 +140,7 @@
           "angle": 0,
           "animation": "none",
           "colors": [
-            "#1e1e1e"
+            "#120719"
           ],
           "effects": [],
           "fill": "solid",
@@ -174,7 +174,7 @@
     {
       "clips": [
         {
-          "color": "#e9978c",
+          "color": "#dc4bc2",
           "detail": 1,
           "effects": [
             {
@@ -188,7 +188,7 @@
           ],
           "id": "aura-salmon",
           "scale": 1,
-          "secondaryColor": "#b8564f",
+          "secondaryColor": "#7a1f6e",
           "seed": 211,
           "speed": 0.06,
           "speedBoost": 0.5,
@@ -224,7 +224,7 @@
     {
       "clips": [
         {
-          "color": "#5eba75",
+          "color": "#8a3fd1",
           "detail": 1,
           "effects": [
             {
@@ -238,7 +238,7 @@
           ],
           "id": "aura-accent",
           "scale": 0.8,
-          "secondaryColor": "#78a8f2",
+          "secondaryColor": "#4b1a7a",
           "seed": 677,
           "speed": 0.05,
           "speedBoost": 0.5,
@@ -283,7 +283,7 @@
             "reactive": false
           },
           "chasingThickness": 4,
-          "color": "#1e1e1e",
+          "color": "#120719",
           "cornerRadius": 100,
           "effects": [
             {
@@ -329,7 +329,7 @@
       "clips": [
         {
           "amplitude": 0.3,
-          "color": "#78a8f2",
+          "color": "#f2c7e7",
           "effects": [
             {
               "amount": {
@@ -340,7 +340,7 @@
               "id": "blur"
             },
             {
-              "color": "#a1a1f1",
+              "color": "#dc4bc2",
               "id": "glow",
               "size": 40,
               "strength": {
@@ -353,7 +353,7 @@
           "id": "ribbon",
           "lineCount": 12,
           "radius": 0.55,
-          "secondaryColor": "#a1a1f1",
+          "secondaryColor": "#dc4bc2",
           "seed": 14,
           "shape": "line",
           "speed": 0.05,
@@ -476,12 +476,12 @@
     {
       "clips": [
         {
-          "color": "#a6eec7",
+          "color": "#f2c7e7",
           "depth": 1,
           "direction": "inward",
           "effects": [
             {
-              "color": "#a6eec7",
+              "color": "#f2c7e7",
               "id": "glow",
               "size": 30,
               "strength": {
@@ -524,12 +524,12 @@
     {
       "clips": [
         {
-          "color": "#e9978c",
+          "color": "#dc4bc2",
           "depth": 1,
           "direction": "inward",
           "effects": [
             {
-              "color": "#e9978c",
+              "color": "#dc4bc2",
               "id": "glow",
               "size": 30,
               "strength": {
@@ -572,12 +572,12 @@
     {
       "clips": [
         {
-          "color": "#a6eec7",
+          "color": "#f2c7e7",
           "depth": 1,
           "direction": "inward",
           "effects": [
             {
-              "color": "#a6eec7",
+              "color": "#f2c7e7",
               "id": "glow",
               "size": 30,
               "strength": {
@@ -673,9 +673,9 @@
             "reactive": false
           },
           "startTimeInTimeline": 0,
-          "text": "Now for",
+          "text": "And your 2026",
           "textAlignment": "center",
-          "textCase": "origin",
+          "textCase": "uppercase",
           "timeRange": [
             0,
             3.6
@@ -684,7 +684,7 @@
           "transforms": {
             "center": [
               0.5,
-              0.421875
+              0.4453125
             ],
             "horizontalPerspectiveAngle": 0,
             "keyframes": [
@@ -692,11 +692,11 @@
                 "time": 0,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.421875,
+                  "centerY": 0.4453125,
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -705,11 +705,11 @@
                 "time": 0.6,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.421875,
+                  "centerY": 0.4453125,
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -718,11 +718,11 @@
                 "time": 2.7,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.421875,
+                  "centerY": 0.4453125,
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -731,11 +731,11 @@
                 "time": 3.3,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.421875,
+                  "centerY": 0.4453125,
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -743,7 +743,7 @@
             ],
             "opacity": 0,
             "rotation": 0,
-            "size": 0.075,
+            "size": 0.046875,
             "verticalPerspectiveAngle": 0,
             "zPosition": 0
           },
@@ -767,9 +767,9 @@
             "reactive": false
           },
           "startTimeInTimeline": 0,
-          "text": "your top",
+          "text": "Number one track",
           "textAlignment": "center",
-          "textCase": "origin",
+          "textCase": "uppercase",
           "timeRange": [
             0,
             3.6
@@ -790,7 +790,7 @@
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -803,7 +803,7 @@
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -816,7 +816,7 @@
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -829,7 +829,7 @@
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -842,7 +842,7 @@
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -850,7 +850,7 @@
             ],
             "opacity": 0,
             "rotation": 0,
-            "size": 0.075,
+            "size": 0.046875,
             "verticalPerspectiveAngle": 0,
             "zPosition": 0
           },
@@ -874,9 +874,9 @@
             "reactive": false
           },
           "startTimeInTimeline": 0,
-          "text": "song.",
+          "text": "is ...",
           "textAlignment": "center",
-          "textCase": "origin",
+          "textCase": "uppercase",
           "timeRange": [
             0,
             3.6
@@ -885,7 +885,7 @@
           "transforms": {
             "center": [
               0.5,
-              0.578125
+              0.5546875
             ],
             "horizontalPerspectiveAngle": 0,
             "keyframes": [
@@ -893,11 +893,11 @@
                 "time": 0,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.578125,
+                  "centerY": 0.5546875,
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -906,11 +906,11 @@
                 "time": 0.51,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.578125,
+                  "centerY": 0.5546875,
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -919,11 +919,11 @@
                 "time": 1.1,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.578125,
+                  "centerY": 0.5546875,
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -932,11 +932,11 @@
                 "time": 2.7,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.578125,
+                  "centerY": 0.5546875,
                   "horizontalAngle": 0,
                   "opacity": 1,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -945,11 +945,11 @@
                 "time": 3.3,
                 "values": {
                   "centerX": 0.5,
-                  "centerY": 0.578125,
+                  "centerY": 0.5546875,
                   "horizontalAngle": 0,
                   "opacity": 0,
                   "rotation": 0,
-                  "size": 0.075,
+                  "size": 0.046875,
                   "verticalAngle": 0,
                   "zPosition": 0
                 }
@@ -957,7 +957,7 @@
             ],
             "opacity": 0,
             "rotation": 0,
-            "size": 0.075,
+            "size": 0.046875,
             "verticalPerspectiveAngle": 0,
             "zPosition": 0
           },
@@ -969,9 +969,9 @@
     {
       "clips": [
         {
-          "color": "#ffffff",
+          "color": "#f2c7e7",
           "effects": [],
-          "fontName": "Michroma-Regular",
+          "fontName": "Futura-Bold",
           "id": "label",
           "isScrolling": false,
           "scrollDirection": "left",
@@ -992,7 +992,7 @@
           "transforms": {
             "center": [
               0.5,
-              0.1484375
+              0.155
             ],
             "horizontalPerspectiveAngle": 0,
             "opacity": 1,
@@ -1010,7 +1010,7 @@
     {
       "clips": [
         {
-          "boxWidth": 7.9,
+          "boxWidth": 10.1902,
           "color": "#ffffff",
           "effects": [],
           "fit": "shrink",
@@ -1026,7 +1026,7 @@
           "startTimeInTimeline": 0,
           "text": "Song Title",
           "textAlignment": "center",
-          "textCase": "origin",
+          "textCase": "uppercase",
           "timeRange": [
             0,
             40.01833333333333
@@ -1035,12 +1035,12 @@
           "transforms": {
             "center": [
               0.5,
-              0.2046875
+              0.208
             ],
             "horizontalPerspectiveAngle": 0,
             "opacity": 1,
             "rotation": 0,
-            "size": 0.059375,
+            "size": 0.046,
             "verticalPerspectiveAngle": 0,
             "zPosition": 0
           },
@@ -1056,7 +1056,7 @@
           "contentMode": "fill",
           "effects": [
             {
-              "color": "#e9978c",
+              "color": "#dc4bc2",
               "id": "glow",
               "size": 90,
               "strength": {
@@ -1078,12 +1078,12 @@
           "transforms": {
             "center": [
               0.5,
-              0.40625
+              0.398
             ],
             "horizontalPerspectiveAngle": 0,
             "opacity": 1,
             "rotation": 0,
-            "size": 0.3125,
+            "size": 0.28,
             "sizeReaction": {
               "normal": 1,
               "peak": 103,
@@ -1104,7 +1104,7 @@
         {
           "color": "#ffffff",
           "effects": [],
-          "fontName": "Exo-Regular",
+          "fontName": "Futura-Medium",
           "id": "artist",
           "isScrolling": false,
           "scrollDirection": "left",
@@ -1125,7 +1125,7 @@
           "transforms": {
             "center": [
               0.5,
-              0.59765625
+              0.583
             ],
             "horizontalPerspectiveAngle": 0,
             "opacity": 1,
@@ -1307,8 +1307,10 @@
     {
       "clips": [
         {
+          "boxWidth": 4.6429,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-1-number",
           "isScrolling": false,
@@ -1329,7 +1331,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.20355555555555555,
+              0.26667,
               0.671875
             ],
             "horizontalPerspectiveAngle": 0,
@@ -1348,8 +1350,10 @@
     {
       "clips": [
         {
+          "boxWidth": 9.1111,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-1-label",
           "isScrolling": false,
@@ -1370,7 +1374,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.8174388888888889,
+              0.68611,
               0.675
             ],
             "horizontalPerspectiveAngle": 0,
@@ -1389,8 +1393,10 @@
     {
       "clips": [
         {
+          "boxWidth": 4.6429,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-2-number",
           "isScrolling": false,
@@ -1411,7 +1417,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.18605555555555553,
+              0.26667,
               0.7421875
             ],
             "horizontalPerspectiveAngle": 0,
@@ -1430,8 +1436,10 @@
     {
       "clips": [
         {
+          "boxWidth": 9.1111,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-2-label",
           "isScrolling": false,
@@ -1452,7 +1460,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.8107138888888888,
+              0.68611,
               0.7453125
             ],
             "horizontalPerspectiveAngle": 0,
@@ -1471,8 +1479,10 @@
     {
       "clips": [
         {
+          "boxWidth": 4.6429,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-3-number",
           "isScrolling": false,
@@ -1493,7 +1503,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.13343888888888888,
+              0.26667,
               0.8125
             ],
             "horizontalPerspectiveAngle": 0,
@@ -1512,8 +1522,10 @@
     {
       "clips": [
         {
+          "boxWidth": 9.1111,
           "color": "#ffffff",
           "effects": [],
+          "fit": "shrink",
           "fontName": "Exo-Black",
           "id": "stat-3-label",
           "isScrolling": false,
@@ -1534,7 +1546,7 @@
           "title": "Text",
           "transforms": {
             "center": [
-              0.8033388888888889,
+              0.68611,
               0.815625
             ],
             "horizontalPerspectiveAngle": 0,
