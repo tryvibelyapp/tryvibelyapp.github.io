@@ -1,0 +1,74 @@
+export const meta = {
+  title: "Reacting to music",
+  description:
+    "Make any Vibely setting move with your song: the Reaction panel with React, Preset (Bass, Kick, Snare, Hi-hats, Vocals), Frequency Range, At Rest and On the Beat. Plus the song's tempo and beats.",
+  order: 1,
+};
+
+Visualizers such as Spectrum and Waveform follow your song by themselves. Beyond them, most settings with a number can follow the music too: a layer that grows on every kick, a glow that flares on the snare, a pattern that speeds up with the vocals.
+
+## The waveform button
+
+A setting that can react has a round waveform button next to its value, such as **Frame size** in Transform, **Opacity** in Blend, a pattern's **Speed** or an effect's **Amount**. About 50 settings across the layers and effects have one.
+
+<Screenshot
+  src="/screenshots/handbook/reaction-on.png"
+  alt="The Transform panel, with the waveform button beside Frame size turned on"
+  crop={{ x: 0, y: 0.683, w: 1, h: 0.187 }}
+  outline={{ x: 0.81, y: 0.742, w: 0.095, h: 0.036 }}
+/>
+
+The button is white when the setting is still. It turns purple when the setting reacts. Tap it to open the **Reaction** panel for that setting.
+
+## The Reaction panel
+
+The panel slides up over the one you were in, with the setting's name at the top. Turn on **React** to make the setting follow the music. The down arrow on the left, above the timeline, takes you back to the panel under it.
+
+### What it listens to
+
+<Screenshot
+  src="/screenshots/handbook/reaction-preset.png"
+  alt="Preset set to Kick, with Frequency Range from 40 Hz to 100 Hz"
+  crop={{ x: 0, y: 0.684, w: 1, h: 0.243 }}
+/>
+
+**Preset** picks the part of the song the setting listens to:
+
+- **Bass (Auto):** the song's bass, measured against how loud the bass gets in that song, so it works the same on a quiet song and a loud one.
+- **Pulse:** a strong pulse on the beat. A very loud hit can push the setting past On the Beat.
+- **Kick**, **Snare / Clap**, **Hi-hats** and **Vocals:** the frequencies where each usually sits.
+
+**Frequency Range** shows those frequencies, from 0 to 20,000 Hz. Drag its ends, or tap a value to type one. Every song puts its instruments in slightly different places, so a preset is a starting point: if the kick doesn't land, widen or move the range. Once you move it, the preset says **Custom**.
+
+### How far it moves
+
+<Screenshot
+  src="/screenshots/handbook/reaction-levels.png"
+  alt="At Rest at 100% and On the Beat at 125%, with the note under them"
+  crop={{ x: 0, y: 0.752, w: 1, h: 0.208 }}
+/>
+
+- **At Rest** is the value in silence.
+- **On the Beat** is the value on the loudest hit.
+
+Both are a share of the value you set on the setting's own row, from 0% to 300%. In between, the setting follows the music frame by frame.
+
+For example, with **Frame size** at 800px, **At Rest** at 100% and **On the Beat** at 150%, the layer is 800px in the quiet parts and grows up to 1200px on the hits. With **At Rest** at 0%, it disappears when the music stops.
+
+<Tip>Frame size starts at 100% and 125%, a gentle pop on each hit. Raise On the Beat for a bigger jump, or lower At Rest to make the layer shrink in the quiet parts.</Tip>
+
+### Good to know
+
+- **Keyframes still work.** The reaction moves the value around whatever the keyframes set at that moment (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)).
+- **Undo** takes back a change in the panel like any other change.
+- **The export reacts exactly like the preview,** frame for frame.
+
+## Beats and tempo
+
+A few seconds after you add a song, Vibely works out its tempo and beats. The tempo shows before the song's name on the timeline, such as **75bpm - Demo** (see [Choosing a song](/handbook/music/choosing-a-song)). Vibely uses the beats in a few places:
+
+- **Snapping:** clips snap to the beats while you drag them on the timeline (see [The timeline](/handbook/editor/the-timeline)).
+- **Metronome**, **Beat Pulse** and **Beat Count:** layers in the Visualizer sheet's Meters section that tick, pulse or count along with the beat.
+- **Patterns:** many pattern layers can **Switch**, such as turning or flipping, **Every Beat**, **Every Bar** or at a **Custom Time**.
+
+Working out the beats needs **Song Analysis**, on iOS 27 and later. You can turn it off in [Settings](/handbook/settings/settings) on an older iPhone that slows down.
