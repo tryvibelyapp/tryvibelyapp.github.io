@@ -1,0 +1,90 @@
+export const meta = {
+  title: "Exporting your video",
+  description:
+    "Export a Vibely project as a video saved in Photos: resolution, frame rate, watermark, the free 10-second preview, Vibely Pro and posting to TikTok, Reels or Shorts.",
+  order: 1,
+};
+
+When your project is ready, Vibely turns it into a video file and saves it in Photos, ready to post.
+
+## Export settings
+
+Tap the purple button at the top right of the editor to open **Export settings**.
+
+<Screenshot
+  src="/screenshots/handbook/export-settings.png"
+  alt="Export settings over the editor: Resolution SD, Frame rate 30 FPS, Watermark on, the estimated file size and Export with the free preview line under it"
+  markers={[
+    { x: 0.79, y: 0.096 },
+    { x: 0.54, y: 0.723 },
+    { x: 0.885, y: 0.935 },
+  ]}
+/>
+
+1. **The Export settings button.**
+2. **Estimated file size**, which changes with your settings and the length of your video.
+3. **What a free export makes**, under the **Export** button.
+
+### Resolution
+
+How sharp the video is, from **SD** up to **UHD**. Each choice shows its size in pixels for your project's shape.
+
+<Screenshot
+  src="/screenshots/handbook/export-resolution.png"
+  alt="The Resolution list for a 16:9 project: SD 854 × 480, HD 1280 × 720, FHD 1920 × 1080, QHD 2560 × 1440 and UHD 3840 × 2160"
+  crop={{ x: 0, y: 0.3, w: 1, h: 0.33 }}
+/>
+
+**UHD** isn't offered for **1:2 Duo Portrait** and **2:1 Duo Landscape**: its long side would be over 4096 pixels, more than Vibely can export.
+
+### Frame rate
+
+**30 FPS** or **60 FPS**, the number of pictures per second. 60 FPS moves more smoothly and makes a bigger file.
+
+<Tip>FHD at 30 FPS suits TikTok, Reels and Shorts. It exports faster than UHD or 60 FPS.</Tip>
+
+### Watermark
+
+The small **vibely visualizer** badge that moves around the picture. With Vibely Pro, it's off unless you turn it on.
+
+## Free and Vibely Pro
+
+Without Vibely Pro, **Export** makes a free preview: the first 10 seconds of your video, at SD and 30 FPS, with the watermark. The line under the button says so.
+
+Picking a higher resolution, 60 FPS or no watermark opens Vibely Pro. If you close it, the settings go back to the free preview's.
+
+With Vibely Pro, you export the whole video at the settings you choose. Vibely keeps them for your next projects too.
+
+## While it exports
+
+Tap **Export**. The settings close and the editor shows how far along the export is, as a percentage. A long video at UHD can take a while.
+
+<Caution>Keep Vibely open and in front until the export is done.</Caution>
+
+Tap **Cancel** to stop. Nothing is saved.
+
+The first time you export, Vibely asks for access to Photos, where it saves your videos. If that access is turned off, Vibely says why it needs it, with a button to its page in the Settings app.
+
+## Saved in Photos
+
+When it's done, your video plays on the **Saved in Photos** screen.
+
+<Screenshot
+  src="/screenshots/handbook/export-saved.png"
+  alt="Saved in Photos: the video playing with the watermark, the caption card and the TikTok, Reels, Shorts and More buttons"
+  markers={[
+    { x: 0.04, y: 0.651 },
+    { x: 0.08, y: 0.888 },
+    { x: 0.94, y: 0.888 },
+  ]}
+/>
+
+1. **Caption:** tap it to copy a caption for your post, with a link to Vibely.
+2. **TikTok**, **Reels** and **Shorts** open that app, so you can post the video and paste the caption. If the app isn't on your iPhone, the share sheet opens instead.
+3. **More** opens the share sheet, to send the video anywhere else.
+
+Close the screen with the **X** to go back to your project.
+
+## What's in the file
+
+Your video is an MP4 file named after your project. It keeps your song's title, artist and other tags. Its cover picture is a frame of the video. It never carries your location or the name of your device.
