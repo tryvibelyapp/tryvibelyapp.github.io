@@ -1,12 +1,37 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { HandbookChapter } from "@/lib/handbook";
 
 // The handbook's table of contents. A chapter folds open to list its articles;
 // the one holding the current page starts open. At phone width the whole list
 // sits behind a Contents button.
+//
+// Opening another page keeps the list as it was: the chapters left open and how
+// far it's scrolled (its scroll box is the wide-screen column in HandbookPage) are
+// kept for the browser tab and put back before the new page paints, so picking a
+// page low in a long chapter doesn't jump the list back to the top.
+const memoryKey = "handbook-sidebar";
+
+type Memory = { open: string[]; scrollTop: number };
+
+function readMemory(): Memory | null {
+  try {
+    const saved = sessionStorage.getItem(memoryKey);
+    return saved ? (JSON.parse(saved) as Memory) : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeMemory(memory: Memory) {
+  try {
+    sessionStorage.setItem(memoryKey, JSON.stringify(memory));
+  } catch {
+    // Private browsing can refuse storage; the list then simply starts fresh.
+  }
+}
 export default function Sidebar({
   introduction,
   chapters,
@@ -26,6 +51,60 @@ export default function Sidebar({
       ),
   );
 
+  const navRef = useRef<HTMLElement>(null);
+  const restoredScroll = useRef<number | null>(null);
+  // True while the remembered chapters are still to be laid out: the scroll waits for them.
+  const awaitingChapters = useRef(false);
+  const scrollBox = () => navRef.current?.parentElement ?? null;
+
+  // Before the first paint: the chapters that were open on the last page, plus this
+  // page's own, and where the list was scrolled.
+  useLayoutEffect(() => {
+    const memory = readMemory();
+    if (!memory) return;
+    restoredScroll.current = memory.scrollTop;
+    const missing = memory.open.filter((slug) => !openChapters.has(slug));
+    if (missing.length > 0) {
+      awaitingChapters.current = true;
+      setOpenChapters((open) => new Set([...open, ...missing]));
+    }
+    // Only on the first render: later changes are the reader's own.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Once those chapters are laid out, scroll back to where the list was.
+  useLayoutEffect(() => {
+    if (awaitingChapters.current) {
+      awaitingChapters.current = false;
+      return;
+    }
+    const box = scrollBox();
+    const top = restoredScroll.current;
+    if (box && top !== null) {
+      restoredScroll.current = null;
+      box.scrollTop = top;
+    }
+  }, [openChapters]);
+
+  // A page opened while the list stays mounted still opens its chapter.
+  useEffect(() => {
+    const chapter = chapters.find((c) => c.articles.some((a) => a.href === currentHref));
+    if (chapter) setOpenChapters((open) => (open.has(chapter.slug) ? open : new Set([...open, chapter.slug])));
+  }, [currentHref, chapters]);
+
+  // Remember the open chapters and the scroll whenever either changes.
+  useEffect(() => {
+    const box = scrollBox();
+    const save = () => {
+      // Not while the remembered scroll is still to be put back: it would be lost.
+      if (restoredScroll.current !== null) return;
+      writeMemory({ open: [...openChapters], scrollTop: box?.scrollTop ?? 0 });
+    };
+    save();
+    box?.addEventListener("scroll", save, { passive: true });
+    return () => box?.removeEventListener("scroll", save);
+  }, [openChapters]);
+
   function toggle(slug: string) {
     setOpenChapters((open) => {
       const next = new Set(open);
@@ -36,7 +115,7 @@ export default function Sidebar({
   }
 
   return (
-    <nav aria-label="Handbook contents" className="text-sm">
+    <nav ref={navRef} aria-label="Handbook contents" className="text-sm">
       <button
         type="button"
         onClick={() => setOpenOnPhone((open) => !open)}
@@ -98,8 +177,12 @@ function PageLink({
   isCurrent: boolean;
 }) {
   return (
+    // Next.js would scroll the new page into view, which also scrolls this list back
+    // to its top; the link sends the page to its top itself and leaves the list be.
     <Link
       href={href}
+      scroll={false}
+      onClick={() => window.scrollTo({ top: 0 })}
       aria-current={isCurrent ? "page" : undefined}
       className={`block rounded-lg px-2 py-1.5 ${
         isCurrent ? "font-semibold text-zinc-50" : "text-zinc-400 hover:text-zinc-50"
