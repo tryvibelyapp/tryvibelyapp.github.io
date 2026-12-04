@@ -1,0 +1,31 @@
+export const meta = {
+  title: "Peak Bars",
+  description:
+    "The Peak Bars clip in Vibely: a bar spectrum in lit segments, with caps that float down after each peak. Its settings set the bars, gap, gain, frequencies, how fast the caps fall and the colors.",
+  order: 7,
+};
+
+Peak Bars draws your song as a row of bars made of lit segments, like the level lights on an old stereo. A thin cap sits above each bar, holds the highest point it reached and floats back down. It's one of the **Classic** visualizers, in the spirit of the visualizations old music players had. It fills the frame.
+
+<Screenshot
+  src="/screenshots/handbook/clips/peak-bars.png"
+  alt="The Peak Bars clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar, then **Peak Bars** in the **Classic** section. It starts as big as the frame, with bars that are green at the bottom and turn red toward the top.
+
+## Settings
+
+- **Bars** is how many bars there are, from 8 to 96. It starts at 32.
+- **Gap** is the space between the bars, from 0% (bars side by side) to 80% of each bar. It starts at 25%.
+- **Gain** is how high the bars jump, from 0% to 1000%. 100% is the music's own level.
+- **Frequency Range** is the part of the sound the bars spread over, from 0 to 20,000 Hz, the bass on the left. It starts at 40 to 16,000 Hz, almost the whole song. Drag its ends, or tap a value to type one.
+- **Fall** is how fast the caps fall back down, from 20% to 300%. It starts at 100%. Lower keeps the peaks up longer.
+- **Color** is the color at the bottom of the bars.
+- **Second Color** is the color at the top of the bars. The bars shade from **Color** to it as they climb. The caps are this color too.
+
+None of these rows has a waveform button. The bars always follow the music by themselves.
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

@@ -1,0 +1,44 @@
+export const meta = {
+  title: "Particles",
+  description:
+    "The Particles clip in Vibely: many small moving shapes such as snow, stars, hearts or numbers. Its settings set how many there are, their shape, direction, Depth, color and speed.",
+  order: 18,
+};
+
+Particles fills the frame with many small moving shapes: dots, stars, snowflakes, hearts, flowers or numbers. Snow, Starfield and the other tiles are looks of this one clip, so you can turn one into another in its Settings.
+
+<Screenshot
+  src="/screenshots/handbook/clips/particles.png"
+  alt="The Particles clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar. Six tiles in the **Particles** section add a Particles clip, each with a different starting look:
+
+- **Snow:** white snowflakes falling down, with Depth.
+- **Particles:** 60 white squares drifting left, all on one flat plane.
+- **Starfield:** white dots flying out from the middle at full Depth, like flying through space.
+- **Hearts:** pink hearts drifting up, a few near ones big and bright.
+- **Blossoms:** soft pink flowers drifting right, spread out in Depth.
+- **Numbers:** white digits falling down, with a little Depth.
+
+The other tiles in the section are clips of their own: [Particle Ring](/handbook/clips/particle-ring), [Vortex](/handbook/clips/vortex) and [Night Sky](/handbook/clips/night-sky).
+
+## Settings
+
+- **Particle Count** is how many shapes there are, from 1 to 1000.
+- **Particle Size** is how big they are, from 10% to 250%.
+- **Shape** is what each one looks like: **Square**, **Circle**, **Star**, **Ring**, **Triangle**, **Diamond**, **Plus**, **Crescent**, **Snowflake**, **Heart**, **Flower** or **Number** (a random digit on each).
+- **Points** shows only with the **Star** shape. It's how many tips the star has, from 3 to 8.
+- **Direction** is where they move: **Left**, **Right**, **Up** or **Down**, **Outward** from the middle in every direction, or **Inward** from past the edges to the middle.
+- **Depth** is how far apart from you the shapes are spread, from 0% to 100%. At 0% they're all on one flat plane. The more Depth, the smaller, slower and fainter the far ones get.
+- **Color** is the color of the shapes.
+- **Speed** is how fast they move on their own, from 0% to 100%.
+- **Speed Boost** is how much the music speeds them up, from 0% to 100%.
+
+None of these rows has a waveform button. Speed Boost is how the shapes follow the music.
+
+<Tip>To fly through any shape the way Starfield does, set **Direction** to **Outward** and **Depth** to 100%.</Tip>
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

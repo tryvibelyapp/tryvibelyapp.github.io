@@ -6,7 +6,7 @@ export const chapters = [
   { slug: "music", title: "Music" },
   { slug: "editor", title: "Editor" },
   { slug: "video", title: "Video" },
-  { slug: "layers", title: "Layers" },
+  { slug: "clips", title: "Clips" },
   { slug: "reacting-to-music", title: "Reacting to music" },
   { slug: "effects", title: "Effects" },
   { slug: "export", title: "Export" },

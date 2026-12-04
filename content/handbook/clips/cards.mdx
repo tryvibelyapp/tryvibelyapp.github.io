@@ -1,0 +1,42 @@
+export const meta = {
+  title: "Cards",
+  description:
+    "The card clip in Vibely: a rounded panel to sit a title, cover or player on. Its settings set its size, corners, Solid or Glass surface, color and a Chasing Edge of light.",
+  order: 21,
+};
+
+A card is a rounded panel to sit other clips on, like the panel behind a music player, a pill behind a title or a frosted glass box. Put it on a track above the clips that sit on it, so they're drawn over it.
+
+<Screenshot
+  src="/screenshots/handbook/clips/cards.png"
+  alt="A Card clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Objects** in the tool bar, then pick a tile in the **Cards** section. Each one is white and see-through:
+
+- **Card** adds a wide card with rounded corners.
+- **Pill** adds a smaller, thinner card with fully round ends.
+- **Glass** adds a card like **Card**, made of frosted glass.
+
+## Settings
+
+- **Width** and **Height** are the card's size, from 0% to 100% of the clip's square box. They set its shape. **Frame size** in **Transform** scales the whole card.
+- **Radius** rounds the corners, from 0% to 100%. At 0% they're square. At 100% the short ends are fully round, like a pill.
+- **Surface** is **Solid**, one even color, or **Glass**, which blurs what's under the card and tints it.
+- **Color** is the card's color.
+- **Translucency** is how strong the card's color is, from 0% to 100%. The higher it is, the more solid the card looks. On Glass, it's how strongly the color tints the blur.
+- **Chasing Edge** sends two short strokes of light around the card's edge, chasing each other. It's off at first.
+
+### With Chasing Edge on
+
+- **Edge Color** is the strokes' color.
+- **Hue** turns the strokes' color around the color wheel, from 0 to 180°/s. At 0 they keep the Edge Color.
+- **Thickness** is how thick the strokes are, from 0px to 40px.
+- **Length** is how long each stroke is, from 0% to 100% of its half of the edge.
+- **Speed** is how many times a minute the strokes go all the way round, from -100 to 100. A minus value sends them the other way.
+
+**Speed** has the waveform button. With React on, the strokes move with the music and stop in the quiet parts.
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

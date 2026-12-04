@@ -1,0 +1,32 @@
+export const meta = {
+  title: "Dot Sphere",
+  description:
+    "The Dot Sphere clip in Vibely: a turning ball of dots that bulges out with your song, the bass at the bottom and the highs at the top. Its settings set the rows, bulge, dot size, gain, frequencies, colors and speed.",
+  order: 6,
+};
+
+Dot Sphere draws a ball of dots that turns slowly and bulges out with the music. Each row of dots listens to its own part of the sound: the bass at the bottom, the highs at the top. It's one of the **Classic** visualizers, in the spirit of the visualizations old music players had. It fills the frame.
+
+<Screenshot
+  src="/screenshots/handbook/clips/dot-sphere.png"
+  alt="The Dot Sphere clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar, then **Dot Sphere** in the **Classic** section. It starts as big as the frame, with blue dots that turn white where the music pushes them out.
+
+## Settings
+
+- **Rows** is how many rows of dots run from the bottom of the ball to the top, from 8 to 48. More rows make a finer ball. It starts at 24.
+- **Bulge** is how far the music pushes the dots out, from 0% to 100%. At 0% the ball keeps its shape. It starts at 50%.
+- **Dot Size** is how big each dot is, from 2px to 20px.
+- **Gain** is how strongly the music pushes, from 0% to 1000%. 100% is the music's own level.
+- **Frequency Range** is the part of the sound the rows listen to, from 0 to 20,000 Hz, the lowest on the bottom row. It starts at 40 to 12,000 Hz. Drag its ends, or tap a value to type one.
+- **Color** is the color of the dots the music pushes out.
+- **Second Color** is the color of the dots at rest. A dot shades from it to **Color** as its row gets louder.
+- **Speed** is how fast the ball turns, from 0% to 300%. 100% is its own pace. At 0% it holds still.
+
+**Speed** has a waveform button. Turn on its reaction and the ball spins faster on the hits: it starts at its own speed in the quiet parts and goes up to three times as fast on the loudest beat. The other rows have none. The dots always follow the music by themselves.
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

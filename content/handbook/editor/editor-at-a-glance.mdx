@@ -1,7 +1,7 @@
 export const meta = {
   title: "The editor at a glance",
   description:
-    "A tour of the Vibely editor on iPhone: the preview, the playback buttons, the timeline with the song, video and layer tracks, and the tool bar along the bottom.",
+    "A tour of the Vibely editor on iPhone: the preview, the playback buttons, the timeline with the song, video and clip tracks, and the tool bar along the bottom.",
   order: 1,
 };
 
@@ -11,7 +11,7 @@ The editor is where a project comes together. It opens when you open a project, 
 
 <Screenshot
   src="/screenshots/handbook/editor.png"
-  alt="The editor with nothing selected: Close and Export Settings at the top, the preview, the playback buttons, the timeline with the song, video and layer tracks, and the tool bar"
+  alt="The editor with nothing selected: Close and Export Settings at the top, the preview, the playback buttons, the timeline with the song, video and clip tracks, and the tool bar"
   markers={[
     { x: 0.17, y: 0.075 },
     { x: 0.77, y: 0.075 },
@@ -39,7 +39,7 @@ Without Vibely Pro, you can export a free 10-second preview at SD with a waterma
 
 <MarkerHeading n={3}>Preview</MarkerHeading>
 
-Your video as it will look. Select a layer and you can drag it here to move it, or pinch to resize it.
+Your video as it will look. Select a clip and you can drag it here to move it, or pinch to resize it.
 
 <MarkerHeading n={4}>Full-Screen Preview</MarkerHeading>
 
@@ -63,15 +63,15 @@ The top row of the timeline is your song, with its name and its waveform. Tap it
 
 <MarkerHeading n={9}>Videos</MarkerHeading>
 
-The second row holds your videos, played one after another from the start. Tap **Choose Video** to add one from Photos. Once you have one, a **+** at the right end of the row adds more. Tap a video to select it: it has most of a layer's tools (below), and **Replace** to swap in another video.
+The second row holds your videos, played one after another from the start. Tap **Choose Video** to add one from Photos. Once you have one, a **+** at the right end of the row adds more. Tap a video to select it: it has most of a clip's tools (below), and **Replace** to swap in another video.
 
-<MarkerHeading n={10}>Layers</MarkerHeading>
+<MarkerHeading n={10}>Clips</MarkerHeading>
 
-Every visual in your video is a layer: spectrums, particles, patterns, text, your cover art and more. Each layer sits on a row of its own, called a track, and a lower track is drawn over the ones above it.
+Every visual in your video is a clip: spectrums, particles, patterns, text, your cover art and more. Each clip sits on a row of its own, called a track, and a lower track is drawn over the ones above it.
 
-- **Tap** a layer to select it.
-- **Drag the handles** on either end of a selected layer to change when it starts and ends.
-- **Touch and hold** a layer, then drag it sideways to change when it plays, or up or down to move it to another track.
+- **Tap** a clip to select it.
+- **Drag the handles** on either end of a selected clip to change when it starts and ends.
+- **Touch and hold** a clip, then drag it sideways to change when it plays, or up or down to move it to another track.
 - **Drag the grip** (the three lines) to move a whole track up or down.
 - **Pinch** the timeline to zoom in and out.
 
@@ -79,13 +79,13 @@ The **eye** hides a track from the preview and the export, and keeps it on the t
 
 <MarkerHeading n={11}>Tool bar</MarkerHeading>
 
-The tools for the whole project: **Music**, **Video**, **Orientation**, **Camera** and **Effects**, then the tools that add layers: **Text**, **Image**, **Visualizer**, **Objects**, **Stickers** and **Patterns**. Swipe it sideways to see them all. [The tool bar](/handbook/editor/the-tool-bar) explains each one.
+The tools for the whole project: **Music**, **Video**, **Orientation**, **Camera** and **Effects**, then the tools that add clips: **Text**, **Image**, **Visualizer**, **Objects**, **Stickers** and **Patterns**. Swipe it sideways to see them all. [The tool bar](/handbook/editor/the-tool-bar) explains each one.
 
-## With a layer selected
+## With a clip selected
 
 <Screenshot
   src="/screenshots/handbook/editor-layer.png"
-  alt="The editor with the Circle Spectrum layer selected: the layer's box on the preview, the selected layer with its handles and keyframe buttons, and Back and the layer's tools in the tool bar"
+  alt="The editor with the Circle Spectrum clip selected: the clip's box on the preview, the selected clip with its handles and keyframe buttons, and Back and the clip's tools in the tool bar"
   markers={[
     { x: 0.16, y: 0.2 },
     { x: 0.38, y: 0.792 },
@@ -95,27 +95,27 @@ The tools for the whole project: **Music**, **Video**, **Orientation**, **Camera
   ]}
 />
 
-<MarkerHeading n={1}>The layer's box</MarkerHeading>
+<MarkerHeading n={1}>The clip's box</MarkerHeading>
 
-The dashed box shows where the layer sits. Drag inside the preview to move it, and pinch to make it bigger or smaller.
+The dashed box shows where the clip sits. Drag inside the preview to move it, and pinch to make it bigger or smaller.
 
-<MarkerHeading n={2}>The selected layer</MarkerHeading>
+<MarkerHeading n={2}>The selected clip</MarkerHeading>
 
 Outlined in yellow, with a handle on each end for trimming.
 
 <MarkerHeading n={3}>Keyframes</MarkerHeading>
 
-The **◇** button adds a keyframe where the playhead is. Keyframes let a layer move, grow, turn or fade over time: change a value at one keyframe and Vibely moves smoothly to the next. The curve button beside it sets the **Easing**, how the layer moves between two keyframes.
+The **◇** button adds a keyframe where the playhead is. Keyframes let a clip move, grow, turn or fade over time: change a value at one keyframe and Vibely moves smoothly to the next. The curve button beside it sets the **Easing**, how the clip moves between two keyframes.
 
 <MarkerHeading n={4}>Back</MarkerHeading>
 
-Deselects the layer and brings back the tools for the whole project.
+Deselects the clip and brings back the tools for the whole project.
 
-<MarkerHeading n={5}>The layer's tools</MarkerHeading>
+<MarkerHeading n={5}>The clip's tools</MarkerHeading>
 
-**Split**, **Duplicate** and **To Song End**, then **Settings** (what makes this layer what it is), **Transform**, **Center** and **3D** (where it sits), **Effects** and **Blend** (how it looks), and **Rename** and **Delete**. Swipe the tool bar sideways to see them all. [The tool bar](/handbook/editor/the-tool-bar) explains each one.
+**Split**, **Duplicate** and **To Song End**, then **Settings** (what makes this clip what it is), **Transform**, **Center** and **3D** (where it sits), **Effects** and **Blend** (how it looks), and **Rename** and **Delete**. Swipe the tool bar sideways to see them all. [The tool bar](/handbook/editor/the-tool-bar) explains each one.
 
-<Tip>A setting with a circled waveform button beside it can react to the music, such as a layer's **Frame size** and **Opacity**. Tap the button to choose what it listens to (the bass, the kick, the hi-hats or the vocals) and how strongly it reacts. See [Reacting to music](/handbook/reacting-to-music/reacting-to-music).</Tip>
+<Tip>A setting with a circled waveform button beside it can react to the music, such as a clip's **Frame size** and **Opacity**. Tap the button to choose what it listens to (the bass, the kick, the hi-hats or the vocals) and how strongly it reacts. See [Reacting to music](/handbook/reacting-to-music/reacting-to-music).</Tip>
 
 ## With the song selected
 
@@ -137,7 +137,7 @@ Drag its handles to choose the part of the song that plays, and touch and hold i
 
 <MarkerHeading n={2}>Replace Music</MarkerHeading>
 
-Picks another song: from **Files**, the sound of a video with **Extract From Video**, or **Elsewhere** to see how to bring one in from another app. The layers keep their look and move to the new song.
+Picks another song: from **Files**, the sound of a video with **Extract From Video**, or **Elsewhere** to see how to bring one in from another app. The clips keep their look and move to the new song.
 
 <MarkerHeading n={3}>Fade</MarkerHeading>
 

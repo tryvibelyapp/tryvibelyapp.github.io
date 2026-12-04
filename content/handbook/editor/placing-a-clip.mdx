@@ -1,0 +1,86 @@
+export const meta = {
+  title: "Placing a clip",
+  description:
+    "Move, size, turn and tilt a clip in Vibely: dragging and pinching in the preview, Transform, Center, 3D and Blend with its opacity and 18 blend modes.",
+  order: 4,
+};
+
+Every clip has a place in the frame, a size, a turn and a way of mixing with what's under it. You can change them right in the preview, or exactly with the **Transform**, **Center**, **3D** and **Blend** tools. Select a clip on the timeline to see them in the tool bar.
+
+## In the preview
+
+A selected clip shows a dashed box in the preview.
+
+<Screenshot
+  src="/screenshots/handbook/place-box.png"
+  alt="The Particle Ring clip selected, with its dashed box in the preview"
+  crop={{ x: 0, y: 0.15, w: 1, h: 0.32 }}
+/>
+
+- **Drag** inside the box to move the clip.
+- **Pinch** to make it bigger or smaller.
+
+While you drag, the clip snaps to the middle of the frame. Its edges snap to the edges of the frame too. A line shows where it snapped. To move freely without snapping, turn off **Layer Stickiness** in Settings.
+
+## Transform
+
+<Screenshot
+  src="/screenshots/handbook/place-transform.png"
+  alt="The Transform panel with Frame size at 826px and Rotate at 0°"
+  crop={{ x: 0, y: 0.683, w: 1, h: 0.187 }}
+/>
+
+- **Frame size** is the size of the clip's box, in pixels.
+- **Rotate** turns the clip in the frame, from 0° to 360°.
+
+Drag a ruler to change its value, or tap the value to type one. The waveform button beside **Frame size** makes the size follow the music, such as growing on every kick (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).
+
+## Center
+
+<Screenshot
+  src="/screenshots/handbook/place-center.png"
+  alt="The Center panel with X at 269px, Y at 0px and the buttons that move the clip by 1 or 10 pixels"
+  crop={{ x: 0, y: 0.683, w: 1, h: 0.317 }}
+/>
+
+- **X** and **Y** say where the middle of the clip is, counted from the middle of the frame. **X** goes right and **Y** goes up, so 0 and 0 is right in the middle.
+- The buttons under them move the clip by 1 or 10 pixels: left and right on the first row, up and down on the second. Use them to line clips up more exactly than a drag can.
+
+## 3D
+
+<Screenshot
+  src="/screenshots/handbook/place-3d.png"
+  alt="The 3D panel with Y Angle at 0°, X Angle at 13° and Z Position at 4%"
+/>
+
+- **Y Angle** and **X Angle** tilt the clip out of the frame, like a card turned in your hand.
+- **Z Position** brings the clip toward the camera, from 0% to 100%. It looks bigger and is drawn in front of the clips behind it.
+
+3D shows best when the camera moves too (see [Orientation and camera](/handbook/editor/orientation-and-camera)).
+
+## Blend
+
+<Screenshot
+  src="/screenshots/handbook/place-blend.png"
+  alt="The Blend panel with Opacity at 100% and the first blend modes: Normal, Darken, Multiply and Color Burn"
+  crop={{ x: 0, y: 0.683, w: 1, h: 0.257 }}
+/>
+
+**Opacity** makes the clip see-through, from 0% to 100%. Like Frame size, it can follow the music with its waveform button.
+
+**Blend Mode** sets how the clip mixes with the clips under it. Swipe the tiles to see them all; each tile shows what it does.
+
+- **Normal** draws the clip as it is.
+- **Darken**, **Multiply**, **Color Burn** and **Linear Burn** darken what's under the clip.
+- **Lighten**, **Screen**, **Color Dodge** and **Add** lighten it. They suit glows and light on a dark background.
+- **Overlay**, **Soft Light** and **Hard Light** add contrast.
+- **Difference** and **Exclusion** invert colors where the clips meet.
+- **Hue**, **Saturation**, **Color** and **Luminosity** take one part of the clip's color.
+
+## Videos and groups
+
+A video has the same **Transform**, **Center**, **3D** and **Blend**, with **Content Mode** at the top of Transform (see [Videos](/handbook/video/videos)).
+
+A group's **Transform** has **Scale** and **Rotate**. Its **Center** has **X** and **Y**. They move, size and turn every track in the group together. Each clip keeps its own place inside it (see [The timeline](/handbook/editor/the-timeline)).
+
+<Tip>Everything on this page can change during the video with keyframes, such as a clip that slides in or grows on a beat. See [Keyframes and easing](/handbook/editor/keyframes-and-easing).</Tip>

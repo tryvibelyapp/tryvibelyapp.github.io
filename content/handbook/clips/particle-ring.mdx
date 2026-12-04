@@ -1,0 +1,48 @@
+export const meta = {
+  title: "Particle Ring",
+  description:
+    "The Particle Ring clip in Vibely: a sphere of glowing dots that bursts into swirls on the beat. Its settings shape the dots, the sphere and the swirls that move them.",
+  order: 15,
+};
+
+Particle Ring is a sphere made of thousands of dots, seen as a ring with a dotted surface inside it. When the music is quiet it's a calm, clean ring. On loud beats it bursts into flowing swirls of dots. Its middle stays open for your cover art.
+
+<Screenshot
+  src="/screenshots/handbook/clips/particle-ring.png"
+  alt="The Particle Ring clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar, then **Particle Ring** in the **Particles** section. It starts as a white ring in the middle of the frame.
+
+It follows the music from the start: the waveform button on **Displace** is on, with **At Rest** at 0% and **On the Beat** at 100%. So the swirls come only on the hits.
+
+## Settings
+
+The first rows set the dots and the sphere they sit on:
+
+- **Particles in X** and **Particles in Y** are how many dots there are across and down, from 1 to 400 each. They start at 300. More dots look like a solid surface, fewer look dotted.
+- **Color** is the color of the dots.
+- **Particle Size** is how big each dot is, from 0 to 40.
+- **Particle Feather** is how soft each dot's edge is, from 0% (hard) to 100% (fully soft).
+- **Sphere Radius** is the size of the ring inside the clip's box, from 0 to 1000. Past about 500 the ring and its swirls get cut off at the edge of the box. To make the whole ring bigger, change its **Frame size** instead.
+- **Sphere Strength** is how far the dots inside the sphere are pushed out to its surface, from -200% to 200%. Below 100% the inside stays partly filled. Below 0% the dots are pulled in.
+- **Sphere Feather** is how softly the dots settle onto the surface. At 0% they make a hard line. Higher spreads them in a band inward.
+- **Opacity** is how solid each dot is, from 0% to 100%. It's separate from the clip's **Opacity** in **Blend**.
+
+The rest shape the swirls that move the dots:
+
+- **Displace** is how far the swirls move the dots, from 0 to 1000. This is the setting that makes the look.
+- **Flow X** and **Flow Y** make the swirls drift sideways or up and down.
+- **Flow Evolution** is how fast the swirls change shape.
+- **Offset Evolution** starts the swirls from a different pattern.
+- **Fractal Sum** is **Noise** for smooth swirls, or **Abs(noise)** for sharp creases.
+- **F Scale** is the size of the swirls. Higher gives finer detail.
+- **Octave Multiplier** is how much fine detail is layered over the big swirls.
+
+**Particle Size**, **Sphere Strength**, **Opacity** and **Displace** have the waveform button and can react to the music. **Sphere Radius** has none.
+
+<Tip>Put your cover in the middle: tap **Image** in the tool bar, pick your cover in its Settings and size it to sit inside the ring. A new clip goes on a track at the bottom, so it's drawn over the ring. For a neon look, add a **Glow** effect to the ring in the same color.</Tip>
+
+To make the whole ring pulse on the beat, turn on the waveform button on **Frame size** in **Transform**. Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

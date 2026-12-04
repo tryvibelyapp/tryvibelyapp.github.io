@@ -1,0 +1,59 @@
+export const meta = {
+  title: "Text",
+  description:
+    "The Text clip in Vibely: your words in a built-in font or your own, with Color, Image Fill, Alignment, Fixed Width, Text Case and a scrolling ticker.",
+  order: 1,
+};
+
+The Text clip puts your words in the video: a song title, the artist's name, a lyric or a line that scrolls across the frame like a ticker.
+
+<Screenshot
+  src="/screenshots/handbook/clips/text.png"
+  alt="The Text clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Text** in the tool bar. A text clip that says **Insert Your Text** appears, white, in the Michroma font. Like any new clip, it starts at the playhead, lasts 5 seconds and is selected, so its tools are in the tool bar.
+
+On the timeline, a text clip's bar shows its words. That's why it has no **Rename**: change the words instead.
+
+## Settings
+
+Tap **Settings** in the tool bar to open the panel.
+
+- **Text** is your words. Tap the row to type them in a sheet, then tap **Done**. You can write more than one line. **Done** stays grey while the text is empty.
+- **Color** is the color of the letters. It starts white.
+- **Image Fill** shows a picture through the letters instead of their color. Tap **Add Image** and pick one from **Gallery** or **Unsplash**. The picture covers the whole box of the text. To go back to the color, open the menu again and tap **Remove Image**.
+- **Alignment** is **Center**, **Left** or **Right**. It lines up the lines of a text that has more than one. It also says which edge stays put when the text gets wider: Left text grows to the right, Right text to the left and Center text both ways.
+- **Fixed Width** gives the text a box of its own. The box starts as wide as the text, so turning it on changes nothing until you change **Width**.
+- **Width** is how wide the box is, from 5% to 100% of the frame's longer side.
+- **Fit** says what happens when the text is wider than its box. **Wrap** breaks it onto more lines. **Shrink** keeps the lines and makes the letters smaller until they fit.
+- **Text Case** is **Origin** for the text as you typed it. **Uppercase** and **Lowercase** change every letter without retyping.
+- **Font** opens the list of fonts (see "Fonts" below).
+- **Scrolling** repeats the text end to end and slides it along without stopping, like a news ticker.
+- **Direction** is the way the text travels: **Left**, **Right**, **Up** or **Down**. It follows the clip, so after you turn it with **Rotate** the text still runs along its own lines.
+- **Speed** is how fast it scrolls, from 0% to 200%. It starts at 20%. At 100% the text travels its own length every second.
+
+**Width** and **Fit** show only with **Fixed Width** on. **Direction** and **Speed** show only with **Scrolling** on.
+
+**Speed** has the waveform button. With **React** on, the text scrolls only while the music plays: it runs on the hits and stops in the silence.
+
+## Fonts
+
+**Font** opens a sheet with two lists:
+
+- **Built-in** has the 22 fonts that come with Vibely, each name written in its own font.
+- **Your Fonts** has the fonts you added.
+
+Search at the top finds a font by its name. Tap a font to use it. The sheet closes.
+
+To add your own fonts, switch to **Your Fonts** and tap **Add Font**, then pick one or more font files in Files, such as .ttf or .otf files. They join Your Fonts and the first one goes on your text. To take a font off the list, swipe it to the left and tap **Remove Font**.
+
+## Size
+
+To make the letters bigger or smaller, pinch the text in the preview or change **Frame size** in **Transform**. The box around the text follows your words, so it's as wide and as tall as they are.
+
+<Tip>To show lyrics line by line, add one text clip and tap **Split** where the next line starts. Then change the words of the new half. Each half keeps the font, color and place.</Tip>
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

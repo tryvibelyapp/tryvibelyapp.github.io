@@ -1,0 +1,41 @@
+export const meta = {
+  title: "Beat counters",
+  description:
+    "The beat counter clips in Vibely: Metronome, Beat Pulse and Beat Count show your song's tempo and tick, flash or count along with its beats. Their settings set the style and colors.",
+  order: 9,
+};
+
+A beat counter shows your song's tempo, such as **75 BPM**. It moves along with the beats: it ticks like a metronome, flashes a ring or counts 1 2 3 4. Vibely works out the tempo and the beats by itself, so the counter keeps time with your song. On the timeline it's called **BPM Counter**, whichever tile you used.
+
+<Screenshot
+  src="/screenshots/handbook/clips/beat-counters.png"
+  alt="The Metronome clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar. Three tiles at the end of the **Meters** section add a beat counter:
+
+- **Metronome:** the tempo, with a dot for each beat of the bar under it. The dot of the beat you're on lights up.
+- **Beat Pulse:** the tempo in a ring that flashes on each beat, with an arc inside it that fills up over each bar.
+- **Beat Count:** the beat of the bar, large, with the tempo under it.
+
+The first beat of each bar is red, the others purple. They're all the same clip, so you can turn one into another later with **Style**.
+
+## Song Analysis
+
+A beat counter needs the song's beats, which **Song Analysis** works out a few seconds after you add a song (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)). Song Analysis works on iOS 27 and later. You can turn it off in [Settings](/handbook/settings/settings).
+
+- When Song Analysis is off, or on an older iOS, the three tiles aren't in the Meters section.
+- A beat counter already in your project then shows **--** in place of the tempo and doesn't move. It does the same until Vibely has finished working out a new song.
+
+## Settings
+
+- **Style** is how the beat is shown: **Metronome**, **Pulse** or **Count**, the same looks as the three tiles.
+- **Primary Color** is the beats after the first one in each bar. The ring flashes in it on those beats.
+- **Accent Color** is the first beat of each bar.
+- **Text Color** is the tempo, its label and the dots that aren't lit.
+
+None of these rows has a waveform button. The counter always follows the song's beats by itself.
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

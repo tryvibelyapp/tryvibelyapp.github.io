@@ -1,0 +1,32 @@
+export const meta = {
+  title: "Timer",
+  description:
+    "The Timer clip in Vibely: a clock that counts your song's time up or down. Its settings pick the Style of the digits, Elapsed or Remaining and the color.",
+  order: 23,
+};
+
+Timer shows how far into your song you are, in minutes and seconds, such as 01:25. It counts from where the song starts on the timeline. With no song, it counts the whole video. Pair it with a [Progress](/handbook/clips/progress) bar for a music player look.
+
+<Screenshot
+  src="/screenshots/handbook/clips/timer.png"
+  alt="The Timer clip selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Objects** in the tool bar, then pick a Timer tile in the **Progress** section. Each one starts small and white:
+
+- **Thin Timer** adds a timer with thin digits.
+- **Timer** adds a timer with regular digits.
+- **Thick Timer** adds a timer with bold digits.
+- **Countdown** adds a timer with regular digits that counts down to the end of the song.
+
+## Settings
+
+- **Style** is how the digits are drawn: **Classic Thin**, **Classic** and **Classic Thick** are drawn lines in three weights. **Clock** and **Clock Slanted** are a digital clock's segments, upright or leaning. **Block** is thick joined bars. **Pixel** and **LED** are a grid of square pixels or round lights.
+- **Display** is **Elapsed**, which counts up from the start of the song, or **Remaining**, which counts down to its end.
+- **Color** is the color of the digits.
+
+None of these rows has a waveform button. The timer follows the song by itself.
+
+Placing, sizing, 3D and blending work as for any clip (see [Placing a clip](/handbook/editor/placing-a-clip)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).
