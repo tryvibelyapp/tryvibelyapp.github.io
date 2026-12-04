@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Progress",
+  description:
+    "The Progress layer in Vibely: a bar or circle that fills as your song plays. Its settings set its thickness, its two colors, its shape, its ends and the circle's size.",
+  order: 22,
+};
+
+Progress draws a bar or a circle that fills up as your song plays, like the bar in a music player. It's empty where the song starts on the timeline and full where it ends. With no song, it fills over the whole video.
+
+<Screenshot
+  src="/screenshots/handbook/layers/progress.png"
+  alt="The Progress layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Objects** in the tool bar, then pick a tile in the **Progress** section. Each one starts white over dark gray:
+
+- **Progress Default** adds a straight bar with round ends.
+- **Progress Square** adds a straight bar with square ends.
+- **Progress Circle** adds a ring with square ends.
+- **Circle Rounded** adds a ring with round ends.
+
+The same section has the Timer tiles (see [Timer](/handbook/layers/timer)).
+
+## Settings
+
+- **Thickness** is how thick the bar is, from 5px to 320px.
+- **Foreground Color** is the color of the part that has played.
+- **Background Color** is the color of the rest of the bar.
+- **Shape** is **Default**, a straight bar, or **Circle**, a ring.
+- **Line Cap** sets the ends of the bar: **Square** or **Rounded**.
+- **Radius** is how big the ring is, from 0% to 100%. It shows only for Circle.
+
+None of these rows has a waveform button. The bar follows the song by itself.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

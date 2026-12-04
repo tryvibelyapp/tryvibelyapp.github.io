@@ -1,0 +1,33 @@
+export const meta = {
+  title: "Tunnel",
+  description:
+    "The Tunnel pattern layer in Vibely: a flight down a striped tube that spins and flips on the beat. Its settings set the Spin, the Switch, the Shape, the Stripes, the colors and the Speed.",
+  order: 26,
+};
+
+Tunnel flies you down a tube of two colors, with rings rushing toward you. It spins one way, or flips its spin on every switch.
+
+<Screenshot
+  src="/screenshots/handbook/layers/tunnel.png"
+  alt="The Tunnel layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Patterns** in the tool bar, then **Tunnel** in the **Styles** section. It fills the frame with a round cyan tunnel on near black.
+
+## Settings
+
+- **Spin** sets which way the tunnel turns: **Flip on Switch** turns one way, then the other on each switch. **Always Left** and **Always Right** keep turning one way.
+- **Switch** sets when the spin flips: **Every Beat**, **Every Bar** or **Custom Time**. It starts on Every Bar. It shows only with Flip on Switch.
+- **Every** is the time between switches, from 0.5 to 5 seconds. It shows for Custom Time and starts at 2 seconds.
+- **Shape** is the shape of the tube: **Circle** or **Square**.
+- **Stripes** is how many stripes of the color go round the tube, from 2 to 16. It starts at 8.
+- **Color** and **Background Color** are the tunnel's two colors.
+- **Speed** is how fast you fly and spin, from 0% to 300%. At 100% it moves at its own pace. At 0% it holds still.
+
+Every Beat and Every Bar follow the song's beats, which need Song Analysis on iOS 27 (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)). Until the beats are ready, the spin flips on a timer. On an older iOS there's no **Switch** row: the spin flips on the time set in **Every**.
+
+**Speed** has the waveform button. With React on, the tunnel moves at its own pace in the quiet parts and up to three times as fast on the loudest hits.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)).

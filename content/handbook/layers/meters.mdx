@@ -1,0 +1,43 @@
+export const meta = {
+  title: "Meters",
+  description:
+    "The Level Meter layer in Vibely: your song's level as a gauge, a loudness bar, a stereo pair or LED rows, reading Peak, RMS or LUFS. Its settings set the style, orientation, measure, colors and peak hold.",
+  order: 8,
+};
+
+A meter shows how loud your song is right now, like the meters in a studio: a gauge with a needle, a loudness bar, a pair of stereo bars or rows of LED lights. It suits a producer look, next to a cover or under a title. On the timeline it's called **Level Meter**, whichever tile you used.
+
+<Screenshot
+  src="/screenshots/handbook/layers/meters.png"
+  alt="The Level Meter layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar. Four tiles in the **Meters** section add a meter, each with a different starting look:
+
+- **Gauge Meter:** a red speedometer with a needle, reading **RMS**.
+- **Loudness Meter:** one green bar that turns yellow at the top, reading **LUFS Short-Term**.
+- **Stereo Meter:** two thin bars, left and right, green turning yellow at the top, reading **Peak**.
+- **LED Meter:** two rows of green LED blocks lying on their side, turning red at the end, reading **Peak**. It starts a little wider than the others.
+
+They're all the same layer, so you can turn one into another later with **Style** and **Measure**. The other tiles in the Meters section count the beat instead (see [Beat counters](/handbook/layers/beat-counters)).
+
+## Settings
+
+- **Style** is how the meter is drawn: **Gauge**, **Bar**, **Stereo** or **LED**.
+- **Orientation** shows for every style but Gauge. **Vertical** runs the bars up, **Horizontal** runs them left to right.
+- **Measure** is what the meter reads:
+  - **Peak:** the loudest moment, jumpy, like the classic red-light meter.
+  - **RMS:** the average level, smooth, like a needle meter.
+  - **LUFS Momentary:** loudness as you hear it, lively.
+  - **LUFS Short-Term:** loudness over the last 3 seconds, the measure streaming services even songs out to.
+- **Lowest Level** shows only with **Gauge**. It's the quietest level on the dial, from -60dB to -12dB. The top is always 0dB. It starts at -30dB.
+- **Primary Color** is the gauge's needle, or the bars' fill.
+- **Accent Color** is the gauge's sweep and its loudest ticks. The bars turn into it toward the top.
+- **Text Color** is the scale, the labels and the reading.
+- **Peak Hold** shows for every style but Gauge. When it's on, a line on the bars, or an LED block kept lit, marks the loudest reading of the last 1.5 seconds. It starts on.
+
+None of these rows has a waveform button. The meter always reads the song by itself. It rests when no music plays.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

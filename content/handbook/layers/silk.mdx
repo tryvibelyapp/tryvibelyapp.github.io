@@ -1,0 +1,39 @@
+export const meta = {
+  title: "Silk",
+  description:
+    "The Silk layer in Vibely: thin glowing lines flowing in a bundle like a silk ribbon, pushed along by the music, straight or in a ring. Its settings set the colors, speed, speed boost, lines, wave height and shape.",
+  order: 10,
+};
+
+Silk draws a bundle of thin glowing lines that flow across the frame. They pinch together and fan apart like a silk ribbon or an aurora, shading from one color to another across the bundle. The music pushes the flow along, so it moves faster on the hits.
+
+<Screenshot
+  src="/screenshots/handbook/layers/silk.png"
+  alt="The Silk layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar. Four tiles in the **Silk** section add a Silk layer, each as big as the frame:
+
+- **Silk:** 12 lines flowing across the frame, from light blue to pink.
+- **Silk Circle:** the same lines wrapped into a ring.
+- **Silk Thread:** a single line with taller waves.
+- **Dense Silk:** 32 lines, the most there can be.
+
+They're all the same layer, so you can turn one into another later with **Lines** and **Shape**.
+
+## Settings
+
+- **Color** is the color of the first line.
+- **Second Color** is the color of the last line. The lines between shade from one to the other.
+- **Speed** is how fast the lines flow on their own, from 0% to 100%. It starts at 30%.
+- **Speed Boost** is how much the music pushes the flow forward, from 0% to 100%. At 0% the lines flow at an even pace. It starts at 50%.
+- **Lines** is how many lines are in the bundle, from 1 to 32.
+- **Wave Height** is how tall the waves are, from 0% to 100%. It starts at 50%.
+- **Shape** is **Line** (flowing from side to side) or **Circle** (wrapped into a ring around the middle).
+- **Radius** shows with **Circle**. It's how big the ring is, from 10% to 90%.
+
+None of these rows has a waveform button. Speed Boost is how the lines follow the music.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

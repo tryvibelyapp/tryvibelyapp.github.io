@@ -1,0 +1,33 @@
+export const meta = {
+  title: "Checkerboard",
+  description:
+    "The Checkerboard pattern layer in Vibely: squares of two colors that slide and turn on the beat. Its settings set the Switch, the Grid Size, the Directions, the colors and the Speed.",
+  order: 24,
+};
+
+Checkerboard fills the frame with squares of two colors, sliding one way and turning to a new direction on every switch. It's a bold moving background for phonk and retro edits.
+
+<Screenshot
+  src="/screenshots/handbook/layers/checkerboard.png"
+  alt="The Checkerboard layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Patterns** in the tool bar, then **Checkerboard** in the **Styles** section. It fills the frame with white and black squares.
+
+## Settings
+
+- **Switch** sets when the squares turn to their next direction: **Every Beat**, **Every Bar** or **Custom Time**. It starts on Every Bar.
+- **Every** is the time between switches, from 0.5 to 5 seconds. It shows for Custom Time and starts at 2 seconds.
+- **Grid Size** is the size of one square, from 10px to 640px. It starts at 160px.
+- **Directions** is a grid of eight arrows: the ways the squares may slide. On each switch they turn to the next one that's on. All eight start on. The last one on can't be turned off.
+- **Clockwise** sets which way they turn from one direction to the next. It shows when three or more directions are on.
+- **Color** and **Background Color** are the two colors of the squares.
+- **Speed** is how fast the squares slide, from 0% to 300%. At 100% they move at their own pace. At 0% they hold still.
+
+Every Beat and Every Bar follow the song's beats, which need Song Analysis on iOS 27 (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)). Until the beats are ready, the pattern switches on a timer. On an older iOS there's no **Switch** row: the pattern switches on the time set in **Every**.
+
+**Speed** has the waveform button. With React on, the squares slide at their own pace in the quiet parts and up to three times as fast on the loudest hits.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)).

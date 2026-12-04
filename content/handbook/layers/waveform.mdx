@@ -1,0 +1,43 @@
+export const meta = {
+  title: "Waveform",
+  description:
+    "The Waveform layer in Vibely: the shape of your song's sound as a line, bars, dots or a solid wave, straight or round. Its settings set the look, the color map, how much of the song it shows, the height and the fold.",
+  order: 4,
+};
+
+Waveform draws the sound of your song as a moving wave, like an oscilloscope. The moment you hear is in the middle, with the sound just before it on the left and just after it on the right. Use it across the frame, or round as a ring.
+
+<Screenshot
+  src="/screenshots/handbook/layers/waveform.png"
+  alt="The Waveform layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar. Three tiles in the **Waveform** section add a Waveform layer, each as big as the frame:
+
+- **Waveform:** a white line across the frame.
+- **Folded Waveform:** the same line, flattening toward both ends, with **Fold** at 50%.
+- **Circle Waveform:** the line wrapped into a ring.
+
+They're all the same layer, so you can turn one into another later with **Fold** and **Shape**.
+
+## Settings
+
+- **Display** is how the wave is drawn: **Line**, **Solid** (the line, with the space between it and the middle filled in, see-through), **Bars** or **Dots**.
+- **Bands** shows with **Bars** and **Dots**. It's how many bars or dots there are, from 8 to 150. It starts at 60.
+- **Line Cap** shows with **Bars** and **Dots**. It shapes their ends: **Square** or **Rounded**.
+- **Thickness** is how thick the line, bars or dots are, from 1px to 25px.
+- **Color Map** colors the wave by its sound, as DJ apps do: red for the bass, green for the mids and blue for the highs.
+- **Audio Duration** is how much of the song the wave shows at once, from 5ms to 500ms. It starts at 100ms. Shorter shows the fine shape of the sound, longer shows more of it squeezed together.
+- **Color** is the color of the wave. It hides while **Color Map** is on.
+- **Image Fill** shows a picture through the wave in place of its color. Tap **Add Image** to pick one. The same menu has **Remove Image**, to go back to the color.
+- **Height** is how tall the wave can get, from 0% to 100%. It starts at 25%.
+- **Fold** flattens the wave toward both ends, from 0% (no fold) to 100% (it starts folding from the middle). The ends still move a little with the sound.
+- **Shape** is **Default** (straight across) or **Circle** (round).
+- **Radius** shows with **Circle**. It's how big the ring is, from 0% to 100%.
+- **Arc** shows with **Circle**. It's how much of the ring the wave covers, from 10° to 360°. Below 360° it's an arc centered on the top. Turn it with **Rotate** in **Transform**.
+
+None of these rows has a waveform button. The wave always follows the music by itself.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)). Its **Frame size** and **Opacity** can follow the music too (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

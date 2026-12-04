@@ -1,0 +1,30 @@
+export const meta = {
+  title: "Echo Scope",
+  description:
+    "The Echo Scope layer in Vibely: your song's wave as a glowing line that turns slowly, with fading echoes of the moments before. Its settings set the echoes, twist, thickness, colors and speed.",
+  order: 5,
+};
+
+Echo Scope draws the sound of your song as a glowing line that turns slowly. Behind it trail fading echoes of the moments just before, each one bigger and turned a little further. It's one of the **Classic** visualizers, in the spirit of the visualizations old music players had. It fills the frame.
+
+<Screenshot
+  src="/screenshots/handbook/layers/echo-scope.png"
+  alt="The Echo Scope layer selected in the editor, with its Settings panel open"
+/>
+
+## Add it
+
+Tap **Visualizer** in the tool bar, then **Echo Scope** in the **Classic** section. It starts as big as the frame, with a teal line and echoes that fade to magenta.
+
+## Settings
+
+- **Echoes** is how many echoes trail the line, from 0 to 8. At 0 there's only the line. It starts at 5.
+- **Twist** is how far each echo turns and grows past the one before, from 0% to 100%. It starts at 50%.
+- **Thickness** is how thick the line is, from 1px to 20px.
+- **Color** is the color of the line.
+- **Second Color** is the color the echoes fade to. The oldest echo is fully this color.
+- **Speed** is how fast the whole figure turns, from -300% to 300%. 100% is its own pace. Below 0% it turns the other way. At 0% it holds still.
+
+**Speed** has a waveform button. Turn on its reaction and the figure spins faster on the hits: it starts at its own speed in the quiet parts and goes up to three times as fast on the loudest beat. The other rows have none. The line always follows the music by itself.
+
+Placing, sizing, 3D and blending work as for any layer (see [Placing a layer](/handbook/editor/placing-a-layer)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).
