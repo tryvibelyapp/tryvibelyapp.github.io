@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Ripples",
+  description:
+    "The Ripples effect in Vibely: rings of waves move out across a clip or the whole video, like a stone dropped in water. Its settings set how far the waves push, how many there are, their speed and their middle.",
+  order: 10,
+};
+
+Ripples sends rings of waves across the picture from one point, like a stone dropped in water. The waves move as the video plays.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/ripples.png"
+  subject="A picture clip"
+  effect="Ripples"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/ripples.png"
+  alt="Ripples on a picture clip, with its settings open"
+/>
+
+In these pictures **Amplitude** is at 30px and **Frequency** at 8, stronger than where they start.
+
+## Add it
+
+Ripples is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Amplitude** is how far the waves push the picture, from 0px to 40px. It starts at 6px. It has a waveform button.
+- **Frequency** is how many waves fit across the frame's longer side, from 1 to 40. Low gives a few wide waves. High gives many tight ones. It starts at 12.
+- **Speed** is how many waves pass a point each second, from -4 to 4. Below 0 the waves move inward. At 0 they stand still. It starts at 0.8.
+- **Center X** and **Center Y** move the point the waves start from, across and up and down, from 0% to 100%. At 50% it's the middle of the clip, or of the frame on the whole video. Both start at 50%.
+
+<Tip>Turn on the waveform button on **Amplitude** and the waves swell on the bass hits, then calm down in the quiet parts.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

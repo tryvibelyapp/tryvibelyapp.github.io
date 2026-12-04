@@ -1,0 +1,44 @@
+export const meta = {
+  title: "Adjust",
+  description:
+    "The Adjust effect in Vibely: color grading for a clip or the whole video, with brightness, contrast, hue, saturation, vibrance, shadows, highlights and each color channel.",
+  order: 28,
+};
+
+Adjust is color grading in one place. Make a clip or the whole video brighter, punchier, warmer or black and white, the way you'd edit a photo.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/adjust.png"
+  subject="A picture clip"
+  effect="Adjust"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/adjust.png"
+  alt="Adjust on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Adjust is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+It starts with a little more contrast and much stronger colors, so you see it at once.
+
+## Settings
+
+- **Brightness** makes the picture lighter or darker, from -100% to 100%. It adds the same light everywhere, so high values turn blacks grey. It starts at 0%.
+- **Contrast** pulls the dark and light parts apart, from -100% to 100%. Below 0% the picture fades toward grey. It starts at 20%.
+- **Hue** turns every color around the color wheel, from -180° to 180°. It starts at 0°.
+- **Saturation** is how strong the colors are, from -100% to 100%. At -100% the picture is black and white. It starts at 60%.
+- **Vibrance** also makes colors stronger or weaker, from -100% to 100%. It moves the dull colors the most and leaves strong ones nearly alone. It starts at 0%.
+- **Shadows** lightens or darkens the dark parts, from -100% to 100%. It starts at 0%.
+- **Highlights** lightens or darkens the bright parts, from -100% to 100%. It starts at 0%.
+- **Red**, **Green** and **Blue** make each color channel stronger or weaker, from -100% to 100%. At -100% that color is gone. They start at 0%.
+- **Reset** puts every value back to 0% and turns off Brightness's reaction to the music.
+
+**Brightness** is the one row with a waveform button. The reaction works from the value you set, so at 0% there's nothing to move: set Brightness above 0% first.
+
+<Tip>To make the picture flash brighter on the beat while blacks stay black, use [Flash](/handbook/effects/flash) instead of Brightness.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

@@ -1,0 +1,34 @@
+export const meta = {
+  title: "Color Distortion",
+  description:
+    "The Color Distortion effect in Vibely: the red, green and blue of a clip or the whole video pull apart in wavy bands that drift down the picture. Its one setting, Amount, can follow the music.",
+  order: 38,
+};
+
+Color Distortion pulls the red, green and blue of the picture apart sideways, in wavy bands that drift down it. Edges get colored fringes, like a warped old screen.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-text.png"
+  after="/screenshots/handbook/effects/color-distortion.png"
+  subject="A text clip"
+  effect="Color Distortion"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/color-distortion.png"
+  alt="Color Distortion on a text clip, with its settings open"
+/>
+
+## Add it
+
+Color Distortion is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+It starts with the waveform button on **Amount** turned on, so the colors split on the hits and come back together in the quiet parts.
+
+## Settings
+
+- **Amount** is how far the colors pull apart, from 0% to 100%. The more Amount, the faster the bands drift too. It starts at 100%. It has a waveform button and can react to the music.
+
+With **React** off, the bands keep drifting at a steady strength.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

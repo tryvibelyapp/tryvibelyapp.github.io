@@ -1,0 +1,34 @@
+export const meta = {
+  title: "Twirl",
+  description:
+    "The Twirl effect in Vibely: spin a circle of a clip or the whole video like a whirlpool. Its settings set how far it turns, how big the circle is and where its middle sits.",
+  order: 9,
+};
+
+Twirl spins a circle of the picture like a whirlpool. The middle turns the most and the turn fades out toward the circle's edge. Outside the circle the picture stays as it is.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/twirl.png"
+  subject="A picture clip"
+  effect="Twirl"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/twirl.png"
+  alt="Twirl on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Twirl is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Angle** is how far the middle of the circle turns, from -720° to 720°. Below 0 it turns the other way. It starts at 180°. It has a waveform button.
+- **Radius** is how big the twirled circle is, from 0% to 100% of the frame's longer side. It starts at 40%.
+- **Center X** and **Center Y** move the middle of the twirl across and up and down, from 0% to 100%. At 50% it sits in the middle of the clip, or of the frame on the whole video. Both start at 50%.
+
+Twirl holds still on its own. To make it spin, turn on the waveform button on **Angle** so it turns on the beats, or give **Angle** keyframes.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

@@ -1,0 +1,35 @@
+export const meta = {
+  title: "Hue Cycle",
+  description:
+    "The Hue Cycle effect in Vibely: the colors of a clip or the whole video sweep around the color wheel and back. Its settings set how fast and how far they turn.",
+  order: 29,
+};
+
+Hue Cycle sweeps the colors around the color wheel and back, over and over. A blue turns purple, then pink, then comes back through blue to green. Use it to keep a still picture or a one-color visualizer changing.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/hue-cycle.png"
+  subject="A picture clip"
+  effect="Hue Cycle"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/hue-cycle.png"
+  alt="Hue Cycle on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Hue Cycle is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Speed** is how fast the colors sweep, from 0% to 100%. One sweep turns the colors one way, back, the other way and back again. At 100% a sweep takes 2 seconds. At 50% it takes 4. At 0% the colors stay as they are. It starts at 50%.
+- **Range** is how far the colors turn each way, from 0° to 180°. A small range only tints the colors a little. At 180° they go all the way round the wheel. It starts at 180°.
+
+Neither row has a waveform button. The sweep follows the clock, not the music.
+
+<Tip>For a single color shift that stays put, use **Hue** in [Adjust](/handbook/effects/adjust).</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

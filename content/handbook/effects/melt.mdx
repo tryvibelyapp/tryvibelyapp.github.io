@@ -1,0 +1,38 @@
+export const meta = {
+  title: "Melt",
+  description:
+    "The Melt effect in Vibely: warp a clip or the whole video and eat holes through it that open and close. Its settings set how far it warps, how much the holes eat and how big they are.",
+  order: 12,
+};
+
+Melt pushes the picture around and eats holes through it that open, close and change shape, so it looks like it's dissolving. It moves by itself as the video plays, faster than [Liquify](/handbook/effects/liquify).
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/melt.png"
+  subject="A picture clip"
+  effect="Melt"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/melt.png"
+  alt="Melt on a picture clip, with its settings open"
+/>
+
+In these pictures **Warp** is at 70px and **Holes** at 60%, stronger than where they start.
+
+## Add it
+
+Melt is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+On a clip, the holes are clear, so whatever is under the clip shows through them.
+
+## Settings
+
+- **Warp** is how far the picture is pushed around, from 0px to 100px. It starts at 25px.
+- **Holes** is how much of the picture the holes eat, from 0% to 100%. At 0% there are none. It starts at 25%. It has a waveform button.
+- **Scale** is how big the wobbles and holes are, from 5% to 100% of the frame's longer side. It starts at 25%.
+
+<Tip>Turn on the waveform button on **Holes** and the picture breaks apart on the beats, then fills back in when the music is quiet.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

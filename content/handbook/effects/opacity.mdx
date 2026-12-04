@@ -1,0 +1,36 @@
+export const meta = {
+  title: "Opacity",
+  description:
+    "The Opacity effect in Vibely: fades a whole clip in and out at once. It starts out flashing with the bass. Its one setting, Amount, sets how visible the clip is.",
+  order: 3,
+};
+
+Opacity fades a clip, all of it at once. It starts out following the bass, so the clip shows on the hits and fades away in the quiet parts.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-spectrum.png"
+  after="/screenshots/handbook/effects/opacity.png"
+  subject="A Bars Spectrum clip"
+  effect="Opacity"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/opacity.png"
+  alt="Opacity on a Bars Spectrum clip, with its settings open"
+/>
+
+## Add it
+
+Select a clip, tap **Effects**, then **Add Effect**. Opacity is in the **Light** section. It's offered on clips that draw something (text, images, visualizers, patterns) and on groups, not on a video or the whole video. See [Using effects](/handbook/effects/using-effects).
+
+## Settings
+
+- **Amount** is how visible the clip is, from 0% (gone) to 100% (fully there). It starts at 100%.
+
+**Amount** has the waveform button. It starts with **React** on, listening to **Bass (Auto)**, with **At Rest** at 0% and **On the Beat** at 100%. Turn **React** off for a steady fade, or raise **At Rest** so the clip never disappears completely.
+
+## Opacity in Blend, or the effect
+
+Every clip also has **Opacity** in its **Blend** (see [Placing a clip](/handbook/editor/placing-a-clip)). The effect works on the clip as the effects above it in the list left it, so everything it's made of fades together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

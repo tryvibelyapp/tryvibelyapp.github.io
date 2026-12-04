@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Camera Shake",
+  description:
+    "The Camera Shake effect in Vibely: a smooth, handheld wobble that sways and turns the picture and speeds up with the bass. Its settings set how far it moves and turns and how fast.",
+  order: 26,
+};
+
+Camera Shake moves the picture the way a handheld camera does: a smooth sway side to side and up and down, with a little turn. It zooms in a little as it moves. It speeds up when the bass hits.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-spectrum.png"
+  after="/screenshots/handbook/effects/camera-shake.png"
+  subject="A Bars Spectrum clip"
+  effect="Camera Shake"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/camera-shake.png"
+  alt="Camera Shake on a Bars Spectrum clip, with its settings open"
+/>
+
+## Add it
+
+Tap **Effects**, then **Add Effect**. Camera Shake is in the **Motion** section. It works on any clip, a video and the whole video. On the whole video it moves everything together, like a real camera. See [Using effects](/handbook/effects/using-effects).
+
+## Settings
+
+- **Amplitude X** is how far the picture sways left and right, from 0px to 320px. It starts at 20px.
+- **Amplitude Y** is how far it sways up and down, from 0px to 320px. It starts at 20px.
+- **Rotation** is how far it tilts each way, from 0° to 90°. It starts at 5°.
+- **Frequency** is how fast it sways, from 0% to 150%. It starts at 40%.
+- **Pre Scale** is from 0% to 100% and starts at 80%. It doesn't change how the shake looks in this version.
+- **Speed Boost** is how much faster it sways when the bass hits, from 0% to 300%. At 0% it keeps a steady pace. It starts at 50%.
+
+None of these rows has a waveform button. **Speed Boost** is how the shake follows the music.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

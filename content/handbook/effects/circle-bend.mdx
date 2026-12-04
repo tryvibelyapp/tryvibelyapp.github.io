@@ -1,0 +1,35 @@
+export const meta = {
+  title: "Circle Bend",
+  description:
+    "The Circle Bend effect in Vibely: bend a clip round its middle into a ring, the way the Vinyl Spectrum turns bars into the grooves of a record. Its settings set the empty middle and how far round it reaches.",
+  order: 14,
+};
+
+Circle Bend bends a clip round its middle into a ring. Its left and right halves fan out into two matching arcs, so an upright bar becomes a curved groove. It's how the **Vinyl Spectrum** tile turns mirrored bars into the grooves of a record (see [Spectrum](/handbook/clips/spectrum)). It bends a waveform into rippling rings and text into arcs too.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/circle-bend.png"
+  subject="A picture clip"
+  effect="Circle Bend"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/circle-bend.png"
+  alt="Circle Bend on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Circle Bend is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+The ring is as wide as the clip's box. Everything outside the ring is clear, so it looks best on a clip such as a spectrum, with a disc or a cover on clips under it.
+
+## Settings
+
+- **Hole** is how big the empty middle is, from 0% to 90% of the ring's radius. At 0% the arcs reach right to the middle. It starts at 38%.
+- **Sweep** is how far round the clip's top and bottom reach, above and below the middle line, from 10° to 90°. At 90° each half fills half the circle, so the ring closes all the way round. It starts at 60°.
+
+Neither row has a waveform button. On a spectrum, the bars still move with the music, now as grooves.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

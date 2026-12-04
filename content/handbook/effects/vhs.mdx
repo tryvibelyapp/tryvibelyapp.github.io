@@ -1,0 +1,37 @@
+export const meta = {
+  title: "VHS",
+  description:
+    "The VHS effect in Vibely: an old videotape look for a clip or the whole video, with wobbling rows, grain, scanlines and color that smears sideways. Its settings set each of them.",
+  order: 40,
+};
+
+VHS gives the picture the look of an old videotape. The rows wobble, with a band that rolls up the picture and shakes harder. The colors smear sideways while the shapes stay sharp. Soft scanlines and grain sit on top. It suits lo-fi and phonk edits.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/vhs.png"
+  subject="A picture clip"
+  effect="VHS"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/vhs.png"
+  alt="VHS on a picture clip, with its settings open"
+/>
+
+In these pictures **Wobble** is at 60px with its waveform button off, **Noise** at 100%, **Scanlines** at 100% and **Bleed** at 40px, stronger than where they start.
+
+## Add it
+
+VHS is in the **Retro** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Wobble** is how far the rows shift sideways, from 0px to 60px. It starts at 8px. It has a waveform button and can react to the music.
+- **Noise** is how strong the flickering grain is, from 0% to 100%. It starts at 40%. It has a waveform button and can react to the music.
+- **Scanlines** is how dark the thin lines across the picture are, from 0% to 100%. It starts at 50%.
+- **Bleed** is how far the color smears sideways, from 0px to 40px. It starts at 10px.
+
+Each VHS has its own wobble and grain, so two copies of it don't move together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

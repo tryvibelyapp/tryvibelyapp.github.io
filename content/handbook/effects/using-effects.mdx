@@ -1,0 +1,90 @@
+export const meta = {
+  title: "Using effects",
+  description:
+    "How effects work in Vibely: add them to one clip, a group or the whole video, switch them off, reorder them, copy one to other clips or animate their settings with keyframes or the music.",
+  order: 1,
+};
+
+An effect changes how a picture looks: a glow, a blur, a shake, a color or a retro look. You can put effects on one clip or on the whole video. Stack as many as you like. Vibely has 41 of them.
+
+<Screenshot
+  src="/screenshots/handbook/effects/effects-panel.png"
+  alt="A clip's Effects panel with a few effects in its list and Add Effect under them"
+/>
+
+## Where effects go
+
+- **On one clip:** select the clip on the timeline and tap **Effects** in its tools. The effects are drawn on that clip alone.
+- **On the whole video:** with nothing selected, tap **Effects** in the tool bar. These effects are drawn over everything, after all the clips.
+- **On a video:** select it and tap **Effects**. They're drawn on that video alone (see [Videos](/handbook/video/videos)).
+- **On a group:** select the group's header row and tap **Effects**. The group's clips take them together, as one picture (see [The timeline](/handbook/editor/the-timeline)).
+
+**Glow**, **Opacity**, **Drop Shadow** and **Outline** work from the edges of what a clip draws. A video and the whole video fill the frame and have no such edges, so these four are only offered on clips that draw something (text, images, visualizers, patterns) and on groups.
+
+A clip holds at most one of each effect.
+
+## The Effects panel
+
+The panel lists the effects in the order they're drawn. With none yet, it says **No Effects** and shows an **Add Effect** button. Each row has:
+
+- **The effect's name.** Tap it to open the effect's settings. To go back to the list, tap the button on the left above the timeline, or drag the panel down.
+- **A diamond and a number** when the effect has keyframes: how many it has.
+- **The eye.** Tap it to switch the effect off without losing its settings. Its name turns grey. Tap again to switch it back on.
+- **⋯** with **Copy** (see Copy an effect to other clips, below) and **Remove**, such as **Remove Glow**. Remove doesn't ask. The effect's keyframes go with it. Undo brings both back.
+
+To move an effect up or down the list, touch and hold its row, then drag it to its new place.
+
+## Add Effect
+
+<Screenshot
+  src="/screenshots/handbook/effects/effects-picker.png"
+  alt="The Add Effect sheet with its Light and Distortion sections, each effect shown on a sample photo"
+/>
+
+Tap **Add Effect** under the list to open the effects. They come in five sections: **Light**, **Distortion**, **Motion**, **Color** and **Retro**. Each tile shows the effect on a sample photo.
+
+- **Tap an effect** to add it. The sheet closes and the effect joins the bottom of the list. Tap its row for its settings.
+- **An effect already on the clip** has a checkmark and its name in color. Tap it to remove it. The sheet stays open, so you can clear a few in one go.
+
+## The order matters
+
+Effects are drawn from the top of the list down. Each one works on the picture the ones above it made. A **Blur** above a **Glow** blurs the clip, then glows around the soft shape. A **Blur** under it blurs the glow too. Drag the rows to try both.
+
+**Rotation** is the one exception to keep in mind. At the top of a clip's list, it turns the whole clip, like **Rotate** in Transform. Lower down, it turns the picture the effects above it made.
+
+## Copy an effect to other clips
+
+<Screenshot
+  src="/screenshots/handbook/effects/effects-copy.png"
+  alt="The sheet that copies one effect, with a switch beside each of the project's other clips"
+/>
+
+1. In a clip's Effects panel, tap **⋯** on the effect's row, then **Copy**.
+2. The sheet lists the project's other clips, by the names and icons they have on the timeline. Turn on the ones that should get the effect.
+3. Tap **Copy**.
+
+Each clip you turned on gets the effect with the same settings. A clip that already has that effect keeps it in its place in its list and takes the copied settings. Keyframes aren't copied.
+
+**Copy** is only on a clip's or a video's effects. It's greyed out when the project has no other clip. A group's effects and the whole video's can't be copied.
+
+## Undo
+
+Adding, removing, switching off and moving an effect are each one step for **Undo** and **Redo**. So is every change to a setting: one drag of a ruler, one typed value, one picked color.
+
+## Keyframes and the music
+
+An effect's settings can change during the video. Open the effect's settings and add keyframes, such as a blur that clears as the song starts (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). The timeline shows that effect's keyframes on the clip's row while its settings are open.
+
+Many settings also have a waveform button beside their value. Tap it to make the setting follow the music, such as a glow that flares on every kick (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)). Some effects start out following the bass, so they move as soon as you add them: **Opacity**, **Cubic Lens**, **Drunk**, **Blur**, **Shake**, **Dim**, **Flash**, **Color Distortion**, **Glitch** and **Pixel**. Tap the waveform button and turn off **React** to keep one still.
+
+## All the effects
+
+Each effect has a page with its settings, in the order the sheet shows them.
+
+- **Light:** [Glow](/handbook/effects/glow), [Opacity](/handbook/effects/opacity), [Drop Shadow](/handbook/effects/drop-shadow), [Outline](/handbook/effects/outline), [God Rays](/handbook/effects/god-rays), [Star Rays](/handbook/effects/star-rays) and [Vignette](/handbook/effects/vignette).
+- **Distortion:** [Twirl](/handbook/effects/twirl), [Ripples](/handbook/effects/ripples), [Liquify](/handbook/effects/liquify), [Melt](/handbook/effects/melt), [Tiny Planet](/handbook/effects/tiny-planet), [Circle Bend](/handbook/effects/circle-bend), [Cubic Lens](/handbook/effects/cubic-lens), [Drunk](/handbook/effects/drunk), [Kaleidoscope](/handbook/effects/kaleidoscope), [Barrel](/handbook/effects/barrel), [Fisheye](/handbook/effects/fisheye), [Mirror](/handbook/effects/mirror), [Flip](/handbook/effects/flip), [Transform](/handbook/effects/transform) and [Crop](/handbook/effects/crop).
+- **Motion:** [Blur](/handbook/effects/blur), [Shake](/handbook/effects/shake), [Camera Shake](/handbook/effects/camera-shake) and [Rotation](/handbook/effects/rotation).
+- **Color:** [Adjust](/handbook/effects/adjust), [Hue Cycle](/handbook/effects/hue-cycle), [Duotone](/handbook/effects/duotone), [Color Cycle](/handbook/effects/color-cycle), [Strobe](/handbook/effects/strobe), [Shimmer](/handbook/effects/shimmer), [Grayscale](/handbook/effects/grayscale), [Invert](/handbook/effects/invert), [Dim](/handbook/effects/dim), [Flash](/handbook/effects/flash) and [Color Distortion](/handbook/effects/color-distortion).
+- **Retro:** [TV Static](/handbook/effects/tv-static), [VHS](/handbook/effects/vhs), [Glitch](/handbook/effects/glitch) and [Pixel](/handbook/effects/pixel).
+
+<Tip>Effects on the whole video are a quick way to give a template your own look. Try a **Vignette** to frame it, or a **VHS** for an old tape feel.</Tip>

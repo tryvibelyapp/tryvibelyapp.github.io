@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Mirror",
+  description:
+    "The Mirror effect in Vibely: fold one half of a clip or the whole video onto the other, so both sides match. Its settings choose the left and right or top and bottom halves and slide the picture inside the clip.",
+  order: 20,
+};
+
+Mirror folds one half of the picture onto the other, so both sides match. The other half is thrown away. To turn the whole picture over instead, use [Flip](/handbook/effects/flip).
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/mirror.png"
+  subject="A picture clip"
+  effect="Mirror"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/mirror.png"
+  alt="Mirror on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Mirror is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+The mirror lines run through the middle of the clip's box and turn with the clip. Nothing is drawn outside the box. On the whole video, the box is the frame.
+
+## Settings
+
+- **Mirror H** keeps the left half and reflects it onto the right. It starts on.
+- **Mirror V** keeps the top half and reflects it onto the bottom. It starts off. With both on, the top left quarter fills all four corners.
+- **Offset X** slides the picture left and right inside the box before it's folded, from -100% to 100%. At 100% it moves half the box. It starts at 0% and works only while **Mirror H** is on.
+- **Offset Y** slides the picture up and down the same way, from -100% to 100%. It starts at 0% and works only while **Mirror V** is on.
+
+None of these rows has a waveform button. The offsets pick which part of the picture meets at the mirror line.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

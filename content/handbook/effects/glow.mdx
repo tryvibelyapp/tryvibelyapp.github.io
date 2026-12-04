@@ -1,0 +1,36 @@
+export const meta = {
+  title: "Glow",
+  description:
+    "The Glow effect in Vibely: a soft halo in one color around a clip's shape, for a neon sign look. Its settings set the color, how far it reaches and how bright it is.",
+  order: 2,
+};
+
+Glow puts a soft halo of one color around the shape of a clip, like a neon sign. It suits text, logos and thin visualizers on a dark background.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-text.png"
+  after="/screenshots/handbook/effects/glow.png"
+  subject="A text clip"
+  effect="Glow"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/glow.png"
+  alt="Glow on a text clip, with its settings open"
+/>
+
+## Add it
+
+Select a clip, tap **Effects**, then **Add Effect**. Glow is in the **Light** section. It works from the edges of what a clip draws, so it's offered on clips that draw something (text, images, visualizers, patterns) and on groups, not on a video or the whole video. See [Using effects](/handbook/effects/using-effects).
+
+## Settings
+
+- **Color** is the color of the halo. It starts light blue.
+- **Size** is how far the halo reaches from the shape, from 0px to 200px. It starts at 40px.
+- **Strength** is how bright the halo is, from 0% to 100%. It starts at 70%.
+
+**Strength** has the waveform button, so the glow can flare with the music.
+
+<Tip>For a glow that pulses on the kick, tap the waveform button beside **Strength**, turn on **React** and pick **Kick**.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

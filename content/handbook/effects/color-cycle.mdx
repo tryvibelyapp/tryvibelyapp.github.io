@@ -1,0 +1,36 @@
+export const meta = {
+  title: "Color Cycle",
+  description:
+    "The Color Cycle effect in Vibely: a palette of colors flows through a clip or the whole video by brightness. Its settings set the palette, the strength, how often it repeats, its speed and flat bands.",
+  order: 31,
+};
+
+Color Cycle recolors the picture with a palette, matched to how bright each part is. Then it lets the colors flow over time. Smooth, it's a psychedelic shimmer. In flat bands, it looks like a heat map.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/color-cycle.png"
+  subject="A picture clip"
+  effect="Color Cycle"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/color-cycle.png"
+  alt="Color Cycle on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Color Cycle is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Palette** is the set of colors: **Rainbow** (every color), **Sunset** (warm pinks and oranges), **Ocean** (blues and teals), **Neon** (bright electric colors) or **Fire** (reds, oranges and yellows). It starts on Rainbow.
+- **Intensity** is how strongly the picture is recolored, from 0% to 100%. At 0% you see the original colors. It starts at 80%. It has a waveform button and can react to the music.
+- **Frequency** is how many times the palette repeats from the darkest parts to the brightest, from 0% to 100%. At 100% it repeats five times. It starts at 20%.
+- **Speed** is how fast the colors flow, from -200% to 200%. At 100% they go round the palette once a second. Below 0% they flow the other way. At 0% they stand still. It starts at 30%.
+- **Bands** cuts the palette into flat steps of color, from 0 to 16. At 0 the colors blend smoothly. It starts at 0.
+
+Each Color Cycle starts at its own point in the palette, so two copies of it don't change in step.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

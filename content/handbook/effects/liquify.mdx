@@ -1,0 +1,36 @@
+export const meta = {
+  title: "Liquify",
+  description:
+    "The Liquify effect in Vibely: a slow, wobbly warp, like seeing a clip or the whole video through water. Its settings set how far it pushes, how big the wobbles are and how much fine detail they have.",
+  order: 11,
+};
+
+Liquify pushes the picture around in slow wobbles, like you're looking at it through moving water. It drifts by itself as the video plays.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/liquify.png"
+  subject="A picture clip"
+  effect="Liquify"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/liquify.png"
+  alt="Liquify on a picture clip, with its settings open"
+/>
+
+In these pictures **Intensity** is at 100px and **Scale** at 15%, stronger than where they start.
+
+## Add it
+
+Liquify is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Intensity** is how far the picture is pushed around, from 0px to 100px. It starts at 20px.
+- **Scale** is how big the wobbles are, from 5% to 100% of the frame's longer side. Low makes small, busy ripples. High makes big, slow bends. It starts at 30%.
+- **Detail** is how much finer wobble is laid over the big one, from 1 to 5. At 1 it's smooth. It starts at 3.
+
+None of these rows has a waveform button. Each Liquify moves in its own way, so two clips with it don't wobble together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

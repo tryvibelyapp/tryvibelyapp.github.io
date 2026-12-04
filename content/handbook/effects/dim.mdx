@@ -1,0 +1,38 @@
+export const meta = {
+  title: "Dim",
+  description:
+    "The Dim effect in Vibely: darken a clip or the whole video and let the bass lift it back up on every hit. Its one setting, Amount, sets how dark it gets.",
+  order: 36,
+};
+
+Dim keeps the picture darker and lets the bass lift it back up to its own brightness on every hit, never past it. It makes a background breathe with the beat.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/dim.png"
+  subject="A picture clip"
+  effect="Dim"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/dim.png"
+  alt="Dim on a picture clip, with its settings open"
+/>
+
+In these pictures **Amount** is at 90% with its waveform button off, so it stays dim instead of lifting on the beats.
+
+## Add it
+
+Dim is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+It starts with the waveform button on **Amount** turned on, so it pulses with the bass right away.
+
+## Settings
+
+- **Amount** is how dark the picture gets, from 0% to 100%. At 100% it goes black in the quiet parts. It starts at 50%. It has a waveform button.
+
+With the waveform button on, the picture sits darkened by **Amount** and each bass hit lifts it back toward its own brightness. Dim always listens to the bass, so the Reaction panel's **Preset** and **At Rest** don't change it. **On the Beat** sets how far the hits lift it. With **React** off, Dim is a steady darken.
+
+<Tip>To flash the picture brighter than its own colors on the beat, use [Flash](/handbook/effects/flash). You can use both on the same clip.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

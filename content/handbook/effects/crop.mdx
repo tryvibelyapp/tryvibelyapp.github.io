@@ -1,0 +1,38 @@
+export const meta = {
+  title: "Crop",
+  description:
+    "The Crop effect in Vibely: cut a share off each side of a clip or the whole video, or cut the middle away. Its settings set how much comes off the top, bottom, left and right.",
+  order: 23,
+};
+
+Crop cuts a share off each side of the picture and leaves that part empty. Use it to keep a thin band of a clip, or to frame the video in bars. It starts with 40% off the top and the bottom, which leaves a band across the middle.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/crop.png"
+  subject="A picture clip"
+  effect="Crop"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/crop.png"
+  alt="Crop on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Crop is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+The sides are the sides of the clip's box. They turn with the clip. Anything the clip draws outside its box is cut too. On the whole video, the box is the frame. On a clip, what's under it shows through the cut parts.
+
+## Settings
+
+- **Top** is how much is cut off the top, from 0% to 100% of the box's height. It starts at 40%.
+- **Bottom** is how much is cut off the bottom, from 0% to 100%. It starts at 40%.
+- **Left** is how much is cut off the left, from 0% to 100% of the box's width. It starts at 0%.
+- **Right** is how much is cut off the right, from 0% to 100%. It starts at 0%.
+- **Inner** keeps the outside and cuts the middle away instead, so the box becomes a frame with a hole. It starts off.
+
+None of these rows has a waveform button. When two opposite sides add up to 100% or more, a thin sliver is still left, so the picture never goes blank by accident.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

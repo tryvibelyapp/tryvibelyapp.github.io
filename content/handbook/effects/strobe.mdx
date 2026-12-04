@@ -1,0 +1,36 @@
+export const meta = {
+  title: "Strobe",
+  description:
+    "The Strobe effect in Vibely: random bright flashes and flickering colors on a clip or the whole video, like club lights. Its settings set how bright the flashes are, how far the colors jump and how fast it goes.",
+  order: 32,
+};
+
+Strobe flashes the picture brighter at random and makes its colors flicker, like lights in a club. Use it on a drop or a fast section.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/strobe.png"
+  subject="A picture clip"
+  effect="Strobe"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/strobe.png"
+  alt="Strobe on a picture clip, with its settings open"
+/>
+
+<Caution>Strobe makes the picture flash, which can cause seizures in people with photosensitive epilepsy. Vibely's Welcome screen warns about flashing lights too (see [Projects](/handbook/getting-started/projects)).</Caution>
+
+## Add it
+
+Strobe is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Flash** is how bright the flashes get, from 0% to 100%. At 0% nothing flashes. It starts at 70%. It has a waveform button and can react to the music.
+- **Hue Flicker** is how far the colors jump at each step, from 0% to 100%. At 100% they can jump halfway round the color wheel. At 0% they keep their own colors. It starts at 30%.
+- **Rate** is how many times a second the strobe takes a new step, from 1/s to 30/s. About half the steps flash, each by a different amount. Every step gives the colors a new jump. It starts at 8/s.
+
+Each Strobe has its own pattern of flashes, so two copies of it don't flash together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

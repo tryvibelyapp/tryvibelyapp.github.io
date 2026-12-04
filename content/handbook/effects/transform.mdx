@@ -1,0 +1,50 @@
+export const meta = {
+  title: "Transform",
+  description:
+    "The Transform effect in Vibely: lay a moved, scaled or turned copy of a clip or the whole video back over it, for streaks, echoes and repeats. Its settings move the copy, set its edges and how it mixes in.",
+  order: 22,
+};
+
+The Transform effect makes a copy of the picture, moves, scales or turns it, then lays it back over the picture. It's for streaks, echoes and repeating patterns. It starts with a copy moved down with its edges stretched, which smears the picture into long streaks.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/transform.png"
+  subject="A picture clip"
+  effect="Transform"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/transform.png"
+  alt="Transform on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Transform is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+It isn't the clip's **Transform** tool. That tool moves, sizes and turns the clip itself in the frame (see [Placing a clip](/handbook/editor/placing-a-clip)). The effect leaves the clip where it is and moves a copy of its picture inside the clip's box. Outside the box the picture passes through as it was. On the whole video, the box is the frame.
+
+## Settings
+
+- **Offset X** moves the copy left and right, from -200% to 200%. At 100% it moves half the box's width. It starts at 0%. It has a waveform button.
+- **Offset Y** moves the copy up and down the same way, from -200% to 200%. Above 0 it moves down. It starts at 50%. It has a waveform button.
+- **Scale X** is the copy's width, from 1% to 1000%. It starts at 100%.
+- **Scale Y** is the copy's height, from 1% to 1000%. It starts at 100%.
+- **Rotation** turns the copy, from -180° to 180°. It starts at 0°.
+- **Edges** is what the copy shows where it runs past the edge of the picture:
+  - **Empty:** the copy just ends.
+  - **Stretch:** the last row or column of the picture repeats outward, which smears it into streaks. It starts on Stretch.
+  - **Tile:** the picture repeats end to end.
+- **Combine** is how the copy goes back over the picture:
+  - **Replace:** only the copy shows.
+  - **Over:** the copy sits on top of the picture.
+  - **Screen:** the copy lightens the picture. It starts on Screen.
+  - **Add:** the copy's light is added to the picture's.
+  - **Lighten:** whichever of the two is brighter shows.
+  - **Difference:** the colors invert where the copy and the picture meet.
+- **Opacity** is how solid the copy is, from 0% to 100%. It starts at 100%. It has a waveform button.
+
+<Tip>A clip holds one of each effect. For a second Transform, put the clip's track in a group and add one to the group too (see [The timeline](/handbook/editor/the-timeline)).</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

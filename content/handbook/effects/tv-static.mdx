@@ -1,0 +1,34 @@
+export const meta = {
+  title: "TV Static",
+  description:
+    "The TV Static effect in Vibely: bad TV reception on a clip or the whole video, with snow, slices that jump sideways and split colors. Its settings set the snow, the color offset and the slice jump.",
+  order: 39,
+};
+
+TV Static looks like a TV with bad reception. Snow flickers over the picture, strips of it jump sideways and the colors split at the edges. It keeps going all the time, not only on the beat.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/tv-static.png"
+  subject="A picture clip"
+  effect="TV Static"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/tv-static.png"
+  alt="TV Static on a picture clip, with its settings open"
+/>
+
+## Add it
+
+TV Static is in the **Retro** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Snow** is how much flickering noise covers the picture, from 0% to 100%. Even at 100% the picture still shows through. It starts at 35%. It has a waveform button and can react to the music.
+- **Color Offset** is how far red and blue are pushed sideways from green, from 0px to 40px. It starts at 6px. It has a waveform button and can react to the music.
+- **Slice Jump** is how far the strips jump sideways, from 0px to 200px. About a quarter of them jump at a time. They change about eight times a second. At 0px the picture holds still. It starts at 40px.
+
+Each TV Static has its own noise, so two copies of it don't flicker together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

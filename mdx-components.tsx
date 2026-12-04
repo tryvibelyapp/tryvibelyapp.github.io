@@ -1,13 +1,15 @@
 import type { MDXComponents } from "mdx/types";
 import Link from "next/link";
+import BeforeAfter from "@/app/(site)/_components/BeforeAfter";
 import Screenshot, { MarkerHeading } from "@/app/(site)/_components/Screenshot";
 import { Caution, LearnMore, Step, Steps, Tip } from "@/app/(site)/_components/Callouts";
 
 // How plain Markdown looks in handbook and article pages, plus the components
-// every MDX file can use without importing them: Screenshot, MarkerHeading,
-// Steps and Step, Tip, Caution and LearnMore.
+// every MDX file can use without importing them: Screenshot, BeforeAfter,
+// MarkerHeading, Steps and Step, Tip, Caution and LearnMore.
 const components: MDXComponents = {
   Screenshot,
+  BeforeAfter,
   MarkerHeading,
   Steps,
   Step,

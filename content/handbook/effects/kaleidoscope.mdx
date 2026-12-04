@@ -1,0 +1,33 @@
+export const meta = {
+  title: "Kaleidoscope",
+  description:
+    "The Kaleidoscope effect in Vibely: split a clip or the whole video into mirrored wedges around its middle. Its settings slide the pattern outward and set how many wedges make the circle.",
+  order: 17,
+};
+
+Kaleidoscope cuts the picture into wedges around its middle and mirrors them, like looking through a kaleidoscope. Anything that moves in the picture turns into a moving pattern.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/kaleidoscope.png"
+  subject="A picture clip"
+  effect="Kaleidoscope"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/kaleidoscope.png"
+  alt="Kaleidoscope on a picture clip, with its settings open"
+/>
+
+## Add it
+
+Kaleidoscope is in the **Distortion** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one.
+
+## Settings
+
+- **Offset** slides the pattern outward from the middle, from 0% to 100% of the frame's longer side, so a different part of the picture fills the wedges. It starts at 20%. It has a waveform button.
+- **Segments** is how many mirrored wedges make the circle, from 2 to 16, in whole numbers. It starts at 8.
+
+<Tip>Turn on the waveform button on **Offset** and the pattern pushes outward on the beats, then slides back in the quiet parts.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Shimmer",
+  description:
+    "The Shimmer effect in Vibely: soft bands of light and shadow sweep across a clip or the whole video while it pulses, like an unsteady light. Its settings set the shadow, speed, band width and angle.",
+  order: 33,
+};
+
+Shimmer is an unsteady light. Soft bands of light and shadow sweep across the clip while the whole of it pulses, now and then a little brighter than its own colors. On a title, upright bands dim a few letters at a time, like a flickering neon sign.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-text.png"
+  after="/screenshots/handbook/effects/shimmer.png"
+  subject="A text clip"
+  effect="Shimmer"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/shimmer.png"
+  alt="Shimmer on a text clip, with its settings open"
+/>
+
+## Add it
+
+Shimmer is in the **Color** section of the effect picker. It works on any clip, on a video, on a group and on the whole video. [Using effects](/handbook/effects/using-effects) shows how to add one. On a clip, the bands are measured on the clip's own box and turn with it.
+
+## Settings
+
+- **Amount** is how much of the clip is in shadow and how deep the shadow is, from 0% to 100%. It starts at 60%.
+- **Speed** is how fast the bands move and change, from 0% to 100%. It starts at 50%. It has a waveform button and can react to the music.
+- **Scale** is how wide the bands are, from 5% to 100% of the clip's longer side. It starts at 20%.
+- **Angle** is which way the bands run, from 0° to 180°. At 0° they stand upright, at 90° they run across. It starts at 0°.
+
+With the waveform button on **Speed**, the bands move only while the music plays, faster when it's loud. They always follow the bass, so the Reaction panel's **Preset** and **At Rest** don't change them. **On the Beat** sets how fast they go on the loudest hits.
+
+The pulse never stops, even with **Amount** or **Speed** at 0%. Each Shimmer has its own pattern, so two copies of it don't flicker together.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

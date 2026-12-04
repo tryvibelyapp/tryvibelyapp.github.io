@@ -1,0 +1,39 @@
+export const meta = {
+  title: "Drop Shadow",
+  description:
+    "The Drop Shadow effect in Vibely: a colored shadow of a clip's shape, offset behind it. Its settings set the color, opacity, direction, distance, softness and spread.",
+  order: 4,
+};
+
+Drop Shadow draws a colored copy of a clip's shape behind it, a little to one side. It lifts text and images off the background so they read.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-text.png"
+  after="/screenshots/handbook/effects/drop-shadow.png"
+  subject="A text clip"
+  effect="Drop Shadow"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/drop-shadow.png"
+  alt="Drop Shadow on a text clip, with its settings open"
+/>
+
+## Add it
+
+Select a clip, tap **Effects**, then **Add Effect**. Drop Shadow is in the **Light** section. It works from the edges of what a clip draws, so it's offered on clips that draw something (text, images, visualizers, patterns) and on groups, not on a video or the whole video. See [Using effects](/handbook/effects/using-effects).
+
+## Settings
+
+- **Color** is the shadow's color. It starts purple.
+- **Opacity** is how solid the shadow is, from 0% to 100%. It starts at 100%.
+- **Angle** is the direction the shadow falls, from 0° to 360°. 0° is to the right and 90° is down. It starts at 45°, down and to the right.
+- **Distance** is how far the shadow sits from the shape, from 0px to 200px. It starts at 16px.
+- **Softness** is how blurry the shadow's edge is, from 0px (a hard copy) to 200px. It starts at 8px.
+- **Spread** pulls more of the soft edge into solid shadow, from 0% to 100%. It starts at 0%.
+
+**Opacity** has the waveform button and can follow the music.
+
+With **Distance** and **Softness** both at 0, the shadow sits right under the shape, where you can't see it.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

@@ -1,0 +1,37 @@
+export const meta = {
+  title: "Rotation",
+  description:
+    "The Rotation effect in Vibely: spins a clip or the whole video nonstop. It can spin faster with the bass. Its settings set the speed and direction and how much the music speeds it up.",
+  order: 27,
+};
+
+Rotation spins a clip round and round for as long as it plays, such as a vinyl record, a logo or a circle spectrum. It can spin faster when the bass hits.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-spectrum.png"
+  after="/screenshots/handbook/effects/rotation.png"
+  subject="A Bars Spectrum clip"
+  effect="Rotation"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/rotation.png"
+  alt="Rotation on a Bars Spectrum clip, with its settings open"
+/>
+
+## Add it
+
+Tap **Effects**, then **Add Effect**. Rotation is in the **Motion** section. It works on any clip, a video and the whole video. See [Using effects](/handbook/effects/using-effects).
+
+On a clip, keep Rotation at the top of the effects list. There it turns the whole clip around its middle, like **Rotate** in Transform. Lower down, it turns the picture the effects above it made. On the whole video, the frame's corners turn into view and show its edges stretched out.
+
+## Settings
+
+- **Speed** is how fast it spins and which way, from -200% to 200%. Above 0% it turns clockwise, below 0% the other way. At 100% it makes a full turn about every 6 seconds. It starts at 100%.
+- **Speed Boost** is how much faster it spins when the bass hits, in the same direction, from 0% to 1000%. At 100% it spins twice as fast on the loudest hits. It starts at 0%.
+
+None of these rows has a waveform button. **Speed Boost** is how the spin follows the music.
+
+<Tip>For a logo that spins faster on the drop, set **Speed** low, such as 20%, then raise **Speed Boost**.</Tip>
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).

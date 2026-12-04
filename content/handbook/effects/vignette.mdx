@@ -1,0 +1,35 @@
+export const meta = {
+  title: "Vignette",
+  description:
+    "The Vignette effect in Vibely: darkens the picture toward its corners, the way a lens falls off at the edge. Its settings set how dark the corners get and how far in the darkening reaches.",
+  order: 8,
+};
+
+Vignette darkens the picture toward its corners, the way a camera lens does at its edges. It sinks a busy background photo into black, so what sits on top of it reads.
+
+<BeforeAfter
+  before="/screenshots/handbook/effects/before-image.png"
+  after="/screenshots/handbook/effects/vignette.png"
+  subject="A picture clip"
+  effect="Vignette"
+/>
+
+<Screenshot
+  src="/screenshots/handbook/effects/vignette.png"
+  alt="Vignette on a picture clip, with its settings open"
+/>
+
+In these pictures **Amount** is at 100% and **Softness** at 100%, stronger than where they start.
+
+## Add it
+
+Tap **Effects**, then **Add Effect**. Vignette is in the **Light** section. It works on any clip, a video and the whole video. On a clip, the dark corners follow the clip's box. On the whole video, they follow the frame. See [Using effects](/handbook/effects/using-effects).
+
+## Settings
+
+- **Amount** is how dark the corners get, from 0% to 100%. It starts at 60%.
+- **Softness** is how far in from the corners the darkening starts, from 0% to 100%. At 0% it hugs the corners. At 100% it reaches most of the way to the middle. It starts at 50%.
+
+**Amount** has the waveform button and can follow the music.
+
+Effect settings can change over time with keyframes (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)). Settings with a waveform button can follow the music (see [Reacting to music](/handbook/reacting-to-music/reacting-to-music)).
