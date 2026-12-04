@@ -30,7 +30,11 @@ export default async function HandbookPage({
       {/* Phones to laptops: a Contents button above the article. Wide screens:
           the full contents in the left margin, beside the site's column. */}
       <aside className="xl:absolute xl:inset-y-0 xl:right-full xl:mr-12 xl:w-56">
-        <div className="xl:sticky xl:top-12">
+        {/* Its own scroll on wide screens: as tall as the window at most, so a long
+            chapter (Layers has 31 pages) scrolls here when the pointer is over it,
+            and the page scrolls everywhere else. It never hands the scroll on to
+            the page at its ends. */}
+        <div className="xl:sticky xl:top-12 xl:max-h-[calc(100vh-6rem)] xl:overflow-y-auto xl:overscroll-contain xl:[scrollbar-width:thin]">
           <Sidebar
             introduction={{ href: introductionHref, title: pages[0].title }}
             chapters={chapters}
