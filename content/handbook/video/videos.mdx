@@ -1,0 +1,106 @@
+export const meta = {
+  title: "Videos",
+  description:
+    "Add videos to a Vibely project, put them in order, trim, split and replace them, and choose how each one fills the frame with Content Mode.",
+  order: 1,
+};
+
+Videos play behind everything else in your project. They sit on the **video row**, the second row of the timeline, right under the song, and your layers are drawn on top of them.
+
+<Screenshot
+  src="/screenshots/handbook/video-row.png"
+  alt="Four videos one after another on the video row, with the + at its right end and Video in the tool bar"
+  markers={[
+    { x: 0.07, y: 0.7 },
+    { x: 0.94, y: 0.655 },
+    { x: 0.275, y: 0.875 },
+  ]}
+/>
+
+1. **The video row**, where your videos play one after another.
+2. **The +**, which adds more videos after the last one.
+3. **Video** in the tool bar, which adds videos too.
+
+## Add videos
+
+Tap **Video** in the tool bar, or **Choose Video** on an empty video row, then pick one or more videos in Photos. They come in the order you tap them. A long video can take a moment to bring in.
+
+<Screenshot
+  src="/screenshots/handbook/choose-video.png"
+  alt="A project with no video: a black picture, and Choose Video on the empty video row"
+  crop={{ x: 0, y: 0.59, w: 1, h: 0.2 }}
+/>
+
+Once the row has a video, the **+** at its right end adds more, after the last one.
+
+A video's own sound isn't used: the song is the only sound in your video. To use the sound of a video, bring it in as your song with **Extract From Video** (see [Choosing a song](/handbook/music/choosing-a-song)).
+
+## How the videos play
+
+Your videos play one after another from the start, with no gaps between them. Each one plays once. When the last one ends, the picture behind your layers is black until the song ends.
+
+<Tip>A video doesn't loop. To cover a long song, add more videos, or **Duplicate** one.</Tip>
+
+To change the order, select a video, then touch and hold it and drag it along the row. The others make room.
+
+## A selected video
+
+Tap a video on the row to select it. It's outlined in yellow, with a handle on each end and its length, such as **9.0s**. The dashed line in the preview shows its box.
+
+<Screenshot
+  src="/screenshots/handbook/video-selected.png"
+  alt="A video selected on the video row, with Split, Duplicate, Replace, Transform and Center in the tool bar"
+  markers={[
+    { x: 0.242, y: 0.87 },
+    { x: 0.402, y: 0.87 },
+    { x: 0.581, y: 0.87 },
+    { x: 0.76, y: 0.87 },
+  ]}
+/>
+
+Drag the handles to trim the video. Trimming stops at the start and end of its file, and the videos after it move to close up the row.
+
+<MarkerHeading n={1}>Split</MarkerHeading>
+
+Cuts the video in two at the playhead, so each half can have its own settings.
+
+<MarkerHeading n={2}>Duplicate</MarkerHeading>
+
+Puts a copy right after it. The videos after it move along to make room.
+
+<MarkerHeading n={3}>Replace</MarkerHeading>
+
+Picks another video from Photos to play in its place. Its position, size and effects stay.
+
+<MarkerHeading n={4}>Transform</MarkerHeading>
+
+Opens the **Transform** panel, with **Content Mode** at the top and then **Frame size** and **Rotate**.
+
+<Screenshot
+  src="/screenshots/handbook/video-transform.png"
+  alt="The Transform panel of a video: Content Mode set to Fill, Frame size and Rotate"
+  outline={{ x: 0.06, y: 0.728, w: 0.88, h: 0.06 }}
+/>
+
+A video sits in a square box, as wide as the longer side of your frame. **Content Mode** sets how the video fills that box:
+
+- **Fill**, the first choice, covers the whole box. The edges of the video that don't fit are cut off.
+- **Fit** shows the whole video inside the box, with empty bands where its shape differs.
+- **Stretch** pulls the video to the box's shape.
+
+A square video looks the same in all three. **Frame size** makes the box bigger or smaller, and **Rotate** turns it.
+
+## Center, 3D, Effects and Blend
+
+Swipe the tool bar to see the rest. They work the same as for a layer (see [The tool bar](/handbook/editor/the-tool-bar)):
+
+- **Center** moves the video from the middle of the frame.
+- **3D** turns it out of the frame, toward the camera.
+- **Effects** are drawn on this video alone.
+- **Blend** sets its opacity and how it mixes.
+
+A video has its own keyframes, so its size, place and effects can change while it plays (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)).
+
+## Delete
+
+**Delete**, at the end of the tool bar, asks first, then removes the video. The videos after it move up to close the gap. **Undo** brings it back.
