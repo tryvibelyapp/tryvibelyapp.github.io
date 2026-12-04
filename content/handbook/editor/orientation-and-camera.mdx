@@ -1,0 +1,51 @@
+export const meta = {
+  title: "Orientation and camera",
+  description:
+    "Choose the shape of your Vibely video, from 9:16 for TikTok to 16:9 for YouTube. Move the camera for a 3D view: Turn, Tilt, Distance and Field of view.",
+  order: 6,
+};
+
+These two tools are for the whole video, not one layer. Find them in the tool bar with nothing selected.
+
+## Orientation
+
+The shape of your video. Swipe the tiles and tap one: each shows the shape at its real proportions.
+
+<Screenshot
+  src="/screenshots/handbook/orientation.png"
+  alt="The Orientation panel with 16:9 Landscape chosen"
+  outline={{ x: 0.06, y: 0.735, w: 0.88, h: 0.145 }}
+/>
+
+- **9:16 Portrait** for TikTok, Reels and Shorts
+- **4:5 Post** and **1:1 Square** for posts
+- **16:9 Landscape** for YouTube
+- **4:3 Standard**, **1.90:1 Cinematic** and **21:6 Ultrawide**
+- **1:2 Duo Portrait** and **2:1 Duo Landscape**
+
+Your layers stay where they were and keep their size compared with the longer side of the frame. A layout made for one shape usually needs some moving and resizing for another (see [Placing a layer](/handbook/editor/placing-a-layer)). The playhead goes back to the start. **Undo** brings back the shape you had.
+
+<Tip>Pick the shape before you build the layout: a template made for 16:9 looks crowded at 9:16.</Tip>
+
+## Camera
+
+The camera looks at all your layers at once. Move it for a 3D view of the whole video.
+
+<Screenshot
+  src="/screenshots/handbook/camera-turned.png"
+  alt="The camera turned 33° and tilted 4°: the whole picture is seen from the side, with the reset button at the top right"
+  markers={[
+    { x: 0.81, y: 0.096 },
+    { x: 0.73, y: 0.654 },
+  ]}
+/>
+
+- **Turn** swings the camera left or right around your layers.
+- **Tilt** moves it up or down.
+- **Distance** moves it closer or further away.
+- **Field of view** zooms the lens in or out.
+
+1. **The reset button** puts the camera back to looking straight at the frame. It's grey while nothing has changed.
+2. **The camera's row** on the timeline holds its keyframes, so the camera can move during the video, such as a slow turn across the whole song (see [Keyframes and easing](/handbook/editor/keyframes-and-easing)).
+
+Layers with a **Z Position** in **3D** stand out from the others as the camera turns, because they're closer to it.
