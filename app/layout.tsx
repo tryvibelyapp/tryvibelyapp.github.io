@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -41,6 +41,15 @@ const keywords = [
   "visualisation",
   "mp3",
 ];
+
+// The site's black, for browsers that tint their own bars with it (Chrome on
+// Android). Safari on iOS ignores it. With a header pinned to the top, Safari
+// paints the strip behind the status bar a flat color of its own; without one, it
+// shows the page there, faded. Tried 2026-12-05: "viewport-fit: cover", a solid
+// header and a header with no background color all leave the strip flat.
+export const viewport: Viewport = {
+  themeColor: "#000000",
+};
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
@@ -87,7 +96,6 @@ export const metadata: Metadata = {
     },
   },
   manifest: "/favicon/site.webmanifest",
-  themeColor: "#ffffff",
   icons: {
     icon: [
       { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },

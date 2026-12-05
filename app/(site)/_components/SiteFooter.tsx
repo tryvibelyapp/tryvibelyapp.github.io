@@ -69,9 +69,20 @@ export default function SiteFooter() {
             the accounts and the legal pages with no headings. */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 border-t border-zinc-800 pt-8 sm:grid-cols-4">
           <div className="col-span-2 flex flex-col gap-1">
-            <p className="text-zinc-50">Made by Aibek, solo developer.</p>
+            <p className="text-zinc-50">
+              Made by{" "}
+              <a
+                href="https://x.com/heyaibek"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-zinc-300"
+              >
+                @heyaibek
+              </a>
+              , solo-dev.
+            </p>
             <p className="text-zinc-500">
-              Copyright &copy; {new Date().getFullYear()} Aibek. Vibely is on iPhone, iPad and Mac.
+              Copyright &copy; {new Date().getFullYear()}. Vibely is on iPhone, iPad and Mac.
             </p>
           </div>
           <LinkList links={follow} label="Follow Vibely" />
