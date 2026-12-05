@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import SiteNav from "./_components/SiteNav";
-import { appStoreName, appStoreSubtitle, appStoreURL } from "@/lib/app-store";
+import { appStoreURL } from "@/lib/app-store";
 
 // The narrow centred column shared by every page, under a header that stays at the
 // top while the page scrolls, the content blurred behind it. The column is
@@ -35,8 +35,9 @@ export default function SiteLayout({
       <main className="relative flex min-w-0 flex-1 w-full max-w-3xl flex-col items-center gap-6 pt-10 pb-16 px-6 sm:px-16 bg-white dark:bg-black sm:items-start">
         {children}
         <div className="w-full border-t border-zinc-200 dark:border-zinc-800" />
-        {/* The app as the App Store shows it, with a link there; then the credit,
-            and the legal pages on the right. One font and size for the bottom row. */}
+        {/* The app's icon, a line on what it's for and a link to the App Store; then
+            the credit, and the legal pages on the right. One font and size for the
+            bottom row. */}
         <footer className="flex w-full flex-col gap-8">
           <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:justify-between sm:text-left">
             <div className="flex flex-col items-center gap-4 sm:flex-row">
@@ -48,8 +49,8 @@ export default function SiteLayout({
                 className="rounded-xl"
               />
               <div>
-                <p className="text-base font-semibold text-zinc-50">{appStoreName}</p>
-                <p className="text-sm text-zinc-400">{appStoreSubtitle}</p>
+                <p className="text-base font-semibold text-zinc-50">Your music deserves great visuals.</p>
+                <p className="text-sm text-zinc-400">Vibely is on iPhone, iPad and Mac.</p>
               </div>
             </div>
             <a href={appStoreURL} target="_blank" rel="noopener noreferrer" className="shrink-0">
