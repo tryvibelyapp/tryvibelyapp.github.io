@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import ArticleList from "../_components/ArticleList";
 import StillHaveQuestions from "../_components/StillHaveQuestions";
 import { getArticles } from "@/lib/articles";
+import { pageMetadata, siteBanner } from "@/lib/social";
 
-export const metadata: Metadata = {
-  title: { absolute: "Vibely Tutorials and News" },
+export const metadata: Metadata = pageMetadata({
+  title: "Vibely Tutorials and News",
   description:
     "Step-by-step tutorials for making music visualizer videos with Vibely on iPhone, and news about the app.",
-  alternates: { canonical: "/articles" },
-};
+  path: "/articles",
+  type: "website",
+  image: siteBanner,
+});
 
 export default async function ArticlesPage() {
   const articles = await getArticles();

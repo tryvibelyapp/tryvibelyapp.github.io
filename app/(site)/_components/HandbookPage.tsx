@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getChapters, getReadingOrder, introductionHref } from "@/lib/handbook";
 import { appVersion } from "@/content/handbook/chapters";
+import { BreadcrumbJsonLd } from "@/lib/social";
+import HandbookSearch from "./HandbookSearch";
 import ShareButton from "./ShareButton";
 import Sidebar from "./Sidebar";
 import StillHaveQuestions from "./StillHaveQuestions";
@@ -27,6 +29,14 @@ export default async function HandbookPage({
 
   return (
     <div className="relative flex w-full flex-col gap-8">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Vibely", href: "/" },
+          { name: "Handbook", href: introductionHref },
+          ...(chapter ? [{ name: chapter.title, href: chapter.articles[0].href }] : []),
+          { name: title, href },
+        ]}
+      />
       {/* Phones to laptops: a Contents button above the article. Wide screens:
           the full contents in the left margin, beside the site's column. */}
       <aside className="xl:absolute xl:inset-y-0 xl:right-full xl:mr-12 xl:w-56">
@@ -35,11 +45,13 @@ export default async function HandbookPage({
             and the page scrolls everywhere else. It never hands the scroll on to
             the page at its ends. */}
         <div className="xl:sticky xl:top-12 xl:max-h-[calc(100vh-6rem)] xl:overflow-y-auto xl:overscroll-contain xl:[scrollbar-width:thin]">
-          <Sidebar
-            introduction={{ href: introductionHref, title: pages[0].title }}
-            chapters={chapters}
-            currentHref={href}
-          />
+          <HandbookSearch>
+            <Sidebar
+              introduction={{ href: introductionHref, title: pages[0].title }}
+              chapters={chapters}
+              currentHref={href}
+            />
+          </HandbookSearch>
           <p className="mt-6 hidden px-2 text-xs text-zinc-500 xl:block">
             Written for Vibely {appVersion}
           </p>
@@ -68,11 +80,15 @@ export default async function HandbookPage({
           <ShareButton title={title} />
         </div>
 
-        <h1 className="mt-4 text-3xl font-semibold leading-10 tracking-tight text-zinc-50">
-          {title}
-        </h1>
+        {/* What search indexes: the title and the text, with the chapter shown
+            above each result. */}
+        <div data-pagefind-body data-pagefind-meta={`chapter:${chapter?.title ?? "Handbook"}`}>
+          <h1 className="mt-4 text-3xl font-semibold leading-10 tracking-tight text-zinc-50">
+            {title}
+          </h1>
 
-        {children}
+          {children}
+        </div>
 
         <div className="mt-12 flex items-center justify-between gap-4 text-sm font-medium">
           {previous ? (

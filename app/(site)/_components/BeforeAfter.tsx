@@ -30,7 +30,7 @@ function Cut({ src, alt, label, area }: { src: string; alt: string; label: strin
           }}
         />
       </div>
-      <figcaption className="mt-2 text-center text-xs font-medium text-zinc-400">{label}</figcaption>
+      <figcaption data-pagefind-ignore className="mt-2 text-center text-xs font-medium text-zinc-400">{label}</figcaption>
     </figure>
   );
 }

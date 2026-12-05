@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import HandbookPage from "../_components/HandbookPage";
 import { introductionHref, loadIntroduction } from "@/lib/handbook";
+import { cardFor, pageMetadata } from "@/lib/social";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { meta } = await loadIntroduction();
-  return {
-    title: { absolute: "Vibely Handbook" },
+  return pageMetadata({
+    title: "Vibely Handbook",
     description: meta.description,
-    alternates: { canonical: introductionHref },
-  };
+    path: introductionHref,
+    image: cardFor(introductionHref, "Vibely Handbook"),
+    type: "website",
+  });
 }
 
 export default async function IntroductionPage() {

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import HandbookPage from "../../../_components/HandbookPage";
 import { getChapters, loadArticle } from "@/lib/handbook";
+import { cardFor, pageMetadata } from "@/lib/social";
 
 type Params = { chapter: string; article: string };
 
@@ -20,11 +21,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { chapter, article } = await params;
   const { meta } = await loadArticle(chapter, article);
-  return {
-    title: { absolute: `${meta.title} - Vibely Handbook` },
+  return pageMetadata({
+    title: `${meta.title} - Vibely Handbook`,
     description: meta.description,
-    alternates: { canonical: `/handbook/${chapter}/${article}` },
-  };
+    path: `/handbook/${chapter}/${article}`,
+    image: cardFor(`/handbook/${chapter}/${article}`, meta.title),
+  });
 }
 
 export default async function ArticlePage({ params }: { params: Promise<Params> }) {

@@ -3,6 +3,7 @@ import Link from "next/link";
 import ShareButton from "../../_components/ShareButton";
 import StillHaveQuestions from "../../_components/StillHaveQuestions";
 import { formatDate, getArticles, kindTitles, loadArticle } from "@/lib/articles";
+import { BreadcrumbJsonLd, cardFor, pageMetadata } from "@/lib/social";
 
 type Params = { slug: string };
 
@@ -19,11 +20,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const { meta } = await loadArticle(slug);
-  return {
-    title: { absolute: meta.title },
+  const path = `/articles/${slug}`;
+  return pageMetadata({
+    title: meta.title,
     description: meta.description,
-    alternates: { canonical: `/articles/${slug}` },
-  };
+    path,
+    image: cardFor(path, meta.title),
+  });
 }
 
 // One article: no contents sidebar, the date, and when its pictures were
@@ -33,6 +36,13 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
   const { default: Content, meta } = await loadArticle(slug);
   return (
     <article className="w-full min-w-0">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Vibely", href: "/" },
+          { name: "Articles", href: "/articles" },
+          { name: meta.title, href: `/articles/${slug}` },
+        ]}
+      />
       <div className="flex items-center justify-between gap-4">
         <nav
           aria-label="Breadcrumb"
@@ -47,15 +57,18 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
         <ShareButton title={meta.title} />
       </div>
 
-      <h1 className="mt-4 text-3xl font-semibold leading-10 tracking-tight text-zinc-50">
-        {meta.title}
-      </h1>
-      <p className="mt-3 text-sm text-zinc-500">
-        {formatDate(meta.date)}
-        {meta.updated && meta.updated !== meta.date && <> · Updated {formatDate(meta.updated)}</>}
-      </p>
+      {/* What search indexes, under the kind of article. The date is left out. */}
+      <div data-pagefind-body data-pagefind-meta={`chapter:${kindTitles[meta.kind]}`}>
+        <h1 className="mt-4 text-3xl font-semibold leading-10 tracking-tight text-zinc-50">
+          {meta.title}
+        </h1>
+        <p data-pagefind-ignore className="mt-3 text-sm text-zinc-500">
+          {formatDate(meta.date)}
+          {meta.updated && meta.updated !== meta.date && <> · Updated {formatDate(meta.updated)}</>}
+        </p>
 
-      <Content />
+        <Content />
+      </div>
 
       <StillHaveQuestions />
     </article>

@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import TemplateCard from "../_components/TemplateCard";
+import { pageMetadata, siteBanner } from "@/lib/social";
 import { getTemplates, templatesIntro } from "@/lib/templates";
 
-export const metadata: Metadata = {
-  title: { absolute: "Vibely Templates" },
+export const metadata: Metadata = pageMetadata({
+  title: "Vibely Templates",
   description: templatesIntro,
-  alternates: { canonical: "/templates" },
-};
+  path: "/templates",
+  type: "website",
+  image: siteBanner,
+});
 
 // The /templates gallery, inside the site's column like every other page: one
 // column on a phone, two from sm. The card is shared with the home page.
