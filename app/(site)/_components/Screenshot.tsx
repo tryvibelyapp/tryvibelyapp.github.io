@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import Picture from "./Picture";
 
 // A screenshot of the app in an article, with optional numbered markers, an
 // outlined control and a crop. Every position is a fraction (0 to 1) of the
@@ -49,8 +50,7 @@ export default function Screenshot({
         className="relative overflow-hidden rounded-[1.25rem] border border-zinc-800"
         style={{ aspectRatio: `${area.w * width} / ${area.h * height}` }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Picture
           src={src}
           alt={alt}
           loading="lazy"

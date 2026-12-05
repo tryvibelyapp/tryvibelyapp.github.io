@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build && pagefind --site out",
     "preview": "node scripts/preview.mjs",
+    "images": "node scripts/images.mjs",
     "start": "next start",
     "lint": "eslint"
   },

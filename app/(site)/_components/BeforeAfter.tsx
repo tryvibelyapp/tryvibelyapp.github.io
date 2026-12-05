@@ -1,3 +1,5 @@
+import Picture from "./Picture";
+
 // Two editor screenshots side by side, cut to the preview: the clip as it is and the
 // same clip with an effect on it. Both are real Simulator screenshots of the same
 // square project (1206 x 2622), so the same cut fits both and a retaken one keeps it.
@@ -16,8 +18,7 @@ function Cut({ src, alt, label, area }: { src: string; alt: string; label: strin
         className="relative overflow-hidden rounded-xl border border-zinc-800"
         style={{ aspectRatio: `${area.w * 1206} / ${area.h * 2622}` }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Picture
           src={src}
           alt={alt}
           loading="lazy"

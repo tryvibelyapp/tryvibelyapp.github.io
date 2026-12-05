@@ -13,7 +13,7 @@ export default async function Home() {
         loop
         autoPlay
         playsInline
-        poster="/assets/preview.png"
+        poster="/assets/preview.jpg"
         preload="none"
         className="max-w-[200px] rounded-[20px]"
       >

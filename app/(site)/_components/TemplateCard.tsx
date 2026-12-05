@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Template } from "@/lib/templates";
+import Picture from "./Picture";
 
 // One template as a card, on /templates and in the home page's templates
 // section. The picture sits whole in a 16:9 frame: a wide template fills it, a
@@ -17,8 +18,7 @@ export default function TemplateCard({
   return (
     <Link href={template.href} className="group flex min-w-0 flex-col gap-3">
       <div className="aspect-video w-full overflow-hidden rounded-xl bg-zinc-900 ring-1 ring-zinc-800 transition-shadow group-hover:ring-zinc-500">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Picture
           src={template.files.png}
           alt=""
           width={template.width}

@@ -1,3 +1,5 @@
+import Picture from "./Picture";
+
 // An iPhone screenshot inside the device mockup the App Store screenshots use.
 // The screen rectangle is measured inside the mockup (Services/appstore/store/
 // Vibely/shots.json in the iOS repo); the mockup paints over the screenshot so the
@@ -5,8 +7,7 @@
 export default function Device({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="relative aspect-[446/920] w-full">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <Picture
         src={src}
         alt={alt}
         className="absolute object-cover"
@@ -19,8 +20,7 @@ export default function Device({ src, alt }: { src: string; alt: string }) {
           objectPosition: "top",
         }}
       />
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <Picture
         src="/assets/handbook/bezel-iphone.png"
         alt=""
         aria-hidden
