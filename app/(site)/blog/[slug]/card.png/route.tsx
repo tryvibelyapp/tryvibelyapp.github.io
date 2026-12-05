@@ -1,7 +1,7 @@
 import { kindTitles, loadArticle } from "@/lib/articles";
 import { renderCard } from "@/lib/social";
 
-// /articles/<slug>/card.png: the article's link preview, made at build time from
+// /blog/<slug>/card.png: the article's link preview, made at build time from
 // its cover.
 export const dynamic = "force-static";
 export { generateStaticParams } from "../page";

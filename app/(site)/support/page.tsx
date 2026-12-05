@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Breadcrumbs from "../_components/Breadcrumbs";
 import { Suspense } from "react";
 import SupportEmailLinks from "./support-email-links";
 
@@ -13,6 +14,10 @@ export const metadata: Metadata = {
 export default function SupportPage() {
   return (
     <div className="flex flex-col gap-6 text-zinc-900 dark:text-zinc-100">
+      <Breadcrumbs
+        trail={[{ name: "Vibely", href: "/" }, { name: "Support", href: "/support" }]}
+        page={{ name: "Support", href: "/support" }}
+      />
       <h1 className="text-3xl font-semibold leading-10 tracking-tight">
         Support
       </h1>

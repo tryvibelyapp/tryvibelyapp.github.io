@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { formatDate, kindTitles, type ArticleSummary } from "@/lib/article-kinds";
 
-// One article in the /articles list: cover, kind and date, title, one line.
+// One article in the /blog list: cover, kind and date, title, one line.
 export default function ArticleCard({ article }: { article: ArticleSummary }) {
   return (
     <Link

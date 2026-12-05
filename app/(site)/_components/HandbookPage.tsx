@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getChapters, getReadingOrder, introductionHref } from "@/lib/handbook";
 import { appVersion } from "@/content/handbook/chapters";
-import { BreadcrumbJsonLd } from "@/lib/social";
+import Breadcrumbs from "./Breadcrumbs";
 import HandbookSearch from "./HandbookSearch";
 import ShareButton from "./ShareButton";
 import Sidebar from "./Sidebar";
@@ -29,22 +29,15 @@ export default async function HandbookPage({
 
   return (
     <div className="relative flex w-full flex-col gap-8">
-      <BreadcrumbJsonLd
-        items={[
-          { name: "Vibely", href: "/" },
-          { name: "Handbook", href: introductionHref },
-          ...(chapter ? [{ name: chapter.title, href: chapter.articles[0].href }] : []),
-          { name: title, href },
-        ]}
-      />
       {/* Phones to laptops: a Contents button above the article. Wide screens:
           the full contents in the left margin, beside the site's column. */}
       <aside className="xl:absolute xl:inset-y-0 xl:right-full xl:mr-12 xl:w-56">
-        {/* Its own scroll on wide screens: as tall as the window at most, so a long
+        {/* Sticks below the site's header (72px). Its own scroll on wide screens:
+            as tall as the window at most, so a long
             chapter (Clips has 31 pages) scrolls here when the pointer is over it,
             and the page scrolls everywhere else. It never hands the scroll on to
             the page at its ends. */}
-        <div className="xl:sticky xl:top-12 xl:max-h-[calc(100vh-6rem)] xl:overflow-y-auto xl:overscroll-contain xl:[scrollbar-width:thin]">
+        <div className="xl:sticky xl:top-24 xl:max-h-[calc(100vh-8rem)] xl:overflow-y-auto xl:overscroll-contain xl:[scrollbar-width:thin]">
           <HandbookSearch>
             <Sidebar
               introduction={{ href: introductionHref, title: pages[0].title }}
@@ -60,23 +53,14 @@ export default async function HandbookPage({
 
       <article className="w-full min-w-0">
         <div className="flex items-center justify-between gap-4">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-zinc-400">
-            <Link href="/" className="hover:text-zinc-50">
-              Vibely
-            </Link>
-            <span aria-hidden>›</span>
-            <Link href={introductionHref} className="hover:text-zinc-50">
-              Handbook
-            </Link>
-            {chapter && (
-              <>
-                <span aria-hidden>›</span>
-                <Link href={chapter.articles[0].href} className="hover:text-zinc-50">
-                  {chapter.title}
-                </Link>
-              </>
-            )}
-          </nav>
+          <Breadcrumbs
+            trail={[
+              { name: "Vibely", href: "/" },
+              { name: "Handbook", href: introductionHref },
+              ...(chapter ? [{ name: chapter.title, href: chapter.articles[0].href }] : []),
+            ]}
+            page={{ name: title, href }}
+          />
           <ShareButton title={title} />
         </div>
 

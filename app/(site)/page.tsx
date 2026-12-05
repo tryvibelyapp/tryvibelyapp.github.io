@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import TemplateCard from "./_components/TemplateCard";
+import { appStoreURL } from "@/lib/app-store";
 import { getTemplates, templatesIntro } from "@/lib/templates";
 
 export default async function Home() {
@@ -43,7 +44,7 @@ export default async function Home() {
       <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
         <a
           className="flex items-center justify-center gap-2 rounded-full transition-colors"
-          href="https://apps.apple.com/app/id1528056717"
+          href={appStoreURL}
           target="_blank"
           rel="noopener noreferrer"
         >

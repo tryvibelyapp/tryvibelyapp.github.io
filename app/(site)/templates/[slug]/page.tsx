@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import Breadcrumbs from "../../_components/Breadcrumbs";
+import { appStoreURL } from "@/lib/app-store";
 import { formatTemplateDate, getTemplate, getTemplates } from "@/lib/templates";
 
 type Params = { slug: string };
-
-const appStoreURL = "https://apps.apple.com/app/id1528056717";
 
 export async function generateStaticParams(): Promise<Params[]> {
   return (await getTemplates()).map(({ slug }) => ({ slug }));
@@ -61,17 +60,15 @@ export default async function TemplatePage({ params }: { params: Promise<Params>
   const { width, height } = template;
   return (
     <article className="flex w-full min-w-0 flex-col">
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-zinc-400">
-        <Link href="/" className="hover:text-zinc-50">
-          Vibely
-        </Link>
-        <span aria-hidden>›</span>
-        <Link href="/templates" className="hover:text-zinc-50">
-          Templates
-        </Link>
-        <span aria-hidden>›</span>
-        <span>{template.name}</span>
-      </nav>
+      {/* The name too, since the title is below the preview. */}
+      <Breadcrumbs
+        trail={[
+          { name: "Vibely", href: "/" },
+          { name: "Templates", href: "/templates" },
+          { name: template.name, href: template.href },
+        ]}
+        page={{ name: template.name, href: template.href }}
+      />
 
       <div className="mt-4 flex flex-col gap-8">
         <div className="flex min-w-0 flex-col items-center gap-5">

@@ -6,7 +6,7 @@ import ArticleCard from "./ArticleCard";
 
 type Filter = "all" | ArticleKind;
 
-// The /articles list with its All / Tutorials / News filter.
+// The /blog list with its All / Tutorials / News filter.
 export default function ArticleList({ articles }: { articles: ArticleSummary[] }) {
   const [filter, setFilter] = useState<Filter>("all");
   const shown = filter === "all" ? articles : articles.filter((a) => a.kind === filter);

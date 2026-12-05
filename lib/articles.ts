@@ -25,7 +25,7 @@ export const getArticles = cache(async (): Promise<ArticleSummary[]> => {
     files.map(async (file) => {
       const slug = file.slice(0, -4);
       const { meta } = await loadArticle(slug);
-      return { ...meta, slug, href: `/articles/${slug}` };
+      return { ...meta, slug, href: `/blog/${slug}` };
     }),
   );
   return articles.sort((a, b) => b.date.localeCompare(a.date));

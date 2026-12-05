@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Template } from "@/lib/templates";
 import Picture from "./Picture";
@@ -27,20 +26,11 @@ export default function TemplateCard({
           className="h-full w-full object-contain"
         />
       </div>
-      <div className="flex min-w-0 items-center gap-3">
-        <Image
-          src="/assets/logo.png"
-          alt=""
-          width={40}
-          height={40}
-          className="h-10 w-10 shrink-0 rounded-xl"
-        />
-        <div className="flex min-w-0 flex-col">
-          <Heading className="truncate text-base font-semibold leading-6 text-zinc-50">
-            {template.name}
-          </Heading>
-          <p className="text-sm leading-5 text-zinc-400">Editorial</p>
-        </div>
+      <div className="flex min-w-0 flex-col">
+        <Heading className="truncate text-base font-semibold leading-6 text-zinc-50">
+          {template.name}
+        </Heading>
+        <p className="text-sm leading-5 text-zinc-400">Editorial</p>
       </div>
     </Link>
   );

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Breadcrumbs from "../_components/Breadcrumbs";
 import {
   A,
   Address,
@@ -24,6 +25,10 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <LegalPage>
+      <Breadcrumbs
+        trail={[{ name: "Vibely", href: "/" }, { name: "Privacy", href: "/privacy" }]}
+        page={{ name: "Privacy", href: "/privacy" }}
+      />
       <Title>Privacy Policy</Title>
       <P>Vibely - Music Visualizer (“Vibely”, “the app”)</P>
       <Note>Effective date: {PRIVACY_EFFECTIVE_DATE}</Note>

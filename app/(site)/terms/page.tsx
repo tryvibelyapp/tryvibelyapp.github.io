@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Breadcrumbs from "../_components/Breadcrumbs";
 import {
   A,
   Address,
@@ -24,6 +25,10 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <LegalPage>
+      <Breadcrumbs
+        trail={[{ name: "Vibely", href: "/" }, { name: "Terms", href: "/terms" }]}
+        page={{ name: "Terms", href: "/terms" }}
+      />
       <Title>Terms of Use</Title>
       <P>Vibely - Music Visualizer (“Vibely”, “the app”)</P>
       <Note>Effective date: {EFFECTIVE_DATE}</Note>
