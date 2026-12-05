@@ -73,7 +73,7 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Usage data only if you say yes.</strong> If you turn it on,
-          the app sends anonymous usage data, such as which layers and effects
+          the app sends anonymous usage data, such as which clips and effects
           you use, so we can make Vibely better. It is off until you turn it on,
           and you can turn it off again at any time in Settings.
         </li>
@@ -91,7 +91,7 @@ export default function PrivacyPage() {
           background videos and images you pick from your photo library, the
           Files app or Unsplash, or on a Mac from files you choose,
         </li>
-        <li>text you type, layers, effects and all project settings,</li>
+        <li>text you type, clips, effects and all project settings,</li>
         <li>videos you export.</li>
       </UL>
       <P>
@@ -154,7 +154,7 @@ export default function PrivacyPage() {
         <li>
           a short list of your last actions in the app before the crash, so
           we can retrace the steps that led to it: which screen was open, which
-          button or control you used and, where it applies, which layer, effect
+          button or control you used and, where it applies, which clip, effect
           or setting it was about and the value you chose (for example
           “editor operation setSetting layerType=snow
           setting=transforms.opacity value=0.8”),
@@ -220,13 +220,13 @@ export default function PrivacyPage() {
         <li>
           what you do in the app, one event per action: which screen was open,
           which button or control you used and, where it applies, which
-          template, layer, effect or setting it was about (for example
+          template, clip, effect or setting it was about (for example
           “added the Glow effect”),
         </li>
         <li>
           the values you choose for settings that are numbers, switches,
           choices or colors (for example a glow strength of 40% or the color
-          blue), and where on the video you moved a layer,
+          blue), and where on the video you moved a clip,
         </li>
         <li>
           outcomes, such as whether an export finished, failed or was
@@ -347,7 +347,7 @@ export default function PrivacyPage() {
       <P>
         <strong>Share Template.</strong> When you share a project as a template,
         the app creates a template file on your device. It contains the project
-        title, text you typed into text layers, the layout and all settings.
+        title, text you typed into text clips, the layout and all settings.
         Your own song, your background video and your own images are left out
         and replaced with built-in placeholders. You choose who receives the
         file. Templates you import are read on your device only.

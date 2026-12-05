@@ -55,7 +55,7 @@ export default function TermsPage() {
       <Section>2. What Vibely is</Section>
       <P>
         2.1 Vibely is an app for making music visualizer videos. You combine a
-        song, a background and visual layers and effects, and export the result
+        song, a background, clips and effects, and export the result
         as a video file.
       </P>
       <P>
@@ -143,7 +143,7 @@ export default function TermsPage() {
 
       <Section>5. Content included in Vibely</Section>
       <P>
-        5.1 Vibely includes templates, visual effects, layers, graphics, fonts,
+        5.1 Vibely includes templates, visualizers, visual effects, graphics, fonts,
         a demo song and photos (“Included Content”). You may use
         Included Content in videos you create with Vibely, subject to this
         Section.
