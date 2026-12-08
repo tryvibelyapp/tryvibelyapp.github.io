@@ -47,10 +47,10 @@ Each template has a page at `/templates/<slug>` with a looping preview, a Downlo
 3. **Shape:** whatever the template exports (16:9, or 9:16 for a TikTok one). Nothing to declare: the page reads it from `preview.png`'s size, and the three files are cut from the same export, so they agree. The list shows every picture whole in a 16:9 frame (a tall one on a dark panel inside it).
 4. **Budget:** the long side 1280 pixels (1280 x 720 landscape, 720 x 1280 portrait), 5 to 6 seconds from the middle of a full export (Pro, no watermark), each video under about 4 MB, no audio track (the page plays muted). If a busy template goes over 4 MB, raise `-crf` a step at a time. The launch three came out between 0.3 and 0.75 MB each.
 5. **The first frame** is also the list picture and the link preview a DM shows, so start the cut on a frame that reads well on its own: the look fully on screen, no fade from black. A clip that comes and goes with the music (#049's barcode bars) needs the frames looked at, not the clock: grab a sheet (`ffmpeg -ss 16 -t 0.8 -i in.mp4 -map 0:v:0 -vf "scale=480:-2,tile=4x6" -frames:v 1 sheet.png` shows 24 frames in a row) and start on a strong one (frame n is at n / 30 seconds at 30 fps).
-6. **Encoding**, from an export (`in.mp4`), `-ss` the start and `-t` the length in seconds. Vibely's exports also hold the song and a cover picture stream, so map the video stream alone:
+6. **Encoding**, from an export (`in.mp4`), `-ss` the start and `-t` the length in seconds. Vibely's exports also hold the song and a cover picture stream, so map the video stream alone. Set the title to the template's name: an export carries its project's title, a number for a bundled template ("#051"), and it shows in the file's details. The WebM takes it over from the MP4. To change only a title later, copy the video as it is: `ffmpeg -i preview.mp4 -map 0 -c copy -metadata title="Folded Card Player" -movflags +faststart out.mp4`.
 
    ```bash
-   ffmpeg -ss 17 -t 6 -i in.mp4 -map 0:v:0 -an -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)'" -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart preview.mp4
+   ffmpeg -ss 17 -t 6 -i in.mp4 -map 0:v:0 -an -vf "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)'" -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -metadata title="Folded Card Player" -movflags +faststart preview.mp4
    ffmpeg -i preview.mp4 -an -c:v libvpx-vp9 -crf 36 -b:v 0 -row-mt 1 preview.webm
    ffmpeg -i preview.mp4 -frames:v 1 preview.png
    ```
