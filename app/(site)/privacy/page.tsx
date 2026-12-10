@@ -236,7 +236,15 @@ export default function PrivacyPage() {
         <li>
           outcomes, such as whether an export finished, failed or was
           cancelled, whether the Vibely Pro screen was closed or used to buy,
+          where it was opened from and which plan was chosen, whether adding
+          a song worked, how long it took and the kind of file (such as MP3),
           and which kind of error message was shown (its title, not its text),
+        </li>
+        <li>
+          a daily summary of how the app performs, from your device’s own
+          performance report (Apple’s MetricKit): how long it takes to start,
+          how long it froze, and how often the system closed it for using too
+          much memory,
         </li>
         <li>
           events Firebase records by itself: first launch, app sessions and
