@@ -392,6 +392,13 @@ export default function PrivacyPage() {
         personal information.
       </P>
       <P>
+        <strong>Credits list.</strong> When you open Credits, the app loads the
+        list of community members we thank, with the links they chose to share,
+        from tryvibely.app. GitHub receives your IP address and basic technical
+        data, as described under Hosting. The app keeps a copy of the list on
+        your device to show it offline.
+      </P>
+      <P>
         <strong>Other links.</strong> The app links to our pages on Discord,
         TikTok, Instagram, YouTube and X, to the App Store, and to websites
         named in the Credits screen. When you follow such a link, you leave
